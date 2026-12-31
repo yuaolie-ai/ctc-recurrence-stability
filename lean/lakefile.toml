@@ -1,0 +1,1361 @@
+name = "detector"
+version = "0.1.0"
+defaultTargets = [
+  "Detector",
+  "CompactTime",
+  "Wightman",
+  "LocalState",
+  "KGReal",
+  "KGCone",
+  "KGQuotient",
+  "WeylNorm",
+  "WeylCCR",
+  "FLocalCCR",
+  "Kirchhoff",
+  "KGBridge",
+  "WaveSlice",
+  "AngularSine",
+  "KirchhoffTransform",
+  "SpatialDeriv",
+  "SignedSlice",
+  "RetardedInverse",
+  "IntrinsicKG",
+  "DetectorChannel",
+  "SmearProfile",
+  "Theorem41",
+  "PhaseWitness",
+  "TrialState",
+  "ResonantBlock",
+  "PhaseSplit",
+  "ReturnDistance",
+  "ProjectionDistance",
+  "Theorem42",
+  "Joint42",
+  "DirectBound",
+  "TwoLimits",
+  "FreeGraph",
+  "GraphField",
+  "GraphChart",
+  "GraphInverse",
+  "GraphLift",
+  "GraphAxes",
+  "GraphCompression",
+  "GraphDynamics",
+  "GraphReality",
+  "GraphAdjoint",
+  "GraphSpectrum",
+  "RealBranch",
+  "AnalyticRay",
+  "ModeContinuation",
+  "Spectral42",
+  "Reflection",
+  "EffectTest",
+  "TraceSum",
+  "RotateTest",
+  "BasisTrace",
+  "BasisState",
+  "OperatorRoot",
+  "TraceDual",
+  "BranchError",
+  "TraceBasisDual",
+  "PhysicalBranches",
+  "TraceReturn",
+  "Complete42",
+  "AllTimeDyson",
+  "DysonCore",
+  "FlowCore",
+  "PhysicalFlow",
+  "AllAdjoint",
+  "CompactDef",
+  "CompactSpectrum",
+  "StateCompact",
+  "SingularTests",
+  "SingularPairing",
+  "SingularRoot",
+  "UnitaryGraph",
+  "SingularSum",
+  "FiniteDual",
+  "AutonomousDyson",
+  "DysonInterval",
+  "IntervalIdentity",
+  "TraceEquivalence",
+  "SingularGap",
+  "DensityTrace",
+  "Autonomous42",
+  "GenericDirections",
+  "FixedGap",
+  "OrbitEstimate",
+  "StrongDyson",
+  "RayAnalytic",
+  "ResonantBackground",
+  "UnboundedGap",
+  "StructuralInstability",
+  "UnboundedFamily",
+  "GlobalInstability",
+  "Dressing",
+  "DisplacedMatrix",
+  "AutonomousOrbit",
+  "FockBackground",
+  "FockGenerator",
+  "Instability",
+  "Average",
+  "PhaseGap",
+  "ScalarCriterion",
+  "GeneralFamily",
+  "GeneralInstability",
+  "EndpointPhase",
+  "LongitudinalControl",
+  "ConditionalPhase",
+  "SpinIndependent",
+  "Window",
+  "SwitchedDyson",
+  "PulseObstruction",
+  "LocalDetector",
+  "ControlledFlow",
+  "Programming",
+  "TimeWindow",
+  "SingleInput",
+  "PulseAccuracy",
+  "CalibrationObstruction",
+  "ProgramRigidity",
+  "FockControl",
+  "Echo",
+  "MixedRegister",
+  "ExactSelection",
+  "CountableFlow",
+  "WeakBank",
+  "NearReturn",
+  "Autonomy",
+  "AnalyticDichotomy",
+  "Population",
+  "MarginalTrial",
+  "MarginalCost",
+  "BlockPreparation",
+  "IndependentPreparation",
+  "DysonEntire",
+  "AffineEvolution",
+  "PhaseToleranceTrace",
+  "LocalBloch",
+  "VarianceTest",
+  "ReturnNull",
+  "VolterraBound",
+  "AffineEvolutionGroup",
+  "PhaseToleranceState",
+  "LocalBlochJoint",
+  "AffineAnalytic",
+  "AffineEvolutionDomain",
+  "PhaseTolerance",
+  "RelativeCostProjection",
+  "LocalBlochLift",
+  "LocalBlochTrace",
+  "LocalBlochQubit",
+  "BoundedFamily",
+  "VarianceTestGroup",
+  "CliffordPair",
+  "CommutatorPriceFinite",
+  "RelativeCost",
+  "RelativeCostTrial",
+  "SourcePhase",
+  "LocalBlochFull",
+  "AffineAverage",
+  "SpinPaths",
+  "CommutatorPrice",
+  "RelativeCostFock",
+  "EnergySelection",
+  "PauliExample",
+  "SpinTaylor",
+  "FockLoss",
+  "PauliExampleExpansion",
+  "LocalBlochGenerator",
+  "PauliFlow",
+  "CostAttainLimit",
+  "CostAttainDeficit",
+  "SegalExpBase",
+  "HermitianTest",
+  "WeylModes",
+  "CostAttainFill",
+  "SegalExpData",
+  "HermitianTestFlow",
+  "WeylJets",
+  "WeylLimits",
+  "SourceGraph",
+  "WeylModesField",
+  "CostAttain",
+  "SegalExp",
+  "SourceGraphTail",
+  "WeylModesFree",
+  "WeylModesPacket",
+  "CostAttainFock",
+  "SegalExpGroup",
+  "WeylEnergy",
+  "SourceGraphField",
+  "SegalExpGraph",
+  "CompleteSquare",
+  "SourceGraphRelative",
+  "SegalExpShift",
+  "SourceClosure",
+  "SegalExpWeyl",
+  "FockSource",
+  "SegalExpProduct",
+  "GraphCore",
+  "WeylGround",
+  "SegalExpProductLabels",
+  "CoherentVac",
+  "CyclicKets",
+  "WeylLadder",
+  "CoherentVacInner",
+  "CoherentSpace",
+  "CoherentGraph",
+  "CoherentGeneration",
+  "SpinSource",
+  "ExponentialCore",
+  "OptimalRay",
+  "PhaseAtoms",
+  "PhaseRigidNormal",
+  "ProgramCoherence",
+  "StoneCompare",
+  "StoneLimitStrong",
+  "StoneRegular",
+  "StoneResolventDense",
+  "OptimalCertificateBlocks",
+  "WaterLevel",
+  "PhaseClip",
+  "FockAtomsBranch",
+  "PhaseRigid",
+  "ProgramCoherenceStates",
+  "StoneLimit",
+  "StoneApproximation",
+  "StoneResolvent",
+  "OptimalCertificate",
+  "WaterLevelCrossing",
+  "FockAtoms",
+  "SharedPhaseResidual",
+  "ProgramCoherenceBalanced",
+  "StoneExistence",
+  "InvariantCapRestricted",
+  "WaterLevelFinite",
+  "SharedPhase",
+  "ProgramCoherenceFock",
+  "ProgramCoherenceQubit",
+  "InvariantCapBlock",
+  "WaterLevelFloor",
+  "SharedPhaseOne",
+  "InvariantCapBasis",
+  "WaterLevelAtomic",
+  "SharedPhaseZero",
+  "InvariantCap",
+  "OptimalSchedule",
+  "FockActive",
+  "OneAtom",
+  "OptimalVector",
+  "FockActiveFixed",
+  "OneAtomFull",
+  "OneAtomZero",
+  "OptimalFormula",
+  "OptimalUniqueness",
+  "StoneDichotomy",
+  "OptimalActive",
+  "NoOverlap",
+  "FockExactPrice",
+  "GeneralPrice",
+  "GraphSpectrumInverse",
+  "LatResidual",
+  "LatTolerance",
+  "LatticeNecBase",
+  "MeasureModel",
+  "LatGraphSpectrum",
+  "LatMeasureUnique",
+  "LatSmoothExample",
+  "LatticeNecOrbit",
+  "MeasureAlgebra",
+  "ProjectionSetsRamps",
+  "RealModel",
+  "LatResolventNormal",
+  "LatticeNec",
+  "MeasureStrong",
+  "ProjectionSetsBorel",
+  "NormalModel",
+  "LatResolvent",
+  "MeasureLimits",
+  "LatEvolutionScalar",
+  "LatTruncation",
+  "Expectation",
+  "MomentIntegral",
+  "ProjectionSets",
+  "LatEvolutionDerivative",
+  "LatSupport",
+  "MomentDomain",
+  "ProjectionLawAdjoint",
+  "ProjectionSetsFunctions",
+  "LatEvolution",
+  "ProjectionLawCountable",
+  "LatBorelIntegral",
+  "EnergySymbols",
+  "ProjectionLaw",
+  "EnergyModel",
+  "LatPvmSupport",
+  "LatticeTheorem",
+  "SpectralResolution",
+  "SpinAnalyticEndpoint",
+  "LatFirstMoment",
+  "SpectralExistence",
+  "SpectralUniqueness",
+  "UnboundedSpectralTheorem",
+  "VectorLattice",
+  "LatticeStability",
+  "LatRotation",
+  "PaperOneSpectral",
+  "ReadingPaths",
+  "ReadingDynamics",
+  "ReadingModels",
+  "ReadingTrace",
+  "ReadingSpectrum",
+  "ReadingBridge",
+  "ReadingConsequences",
+  "OrbitFlow",
+  "OrbitPeriod",
+  "OrbitLocal",
+  "OrbitSeam",
+  "OrbitKilling",
+  "OrbitCylinder",
+  "OrbitConnection",
+  "OrbitRotation",
+  "OrbitBridge",
+  "OrbitInputs",
+  "OrbitReadout",
+  "PeriodGroups",
+  "PeriodLevels",
+  "PeriodFlow",
+  "PeriodCharacter",
+  "PeriodRotation",
+  "PeriodFigure",
+  "PeriodCovariance",
+  "PeriodRepresentation",
+  "PeriodGenerator",
+  "PeriodProbes",
+  "PeriodConverse",
+  "PeriodBridge",
+  "PeriodSynthesis",
+  "PeriodStability",
+  "PeriodCommutant"
+]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "Detector"
+
+[[lean_lib]]
+name = "CompactTime"
+
+[[lean_lib]]
+name = "Wightman"
+
+[[lean_lib]]
+name = "LocalState"
+
+[[lean_lib]]
+name = "KGReal"
+
+[[lean_lib]]
+name = "KGCone"
+
+[[lean_lib]]
+name = "KGQuotient"
+
+[[lean_lib]]
+name = "WeylNorm"
+
+[[lean_lib]]
+name = "WeylCCR"
+
+[[lean_lib]]
+name = "FLocalCCR"
+
+[[lean_lib]]
+name = "Kirchhoff"
+
+[[lean_lib]]
+name = "KGBridge"
+
+[[lean_lib]]
+name = "WaveSlice"
+
+[[lean_lib]]
+name = "AngularSine"
+
+[[lean_lib]]
+name = "KirchhoffTransform"
+
+[[lean_lib]]
+name = "SpatialDeriv"
+
+[[lean_lib]]
+name = "SignedSlice"
+
+[[lean_lib]]
+name = "RetardedInverse"
+
+[[lean_lib]]
+name = "IntrinsicKG"
+
+[[lean_lib]]
+name = "DetectorChannel"
+
+[[lean_lib]]
+name = "SmearProfile"
+
+[[lean_lib]]
+name = "Theorem41"
+
+[[lean_lib]]
+name = "PhaseWitness"
+
+[[lean_lib]]
+name = "TrialState"
+
+[[lean_lib]]
+name = "ResonantBlock"
+
+[[lean_lib]]
+name = "PhaseSplit"
+
+[[lean_lib]]
+name = "ReturnDistance"
+
+[[lean_lib]]
+name = "ProjectionDistance"
+
+[[lean_lib]]
+name = "Theorem42"
+
+[[lean_lib]]
+name = "Joint42"
+
+[[lean_lib]]
+name = "DirectBound"
+
+[[lean_lib]]
+name = "TwoLimits"
+
+[[lean_lib]]
+name = "FreeGraph"
+
+[[lean_lib]]
+name = "GraphField"
+
+[[lean_lib]]
+name = "GraphChart"
+
+[[lean_lib]]
+name = "GraphInverse"
+
+[[lean_lib]]
+name = "GraphLift"
+
+[[lean_lib]]
+name = "GraphAxes"
+
+[[lean_lib]]
+name = "GraphCompression"
+
+[[lean_lib]]
+name = "GraphDynamics"
+
+[[lean_lib]]
+name = "GraphReality"
+
+[[lean_lib]]
+name = "GraphAdjoint"
+
+[[lean_lib]]
+name = "GraphSpectrum"
+
+[[lean_lib]]
+name = "RealBranch"
+
+[[lean_lib]]
+name = "AnalyticRay"
+
+[[lean_lib]]
+name = "ModeContinuation"
+
+[[lean_lib]]
+name = "Spectral42"
+
+[[lean_lib]]
+name = "Reflection"
+
+[[lean_lib]]
+name = "EffectTest"
+
+[[lean_lib]]
+name = "TraceSum"
+
+[[lean_lib]]
+name = "RotateTest"
+
+[[lean_lib]]
+name = "BasisTrace"
+
+[[lean_lib]]
+name = "BasisState"
+
+[[lean_lib]]
+name = "OperatorRoot"
+
+[[lean_lib]]
+name = "TraceDual"
+
+[[lean_lib]]
+name = "BranchError"
+
+[[lean_lib]]
+name = "TraceBasisDual"
+
+[[lean_lib]]
+name = "PhysicalBranches"
+
+[[lean_lib]]
+name = "TraceReturn"
+
+[[lean_lib]]
+name = "Complete42"
+
+[[lean_lib]]
+name = "AllTimeDyson"
+
+[[lean_lib]]
+name = "DysonCore"
+
+[[lean_lib]]
+name = "FlowCore"
+
+[[lean_lib]]
+name = "PhysicalFlow"
+
+[[lean_lib]]
+name = "AllAdjoint"
+
+[[lean_lib]]
+name = "CompactDef"
+
+[[lean_lib]]
+name = "CompactSpectrum"
+
+[[lean_lib]]
+name = "StateCompact"
+
+[[lean_lib]]
+name = "SingularTests"
+
+[[lean_lib]]
+name = "SingularPairing"
+
+[[lean_lib]]
+name = "SingularRoot"
+
+[[lean_lib]]
+name = "UnitaryGraph"
+
+[[lean_lib]]
+name = "SingularSum"
+
+[[lean_lib]]
+name = "FiniteDual"
+
+[[lean_lib]]
+name = "AutonomousDyson"
+
+[[lean_lib]]
+name = "DysonInterval"
+
+[[lean_lib]]
+name = "IntervalIdentity"
+
+[[lean_lib]]
+name = "TraceEquivalence"
+
+[[lean_lib]]
+name = "SingularGap"
+
+[[lean_lib]]
+name = "DensityTrace"
+
+[[lean_lib]]
+name = "Autonomous42"
+
+[[lean_lib]]
+name = "GenericDirections"
+
+[[lean_lib]]
+name = "FixedGap"
+
+[[lean_lib]]
+name = "OrbitEstimate"
+
+[[lean_lib]]
+name = "StrongDyson"
+
+[[lean_lib]]
+name = "RayAnalytic"
+
+[[lean_lib]]
+name = "ResonantBackground"
+
+[[lean_lib]]
+name = "UnboundedGap"
+
+[[lean_lib]]
+name = "StructuralInstability"
+
+[[lean_lib]]
+name = "UnboundedFamily"
+
+[[lean_lib]]
+name = "GlobalInstability"
+
+[[lean_lib]]
+name = "Dressing"
+
+[[lean_lib]]
+name = "DisplacedMatrix"
+
+[[lean_lib]]
+name = "AutonomousOrbit"
+
+[[lean_lib]]
+name = "FockBackground"
+
+[[lean_lib]]
+name = "FockGenerator"
+
+[[lean_lib]]
+name = "Instability"
+
+[[lean_lib]]
+name = "Average"
+
+[[lean_lib]]
+name = "PhaseGap"
+
+[[lean_lib]]
+name = "ScalarCriterion"
+
+[[lean_lib]]
+name = "GeneralFamily"
+
+[[lean_lib]]
+name = "GeneralInstability"
+
+[[lean_lib]]
+name = "EndpointPhase"
+
+[[lean_lib]]
+name = "LongitudinalControl"
+
+[[lean_lib]]
+name = "ConditionalPhase"
+
+[[lean_lib]]
+name = "SpinIndependent"
+
+[[lean_lib]]
+name = "Window"
+
+[[lean_lib]]
+name = "SwitchedDyson"
+
+[[lean_lib]]
+name = "PulseObstruction"
+
+[[lean_lib]]
+name = "LocalDetector"
+
+[[lean_lib]]
+name = "ControlledFlow"
+
+[[lean_lib]]
+name = "Programming"
+
+[[lean_lib]]
+name = "TimeWindow"
+
+[[lean_lib]]
+name = "SingleInput"
+
+[[lean_lib]]
+name = "PulseAccuracy"
+
+[[lean_lib]]
+name = "CalibrationObstruction"
+
+[[lean_lib]]
+name = "ProgramRigidity"
+
+[[lean_lib]]
+name = "FockControl"
+
+[[lean_lib]]
+name = "Echo"
+
+[[lean_lib]]
+name = "MixedRegister"
+
+[[lean_lib]]
+name = "ExactSelection"
+
+[[lean_lib]]
+name = "CountableFlow"
+
+[[lean_lib]]
+name = "WeakBank"
+
+[[lean_lib]]
+name = "NearReturn"
+
+[[lean_lib]]
+name = "Autonomy"
+
+[[lean_lib]]
+name = "AnalyticDichotomy"
+
+[[lean_lib]]
+name = "Population"
+
+[[lean_lib]]
+name = "MarginalTrial"
+
+[[lean_lib]]
+name = "MarginalCost"
+
+[[lean_lib]]
+name = "BlockPreparation"
+
+[[lean_lib]]
+name = "IndependentPreparation"
+
+
+[[lean_lib]]
+name = "DysonEntire"
+
+[[lean_lib]]
+name = "AffineEvolution"
+
+[[lean_lib]]
+name = "PhaseToleranceTrace"
+
+[[lean_lib]]
+name = "LocalBloch"
+
+[[lean_lib]]
+name = "VarianceTest"
+
+[[lean_lib]]
+name = "ReturnNull"
+
+[[lean_lib]]
+name = "VolterraBound"
+
+[[lean_lib]]
+name = "AffineEvolutionGroup"
+
+[[lean_lib]]
+name = "PhaseToleranceState"
+
+[[lean_lib]]
+name = "LocalBlochJoint"
+
+[[lean_lib]]
+name = "AffineAnalytic"
+
+[[lean_lib]]
+name = "AffineEvolutionDomain"
+
+[[lean_lib]]
+name = "PhaseTolerance"
+
+[[lean_lib]]
+name = "RelativeCostProjection"
+
+[[lean_lib]]
+name = "LocalBlochLift"
+
+[[lean_lib]]
+name = "LocalBlochTrace"
+
+[[lean_lib]]
+name = "LocalBlochQubit"
+
+[[lean_lib]]
+name = "BoundedFamily"
+
+[[lean_lib]]
+name = "VarianceTestGroup"
+
+[[lean_lib]]
+name = "CliffordPair"
+
+[[lean_lib]]
+name = "CommutatorPriceFinite"
+
+[[lean_lib]]
+name = "RelativeCost"
+
+[[lean_lib]]
+name = "RelativeCostTrial"
+
+[[lean_lib]]
+name = "SourcePhase"
+
+[[lean_lib]]
+name = "LocalBlochFull"
+
+[[lean_lib]]
+name = "AffineAverage"
+
+[[lean_lib]]
+name = "SpinPaths"
+
+[[lean_lib]]
+name = "CommutatorPrice"
+
+[[lean_lib]]
+name = "RelativeCostFock"
+
+[[lean_lib]]
+name = "EnergySelection"
+
+[[lean_lib]]
+name = "PauliExample"
+
+[[lean_lib]]
+name = "SpinTaylor"
+
+[[lean_lib]]
+name = "FockLoss"
+
+[[lean_lib]]
+name = "PauliExampleExpansion"
+
+[[lean_lib]]
+name = "LocalBlochGenerator"
+
+[[lean_lib]]
+name = "PauliFlow"
+
+
+[[lean_lib]]
+name = "CostAttainLimit"
+
+[[lean_lib]]
+name = "CostAttainDeficit"
+
+[[lean_lib]]
+name = "SegalExpBase"
+
+[[lean_lib]]
+name = "HermitianTest"
+
+[[lean_lib]]
+name = "WeylModes"
+
+[[lean_lib]]
+name = "CostAttainFill"
+
+[[lean_lib]]
+name = "SegalExpData"
+
+[[lean_lib]]
+name = "HermitianTestFlow"
+
+[[lean_lib]]
+name = "WeylJets"
+
+[[lean_lib]]
+name = "WeylLimits"
+
+[[lean_lib]]
+name = "SourceGraph"
+
+[[lean_lib]]
+name = "WeylModesField"
+
+[[lean_lib]]
+name = "CostAttain"
+
+[[lean_lib]]
+name = "SegalExp"
+
+[[lean_lib]]
+name = "SourceGraphTail"
+
+[[lean_lib]]
+name = "WeylModesFree"
+
+[[lean_lib]]
+name = "WeylModesPacket"
+
+[[lean_lib]]
+name = "CostAttainFock"
+
+[[lean_lib]]
+name = "SegalExpGroup"
+
+[[lean_lib]]
+name = "WeylEnergy"
+
+[[lean_lib]]
+name = "SourceGraphField"
+
+[[lean_lib]]
+name = "SegalExpGraph"
+
+[[lean_lib]]
+name = "CompleteSquare"
+
+[[lean_lib]]
+name = "SourceGraphRelative"
+
+[[lean_lib]]
+name = "SegalExpShift"
+
+[[lean_lib]]
+name = "SourceClosure"
+
+[[lean_lib]]
+name = "SegalExpWeyl"
+
+[[lean_lib]]
+name = "FockSource"
+
+[[lean_lib]]
+name = "SegalExpProduct"
+
+[[lean_lib]]
+name = "GraphCore"
+
+[[lean_lib]]
+name = "WeylGround"
+
+[[lean_lib]]
+name = "SegalExpProductLabels"
+
+[[lean_lib]]
+name = "CoherentVac"
+
+[[lean_lib]]
+name = "CyclicKets"
+
+[[lean_lib]]
+name = "WeylLadder"
+
+[[lean_lib]]
+name = "CoherentVacInner"
+
+[[lean_lib]]
+name = "CoherentSpace"
+
+[[lean_lib]]
+name = "CoherentGraph"
+
+[[lean_lib]]
+name = "CoherentGeneration"
+
+[[lean_lib]]
+name = "SpinSource"
+
+[[lean_lib]]
+name = "ExponentialCore"
+
+
+[[lean_lib]]
+name = "OptimalRay"
+
+[[lean_lib]]
+name = "PhaseAtoms"
+
+[[lean_lib]]
+name = "PhaseRigidNormal"
+
+[[lean_lib]]
+name = "ProgramCoherence"
+
+[[lean_lib]]
+name = "StoneCompare"
+
+[[lean_lib]]
+name = "StoneLimitStrong"
+
+[[lean_lib]]
+name = "StoneRegular"
+
+[[lean_lib]]
+name = "StoneResolventDense"
+
+[[lean_lib]]
+name = "OptimalCertificateBlocks"
+
+[[lean_lib]]
+name = "WaterLevel"
+
+[[lean_lib]]
+name = "PhaseClip"
+
+[[lean_lib]]
+name = "FockAtomsBranch"
+
+[[lean_lib]]
+name = "PhaseRigid"
+
+[[lean_lib]]
+name = "ProgramCoherenceStates"
+
+[[lean_lib]]
+name = "StoneLimit"
+
+[[lean_lib]]
+name = "StoneApproximation"
+
+[[lean_lib]]
+name = "StoneResolvent"
+
+[[lean_lib]]
+name = "OptimalCertificate"
+
+[[lean_lib]]
+name = "WaterLevelCrossing"
+
+[[lean_lib]]
+name = "FockAtoms"
+
+[[lean_lib]]
+name = "SharedPhaseResidual"
+
+[[lean_lib]]
+name = "ProgramCoherenceBalanced"
+
+[[lean_lib]]
+name = "StoneExistence"
+
+[[lean_lib]]
+name = "InvariantCapRestricted"
+
+[[lean_lib]]
+name = "WaterLevelFinite"
+
+[[lean_lib]]
+name = "SharedPhase"
+
+[[lean_lib]]
+name = "ProgramCoherenceFock"
+
+[[lean_lib]]
+name = "ProgramCoherenceQubit"
+
+[[lean_lib]]
+name = "InvariantCapBlock"
+
+[[lean_lib]]
+name = "WaterLevelFloor"
+
+[[lean_lib]]
+name = "SharedPhaseOne"
+
+[[lean_lib]]
+name = "InvariantCapBasis"
+
+[[lean_lib]]
+name = "WaterLevelAtomic"
+
+[[lean_lib]]
+name = "SharedPhaseZero"
+
+[[lean_lib]]
+name = "InvariantCap"
+
+[[lean_lib]]
+name = "OptimalSchedule"
+
+[[lean_lib]]
+name = "FockActive"
+
+[[lean_lib]]
+name = "OneAtom"
+
+[[lean_lib]]
+name = "OptimalVector"
+
+[[lean_lib]]
+name = "FockActiveFixed"
+
+[[lean_lib]]
+name = "OneAtomFull"
+
+[[lean_lib]]
+name = "OneAtomZero"
+
+[[lean_lib]]
+name = "OptimalFormula"
+
+[[lean_lib]]
+name = "OptimalUniqueness"
+
+[[lean_lib]]
+name = "StoneDichotomy"
+
+[[lean_lib]]
+name = "OptimalActive"
+
+[[lean_lib]]
+name = "NoOverlap"
+
+[[lean_lib]]
+name = "FockExactPrice"
+
+[[lean_lib]]
+name = "GeneralPrice"
+
+
+[[lean_lib]]
+name = "GraphSpectrumInverse"
+
+[[lean_lib]]
+name = "LatResidual"
+
+[[lean_lib]]
+name = "LatTolerance"
+
+[[lean_lib]]
+name = "LatticeNecBase"
+
+[[lean_lib]]
+name = "MeasureModel"
+
+[[lean_lib]]
+name = "LatGraphSpectrum"
+
+[[lean_lib]]
+name = "LatMeasureUnique"
+
+[[lean_lib]]
+name = "LatSmoothExample"
+
+[[lean_lib]]
+name = "LatticeNecOrbit"
+
+[[lean_lib]]
+name = "MeasureAlgebra"
+
+[[lean_lib]]
+name = "ProjectionSetsRamps"
+
+[[lean_lib]]
+name = "RealModel"
+
+[[lean_lib]]
+name = "LatResolventNormal"
+
+[[lean_lib]]
+name = "LatticeNec"
+
+[[lean_lib]]
+name = "MeasureStrong"
+
+[[lean_lib]]
+name = "ProjectionSetsBorel"
+
+[[lean_lib]]
+name = "NormalModel"
+
+[[lean_lib]]
+name = "LatResolvent"
+
+[[lean_lib]]
+name = "MeasureLimits"
+
+[[lean_lib]]
+name = "LatEvolutionScalar"
+
+[[lean_lib]]
+name = "LatTruncation"
+
+[[lean_lib]]
+name = "Expectation"
+
+[[lean_lib]]
+name = "MomentIntegral"
+
+[[lean_lib]]
+name = "ProjectionSets"
+
+[[lean_lib]]
+name = "LatEvolutionDerivative"
+
+[[lean_lib]]
+name = "LatSupport"
+
+[[lean_lib]]
+name = "MomentDomain"
+
+[[lean_lib]]
+name = "ProjectionLawAdjoint"
+
+[[lean_lib]]
+name = "ProjectionSetsFunctions"
+
+[[lean_lib]]
+name = "LatEvolution"
+
+[[lean_lib]]
+name = "ProjectionLawCountable"
+
+[[lean_lib]]
+name = "LatBorelIntegral"
+
+[[lean_lib]]
+name = "EnergySymbols"
+
+[[lean_lib]]
+name = "ProjectionLaw"
+
+[[lean_lib]]
+name = "EnergyModel"
+
+[[lean_lib]]
+name = "LatPvmSupport"
+
+[[lean_lib]]
+name = "LatticeTheorem"
+
+[[lean_lib]]
+name = "SpectralResolution"
+
+[[lean_lib]]
+name = "SpinAnalyticEndpoint"
+
+[[lean_lib]]
+name = "LatFirstMoment"
+
+[[lean_lib]]
+name = "SpectralExistence"
+
+[[lean_lib]]
+name = "SpectralUniqueness"
+
+[[lean_lib]]
+name = "UnboundedSpectralTheorem"
+
+[[lean_lib]]
+name = "VectorLattice"
+
+[[lean_lib]]
+name = "LatticeStability"
+
+[[lean_lib]]
+name = "LatRotation"
+
+[[lean_lib]]
+name = "PaperOneSpectral"
+
+[[lean_lib]]
+name = "ReadingPaths"
+
+[[lean_lib]]
+name = "ReadingDynamics"
+
+[[lean_lib]]
+name = "ReadingModels"
+
+[[lean_lib]]
+name = "ReadingTrace"
+
+[[lean_lib]]
+name = "ReadingSpectrum"
+
+[[lean_lib]]
+name = "ReadingBridge"
+
+[[lean_lib]]
+name = "ReadingConsequences"
+
+[[lean_lib]]
+name = "OrbitFlow"
+
+[[lean_lib]]
+name = "OrbitPeriod"
+
+[[lean_lib]]
+name = "OrbitLocal"
+
+[[lean_lib]]
+name = "OrbitSeam"
+
+[[lean_lib]]
+name = "OrbitKilling"
+
+[[lean_lib]]
+name = "OrbitCylinder"
+
+[[lean_lib]]
+name = "OrbitConnection"
+
+[[lean_lib]]
+name = "OrbitRotation"
+
+[[lean_lib]]
+name = "OrbitBridge"
+
+[[lean_lib]]
+name = "OrbitInputs"
+
+[[lean_lib]]
+name = "OrbitReadout"
+
+[[lean_lib]]
+name = "PeriodGroups"
+
+[[lean_lib]]
+name = "PeriodLevels"
+
+[[lean_lib]]
+name = "PeriodFlow"
+
+[[lean_lib]]
+name = "PeriodCharacter"
+
+[[lean_lib]]
+name = "PeriodRotation"
+
+[[lean_lib]]
+name = "PeriodFigure"
+
+[[lean_lib]]
+name = "PeriodCovariance"
+
+[[lean_lib]]
+name = "PeriodRepresentation"
+
+[[lean_lib]]
+name = "PeriodGenerator"
+
+[[lean_lib]]
+name = "PeriodProbes"
+
+[[lean_lib]]
+name = "PeriodConverse"
+
+[[lean_lib]]
+name = "PeriodBridge"
+
+[[lean_lib]]
+name = "PeriodSynthesis"
+
+[[lean_lib]]
+name = "PeriodStability"
+
+[[lean_lib]]
+name = "PeriodCommutant"

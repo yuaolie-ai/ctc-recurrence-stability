@@ -1,0 +1,16 @@
+Loaded 322 project modules with 5064 declarations (3957 theorem entries, including generated lemmas).
+External direct imports: 71. Unsafe/partial entries excluded by replay: 1345. Identical-name/type repeats: 5.
+No project module or declaration in the starting environment. Replaying...
+Replayed 30 modules (through Joint42).
+Replayed 60 modules (through Complete42).
+Replayed 90 modules (through UnboundedFamily).
+Replayed 120 modules (through MixedRegister).
+Replayed 150 modules (through VarianceTestGroup).
+Replayed 180 modules (through CostAttain).
+Replayed 210 modules (through PhaseAtoms).
+Replayed 240 modules (through InvariantCapBasis).
+Replayed 270 modules (through LatResolventNormal).
+Replayed 300 modules (through UnboundedSpectralTheorem).
+Replayed 322 modules (through OrbitReadout).
+Transitive axiom union: #[propext, Quot.sound, Classical.choice]
+Kernel replay passed for 5064 project declarations.

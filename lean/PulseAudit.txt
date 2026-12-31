@@ -1,0 +1,33 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Local detector pulses on closed timelike curves | Aolie Yu
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+4 new modules | 17 dependency reports | -j2 -DwarningAsError=true
+Lean path: isolated output directory, archived baseline build directories, Mathlib and its dependencies.
+Baseline: 106 cached modules. All 106 source files byte-identical to CTC_Recurrence_Relative_Phases_Lean.zip.
+Original zip SHA-256 90083d719859b91ab26508adc11210edf7778415f835ed1a329701ebccd88a00
+The audit below concerns only the 4 new modules. For statements inspect the named Lean files.
+
+Window.lean  exit=0  reports=2  sha256=c5531cf1facffb791681507fc27dbbeaeaca806ac679f9004e90190c22fdf05f
+'Detector.Pulse.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SwitchedDyson.lean  exit=0  reports=5  sha256=b26bdb9516d79102136a537080249687a752638b10535ee1440ba01889b30cf0
+'Detector.Pulse.Probe.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Probe.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Probe.matrix_element' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Probe.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Probe.exists_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PulseObstruction.lean  exit=0  reports=5  sha256=90a5a2b1fc183443acc833d9c00db127c2ae590c2a9586da0158674457bde25f
+'Detector.Pulse.Probe.cannot_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Probe.finite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Probe.one_preparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Probe.nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.no_ctc' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalDetector.lean  exit=0  reports=5  sha256=82a1a7d7ab957735310765ecc097f7fde3cc197bcc8bc4e9f549ac1800b9e7f6
+'Detector.Pulse.Qubit.hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Qubit.z_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Qubit.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Qubit.detector_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pulse.Qubit.no_ctc_detector' depends on axioms: [propext, Classical.choice, Quot.sound]

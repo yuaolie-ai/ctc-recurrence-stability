@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using the manuscript or its formalization."
+title: "Structural instability of exact quantum recurrence on a closed timelike curve"
+authors:
+  - family-names: "Yu"
+    given-names: "Aolie"
+version: "1.0.0"
+date-released: 2026-12-31
+repository-code: "https://github.com/yuaolie-ai/ctc-recurrence-stability"
+license:
+  - CC-BY-4.0
+  - MIT
+preferred-citation:
+  type: generic
+  title: "Structural instability of exact quantum recurrence on a closed timelike curve"
+  authors:
+    - family-names: "Yu"
+      given-names: "Aolie"
+  year: 2026
+  version: "1.0.0"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25835198"
+  url: "https://doi.org/10.5281/zenodo.25835198"

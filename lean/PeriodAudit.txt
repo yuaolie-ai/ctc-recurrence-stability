@@ -1,0 +1,141 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+PeriodGroups.lean
+'Detector.Periods.multiple_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.least_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.scalar_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.quantum_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.quantum_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.no_least_for_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.no_least_for_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.grid_of_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.one_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.fixed_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodLevels.lean
+'Detector.Periods.wave_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.wave_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.apply_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.scalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.transmission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.exact_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.illustration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.reading_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Levels.half_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodFlow.lean
+'Detector.Periods.Geometry.event_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Geometry.full_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Geometry.least_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Geometry.periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Geometry.rescale_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodCharacter.lean
+'Detector.Periods.Character.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Character.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Character.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodRotation.lean
+'Detector.Periods.Helix.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.cartesian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.off_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.on_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.lapse_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.proper_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.full_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.distinct_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Helix.translation_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodFigure.lean
+'Detector.Periods.Figure.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.common_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.first_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Figure.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodCovariance.lean
+'Detector.Periods.Axial.expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.statistics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodRepresentation.lean
+'Detector.Periods.Symmetry.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Symmetry.same_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Symmetry.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Symmetry.divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Symmetry.orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Symmetry.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Symmetry.realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Symmetry.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodGenerator.lean
+'Detector.Periods.Axial.dilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.domains' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodProbes.lean
+'Detector.Periods.Axial.test_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.test_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.test_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.test_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.test_observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.test_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodConverse.lean
+'Detector.Periods.Axial.shifted_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodBridge.lean
+'Detector.Periods.Bridge.fixed_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Bridge.frame_adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Bridge.circle_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Bridge.incl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Bridge.periods_and_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodSynthesis.lean
+'Detector.Periods.Axial.total_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.gavassino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.period_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.figure_incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.half_turn_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.missing_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodStability.lean
+'Detector.Periods.Stability.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Stability.containment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Stability.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Stability.instability_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Stability.null_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Stability.gap_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PeriodCommutant.lean
+'Detector.Periods.Axial.separated_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.commutes_at_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.sector_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.unit_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.heisenberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.sector_calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Periods.Axial.sector_gavassino' depends on axioms: [propext, Classical.choice, Quot.sound]
+

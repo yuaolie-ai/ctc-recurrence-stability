@@ -1,0 +1,72 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Quantum recurrence and relative phases without spin-flip assumptions | Aolie Yu
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+9 new modules | 46 dependency reports | -j2 -DwarningAsError=true
+Lean path: isolated output directory, archived baseline build directories, Mathlib and its dependencies.
+Baseline: 97 cached modules. All 97 source files byte-identical to CTC_Transverse_Instability_Lean.zip.
+Original zip SHA-256 2c0d2e82fd5eae4418e21923dbca8c4d0e89210b8163a795fd9c4b8da17b543a
+The audit below concerns only the 9 new modules. For statements inspect the named Lean files.
+
+Average.lean  exit=0  reports=8  sha256=5abfdd39b4d634b1f81a270b7801976736798552bc99a64dde85f48150cfda14
+'Detector.General.rotating_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.rotating_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.rotating_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.rotating_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.average_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.average_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.average_commuting' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseGap.lean  exit=0  reports=3  sha256=8452a4cc39b518757abc44a9f48732b6dc83f02b2b89b13a3334fccd40eaeece
+'Detector.General.phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.phase_gap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.phase_gap_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ScalarCriterion.lean  exit=0  reports=1  sha256=a35abe019bdefb799298eb2365910899719dc1b3015ffd8ee6732acfad73a1c2
+'Detector.General.nonscalar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GeneralFamily.lean  exit=0  reports=7  sha256=b41369d1a47f1fc417db224044150b783b3054661d25a1f7276f567c3c4644ed
+'Detector.General.Family.K_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.family_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.step_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.step_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.returns_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.closed_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GeneralInstability.lean  exit=0  reports=8  sha256=c8109752707dd45eafc2c6779d8add9c452d0b458a730bbe6d4fa5f190e85296
+'Detector.General.Family.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.amplitude_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.broken_on_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.analytic_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.isolated_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.detected_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.general_instability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EndpointPhase.lean  exit=0  reports=3  sha256=dc5e256bee846058daf038d42ae17cdfdbcaeba1ff4ee6cea2a22aca62284475
+'Detector.General.Family.step_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.phase_diff_near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LongitudinalControl.lean  exit=0  reports=7  sha256=beb30ea7553ec1ea1d40b406eb9d6528b09f41ad6d389e6a0b35d42745d26fb3
+'Detector.General.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.no_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.control_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.control_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.control_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.exact_control_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.fock_no_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ConditionalPhase.lean  exit=0  reports=2  sha256=522b3ae2025d69aa2c5555f35b71f28def37f11adfd80b37a941016e18c5cffc
+'Detector.General.shift_punctured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.linear_field_phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpinIndependent.lean  exit=0  reports=7  sha256=b4d7bd81247f1bac1a26fd660478f528f2d8d7e05a725686a2937580ae3f1c32
+'Detector.General.Family.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.different_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.diagonal_instability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Family.general_instability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.phase_gap_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.fock_no_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.linear_field_phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

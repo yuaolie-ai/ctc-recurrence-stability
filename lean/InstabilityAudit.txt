@@ -1,0 +1,134 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Structural instability under transverse perturbations | Aolie Yu
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+16 new modules | 94 dependency reports | -j2 -DwarningAsError=true
+Lean path: isolated output directory, archived baseline build directories, Mathlib and its dependencies.
+Baseline: 81 cached modules. All 81 source files byte-identical to CTC_Theorem42_Full_Lean.zip.
+Original zip SHA-256 df60e381f66998d0ba001d4d24288c3fda9ebff2cccb5e986b5d4fc8d78cb08c
+The audit below concerns only the 16 new modules. For statements inspect the named Lean files.
+
+GenericDirections.lean  exit=0  reports=6  sha256=6489f89d09ed4ee8cc3747314332f9b0c481ea19589a3f6f8129f8509c54ebf8
+'Detector.Instability.ray_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.eventually_line_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.directions_open_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.ray_failure_in_nhds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.failure_in_open_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.structural_instability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FixedGap.lean  exit=0  reports=6  sha256=856f75542e3645bd8ee34cafb7ac49cd445cec6f17495713b81a3b1421c52bd2
+'Detector.Return.fixed_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.fixed_op_gap_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.fixed_op_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.pure_op_le_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.fixed_trace_gap_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.fixed_trace_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OrbitEstimate.lean  exit=0  reports=2  sha256=3723f356dea5a6a0637bd3dfdfe9d4fa4a0a246a894287d4b139d8018139d0be
+'Detector.Instability.orbit_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.orbit_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StrongDyson.lean  exit=0  reports=9  sha256=5a0bd3ef9f235fe5fba25c44b229872052af4889a63c5c22ba0e574c9842c992
+'Detector.Instability.strong_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.strong_time_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.strongly_continuous_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.dyson_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.strong_dyson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.dyson_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.orbit_from_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.cross_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.dyson_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RayAnalytic.lean  exit=0  reports=4  sha256=2bb49781068e7c5d79da461a4ecc2d68e58f22fa594e9d6a91cb4e06099a3ae7
+'Detector.Instability.analytic_of_ray_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.eventually_ray_ne_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.dense_of_analytic_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.dense_of_ray_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ResonantBackground.lean  exit=0  reports=9  sha256=11b8518ee6b11f5ff680de209c50ded0c934a7bbe0c9d254f404533a9920f680
+'Detector.Instability.Background.orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.detected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.generic_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.rotating_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.rotating_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.rotating_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.first_element' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.first_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UnboundedGap.lean  exit=0  reports=3  sha256=7722a89e790ddc26213a64abb8c3765ec508967c8b3f26d9f558afcc4f12a804
+'Detector.Instability.orbit_transition_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.orbit_commutant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.unbounded_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StructuralInstability.lean  exit=0  reports=10  sha256=5421bd6af20becc9329802ebfa3f83f6222397343a6c96db6d53729fbdbae8c8
+'Detector.Instability.Background.family_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.step_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.step_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.step_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.returns_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.amplitude_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.broken_on_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.unstable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UnboundedFamily.lean  exit=0  reports=3  sha256=1079e98748f46a67424fafe4eb7660bc9917cd45801364684c06e300044fb4e4
+'Detector.Instability.orbit_on_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.unbounded_ray_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.unbounded_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GlobalInstability.lean  exit=0  reports=11  sha256=22aa390cb68e7ae05029c78a35cc66dd5b74471081fcfc8e516391e1805a3458
+'Detector.Instability.coefficient_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.amplitude_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.analytic_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.isolated_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.step_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.closed_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.closed_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.generic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.generic_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.global_instability' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Dressing.lean  exit=0  reports=9  sha256=8afdd5580d63bd8a84f073ca9ff7cd9d0be24465d98c4d79a282a92b04ddc4c7
+'Detector.Instability.Background.dress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.dress_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.dress_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.rephase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.rephase_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.rephase_rotating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.energyShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.energyShift_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.Background.energyShift_rotating' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DisplacedMatrix.lean  exit=0  reports=3  sha256=f625ca2d41c42030b86beae92a09cf5686f32bf4761dc702614f02a9379a0442
+'Detector.Instability.overlap_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.displaced_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.mixed_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AutonomousOrbit.lean  exit=0  reports=3  sha256=8146637a48887fd4ce59f8d6cf10a25f6be335fd99756027873fff7c33c506ff
+'Detector.Instability.centerOrbit_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.centerOrbit_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.autonomous_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockBackground.lean  exit=0  reports=8  sha256=0ee557c23b99b14f4acea52e76b851846283e985475273cefb89b65ecf8e8a3c
+'Detector.Instability.FockBackground.spin_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.autonomous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.unstable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.cutoff_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.cutoff_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockGenerator.lean  exit=0  reports=5  sha256=56fa1688309c99c2f90956b45abe91bbf3337324795fda7f0176529fb8f0d263
+'Detector.Instability.FockBackground.shell_excited' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.shell_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.field_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.on_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.common_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Instability.lean  exit=0  reports=3  sha256=c258f668fbc0e8bcc32793b6c1f609585418746cc91432da1125c970fce2192f
+'Detector.Instability.FockBackground.dressed_instability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.uncut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Instability.FockBackground.original_smearing' depends on axioms: [propext, Classical.choice, Quot.sound]

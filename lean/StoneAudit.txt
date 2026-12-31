@@ -1,0 +1,270 @@
+Lean 4.19.0 | Aolie Yu | Stone theorem, exact preparation cost and uniqueness
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Prior archive SHA-256 c77789a4dbd4068dff172b996ffd521c5709c8f465281542dba2541a5e025f8e
+208 previous modules reused. 49 new modules compiled in a separate build directory.
+lean -j2 -DwarningAsError=true | 150 distinct declarations checked with #print axioms.
+Only propext, Classical.choice and Quot.sound in those axiom reports.
+The distribution includes the project sources and the replay driver separately.
+
+Loaded 257 project modules with 4365 declarations (3396 theorem entries, including generated lemmas).
+External direct imports: 48. Unsafe/partial entries excluded by replay: 1199. Identical-name/type repeats: 3.
+No project module or declaration in the starting environment. Replaying...
+Replayed 30 modules (through Joint42).
+Replayed 60 modules (through Complete42).
+Replayed 90 modules (through UnboundedFamily).
+Replayed 120 modules (through MixedRegister).
+Replayed 150 modules (through VarianceTestGroup).
+Replayed 180 modules (through CostAttain).
+Replayed 210 modules (through PhaseAtoms).
+Replayed 240 modules (through InvariantCapBasis).
+Replayed 257 modules (through GeneralPrice).
+Transitive axiom union: #[propext, Quot.sound, Classical.choice]
+Kernel replay passed for 4365 project declarations.
+
+OptimalRay.lean  exit=0  reports=3  sha256=91f83bb616bc685c0600a9e500cd286868c5792049fa3439eae316b874d0d5d8
+'Detector.Marginal.ray_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.ray_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.one_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseAtoms.lean  exit=0  reports=5  sha256=eb36d04cfc6a24795edfad2822738d0abf7ad8e99c092f699061fb6be55efb4a
+'Detector.Marginal.eigPart_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.atom_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.axis_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.axis_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.phase_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseRigidNormal.lean  exit=0  reports=3  sha256=838c4eeb899e67ed162379d0ac20ac75303895c8dc11ae65add7fa63b8aad0f4
+'Detector.Marginal.phase_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.phase_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.phase_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProgramCoherence.lean  exit=0  reports=2  sha256=8f2e8d6b42ccea18a515a9751163ab4c38b864bf353cc6cc67c70897b4f223ea
+'Detector.Marginal.diagonal_of_phase_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.program_unique_of_phase_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneCompare.lean  exit=0  reports=5  sha256=e5031db9897dea250ad19683a79b2125d05bb936710ce29dacdf34d6255fe2a5
+'Detector.Stone.bounded_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.bounded_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.bounded_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.bounded_pair_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.bounded_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneLimitStrong.lean  exit=0  reports=6  sha256=62c3b3f5fb77068d0789b3f807585352179b063f155173797c5f4c06e3526785
+'Detector.Stone.orbit_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.orbit_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.strong_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.strong_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.strong_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.strong_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneRegular.lean  exit=0  reports=7  sha256=733c9bac70dc54224eb50fd1ab5389ca23070eb23a3f6016759dd32d0443aa22
+'Detector.Stone.Reg.dual_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.Reg.dual_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.Reg.on_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.Reg.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.Reg.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.Reg.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.Reg.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneResolventDense.lean  exit=0  reports=2  sha256=dc6673dcd00111c8024e4b56d7ed3a383d338742f4b045029ac526bf4e9957fa
+'Detector.Stone.shift_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.graph_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OptimalCertificateBlocks.lean  exit=0  reports=1  sha256=0b41db8df10225f3778fb32163bb725ef71d91ebb07b3f18c29d8cbe171200bc
+'Detector.Marginal.compress_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WaterLevel.lean  exit=0  reports=1  sha256=0007db71652751bc7bf35100e7d3ee61424e0efc8a4815a7571c81020143e123
+'Detector.Marginal.water_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseClip.lean  exit=0  reports=5  sha256=800b28a6897090eeaf6e5ff0e9053c28bdd6d1bcff116c2ad407ff4370baef59
+'Detector.Marginal.clipped_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.clipped_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.clipped_inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.atom_bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.clipped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockAtomsBranch.lean  exit=0  reports=3  sha256=7b6115270753e7ff61b6e89bf7fc846b2cf176da9ecb19a7c8cb6922ed6e2206
+'Detector.Marginal.slope_phase_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.atom_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.branch_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseRigid.lean  exit=0  reports=3  sha256=6c53fa59508c8739ff6bc691c82cb82f48e0af26a6690ac725b58da9705c7023
+'Detector.Marginal.phase_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.phase_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.phase_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProgramCoherenceStates.lean  exit=0  reports=6  sha256=9e7bf7d80b7a9c371c4dacdd2101dbac2a286df92879724cbe73c31ac347b49f
+'Detector.Marginal.coupled_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.coupled_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.coupled_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.projection_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.coupled_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.coupled_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneLimit.lean  exit=0  reports=3  sha256=f94ecb02031c47d3149583cd4227b81df813661784f615276f230b5d96ad52c1
+'Detector.Stone.strong_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.limit_group_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.limit_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneApproximation.lean  exit=0  reports=3  sha256=3576325fc0e83e05365b463ddafde89ef769c36b97861885b2969a3c001bbb30
+'Detector.Stone.contract_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.reg_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.approximants' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneResolvent.lean  exit=0  reports=2  sha256=a6ce3c33834add2f0d9b13721edc9b0bdf70ec62ae4d4d73ff47f714f7151021
+'Detector.Stone.res_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.resolvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OptimalCertificate.lean  exit=0  reports=1  sha256=10c85fe18a16d6c3ed1ae92d2906f431befe69f5472eb3236f29dae989cbb390
+'Detector.Marginal.optimal_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WaterLevelCrossing.lean  exit=0  reports=5  sha256=180ea44bbc5e7669e3ddb01db8c43ef965f95f3020474bf47c0aace9735da950
+'Detector.Marginal.excess_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.water_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.water_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.water_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.water_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockAtoms.lean  exit=0  reports=1  sha256=d159ffb99a3abff1020ef22ce09ca08728b861988ee7a103c34e3c34f9d54a49
+'Detector.Marginal.fock_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SharedPhaseResidual.lean  exit=0  reports=4  sha256=cd8766634f1e73d1c026a29d7e6db06bb6467b4b016957c60164f189716a5f3d
+'Detector.Marginal.addResidual_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.addResidual_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.addResidual_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.addResidual_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProgramCoherenceBalanced.lean  exit=0  reports=2  sha256=a71883626d44c2f68515260ae9f65cacb50dd3ab760790e1c53002dc11a110ba
+'Detector.Marginal.signed_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.balanced_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneExistence.lean  exit=0  reports=4  sha256=af187526f49af8f2d79f5d626e11c0ed32d7514bff21a86c787ffc0169afb628
+'Detector.Stone.stone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.stone_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.stone_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Stone.stone_perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InvariantCapRestricted.lean  exit=0  reports=1  sha256=c3389812793ed31b70f2f7ce8f08289de9d5824076403ea8fb62fca417337eaf
+'Detector.Marginal.restricted_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WaterLevelFinite.lean  exit=0  reports=1  sha256=5f2203d90ae1b173708c95229ca28b295c60045fa17694a2687cccc2202b0908
+'Detector.Marginal.water_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SharedPhase.lean  exit=0  reports=2  sha256=a6242c2b90f2016fae1af7c40e755f714e34822b5c695fa8499d700e06871c42
+'Detector.Marginal.remove_phase_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.shared_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProgramCoherenceFock.lean  exit=0  reports=3  sha256=8ecef1cfc5ecd9e028bef881b90d774c2b27643dcff52ffb0fcb2d7989906d49
+'Detector.Marginal.duplicate_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.free_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_zero_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProgramCoherenceQubit.lean  exit=0  reports=1  sha256=dedbdbd169e232d6a4ba51ae6b045c76c2fe33f357c0d75787fbed8f25c3802f
+'Detector.Marginal.qubit_nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InvariantCapBlock.lean  exit=0  reports=1  sha256=ea9ef135fac5942bc706a4eb0dccc2c4afa69d7cc314f5e389da03da25600af9
+'Detector.Marginal.unit_on_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WaterLevelFloor.lean  exit=0  reports=2  sha256=e2b1c685ad974f4e05d90c8a2dbb253ff18cec71c6ccb3bcb3c2c1b39178fc2b
+'Detector.Marginal.water_finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.water_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SharedPhaseOne.lean  exit=0  reports=4  sha256=623afa83aa63c62b88ca1c63fcbc9ac8b3764dfd7c07b0a7d9d8af1e20daf356
+'Detector.Marginal.zero_program_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.program_one_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.program_unique_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.program_zero_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InvariantCapBasis.lean  exit=0  reports=1  sha256=0391fe259cd4116449fd4474c6b6afb90ca529a3440270f65a5b797ee8409b02
+'Detector.Marginal.branch_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WaterLevelAtomic.lean  exit=0  reports=1  sha256=2476760887719e50ac93c9d30d2a23d54bc60f33470767a4c91ea33f729ea2b1
+'Detector.Marginal.water_level_atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SharedPhaseZero.lean  exit=0  reports=3  sha256=06066837f7a3ba2fff5065dabd89856b500de0785c96ddf7bd7679d747208628
+'Detector.Marginal.off_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.off_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.program_unique_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+InvariantCap.lean  exit=0  reports=1  sha256=10f61629733243457c9c52c79bd376717dd997f22bfe63a59a7055ea73f5bec1
+'Detector.Marginal.invariant_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OptimalSchedule.lean  exit=0  reports=4  sha256=fda2b533745f40c701dfaa39ca6f996917eb39d5d098c78b24c62aa16bbc1ac5
+'Detector.Marginal.Active.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.active_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockActive.lean  exit=0  reports=2  sha256=bee7fcebf1e8658389eab8a4fc505f7fdeddfa10afc0a3b6bc5678a79cdfe7b1
+'Detector.Marginal.active_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OneAtom.lean  exit=0  reports=4  sha256=942a1af102691279320ffc73ae6de384409adf9fb26c21619b629facada50d80
+'Detector.Marginal.one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.one_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.one_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.one_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OptimalVector.lean  exit=0  reports=8  sha256=ef9e4cfa60e1920760ece8d982b096cd4b2eebb084b2a02d4e90b33b65e2bf26
+'Detector.Marginal.Active.axis_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.on_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.axis_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.witness_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.witness_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.off_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.off_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.eigen_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockActiveFixed.lean  exit=0  reports=2  sha256=57226a6e2db1f98841c7fc2bf11be073ce3328e234df68241ffa2acdef199220
+'Detector.Marginal.exclude_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_active_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OneAtomFull.lean  exit=0  reports=3  sha256=43a7d48333db756f3ffd1275d1364fd4fc8e4c43be0aff158b41d449a5a2c602
+'Detector.Marginal.full_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.full_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.degenerate_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OneAtomZero.lean  exit=0  reports=4  sha256=bc8bd4d119465959857bd3e6e81e177b752e95790ccffee760c4c14072fb5b14
+'Detector.Marginal.realize_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.no_atom_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.no_atom_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.no_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OptimalFormula.lean  exit=0  reports=4  sha256=249ae58dae21933abb039e0ba35f28ecc60ed61858839a128002738b9420cd6e
+'Detector.Marginal.Active.residual_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.off_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.exact_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OptimalUniqueness.lean  exit=0  reports=6  sha256=2c01d814abfadc155d6a029fc5cf5c7a9b7aedd8724882de100cd168ca3410d8
+'Detector.Marginal.Active.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.blocks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.winner_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.on_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StoneDichotomy.lean  exit=0  reports=1  sha256=f14e25cd3e22e1a9cdaba5e4f382aa75b9299ec907741371693a01dc8b3cb7a3
+'Detector.Stone.stone_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OptimalActive.lean  exit=0  reports=4  sha256=b06bfc2e3369f84c4ac58b4b0441fdb73f59b31a811c1108aabf85af7d6cddf7
+'Detector.Marginal.Active.on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.Active.unique_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.spectral_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.zero_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NoOverlap.lean  exit=0  reports=4  sha256=de213eef7f0b1d6411a41532ddd26f60859aec1d266e761499d9a45fe99983bc
+'Detector.Marginal.right_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.program_iff_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.no_overlap_winner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.no_overlap_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockExactPrice.lean  exit=0  reports=3  sha256=9fe5e2b461b42c2c5066954979311de93078242d8e68e41b0f3a943c85ef09b8
+'Detector.Marginal.priced_of_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_two_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GeneralPrice.lean  exit=0  reports=3  sha256=7a5b78065b3d9e475d50bea320aa1bea1ea4f94ec8a2f65ce94d1229258dd42c
+'Detector.Marginal.single_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.price_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_all_couplings' depends on axioms: [propext, Classical.choice, Quot.sound]

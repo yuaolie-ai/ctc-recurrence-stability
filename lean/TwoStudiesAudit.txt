@@ -1,0 +1,43 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Quantum recurrence stability and independent preparation | Aolie Yu
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+6 new modules | 23 dependency reports | -j2 -DwarningAsError=true
+Lean path: isolated output directory, archived baseline build directories, Mathlib and its dependencies.
+Baseline: 125 cached modules. All 125 source files byte-identical to CTC_Autonomy_Lean.zip.
+Original zip SHA-256 41e940d232353c31192d727ce4b2cdd7ac756e0cff3506f67d623b76a7a9e2da
+The audit below concerns only the 6 new modules. For statements inspect the named Lean files.
+
+AnalyticDichotomy.lean  exit=0  reports=6  sha256=31bf9849183820a06166535c6624e9d307a9fafded2caa1bd6a48d62b791df03
+'Detector.General.AnalyticEndpoint.away_from_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.AnalyticEndpoint.dense_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.AnalyticEndpoint.closed_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.AnalyticEndpoint.closed_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.AnalyticEndpoint.instability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.AnalyticEndpoint.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Population.lean  exit=0  reports=2  sha256=1685c8f9bb24785b8ecf3c7b0c4a246fc6ae9bcae49aa4f87b869bf5223276eb
+'Detector.Marginal.one_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MarginalTrial.lean  exit=0  reports=4  sha256=ca41108f0c77ba5a95ecc0caf0dfb897914f7b644ef473af6d7e26b76c94dc91
+'Detector.Marginal.normal_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.normal_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.approx_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.trial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MarginalCost.lean  exit=0  reports=5  sha256=a49429c80029d7c5bf4fef5a319fec8c023bfb8addd43c6a4a2ce1eeefa519fa
+'Detector.Marginal.on_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.uniform_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BlockPreparation.lean  exit=0  reports=4  sha256=c5084d874e0615796ad0b82ea90334effdfb6602f22c2da64dc1953322e4ba2c
+'Detector.Marginal.joint_costs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.compress_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.realize_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.program_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+IndependentPreparation.lean  exit=0  reports=2  sha256=4851d2d7d5fee3ac7ae96e5d4cef86f22af0c7198c7a1f2a16cd816c4f3dab70
+'Detector.Marginal.independent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.joint_fock' depends on axioms: [propext, Classical.choice, Quot.sound]

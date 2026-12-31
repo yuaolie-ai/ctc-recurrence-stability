@@ -1,0 +1,295 @@
+Lean 4.19.0 | Aolie Yu | Recurrence and independent preparation
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Prior archive SHA-256 e253c924615b0c9574001f2edaf07142f66bd137687914641f557309633ba1fb
+131 previous modules reused. 36 new modules compiled in a separate build directory.
+lean -j2 -DwarningAsError=true | 204 distinct declarations checked with #print axioms.
+Only propext, Classical.choice and Quot.sound in those axiom reports.
+The distribution includes the project sources and the replay driver separately.
+
+Loaded 167 project modules with 3738 declarations (2865 theorem entries, including generated lemmas).
+External direct imports: 48. Unsafe/partial entries excluded by replay: 1165. Identical-name/type repeats: 2.
+No project module or declaration in the starting environment. Replaying...
+Replayed 30 modules (through Joint42).
+Replayed 60 modules (through Complete42).
+Replayed 90 modules (through UnboundedFamily).
+Replayed 120 modules (through MixedRegister).
+Replayed 150 modules (through VarianceTestGroup).
+Replayed 167 modules (through PauliFlow).
+Transitive axiom union: #[propext, Quot.sound, Classical.choice]
+Kernel replay passed for 3738 project declarations.
+
+DysonEntire.lean  exit=0  reports=4  sha256=98a697a6b2f1b34c55c4e2dda44cd03c78b3c9ff77108fbc04b910a81de2a4ff
+'Detector.General.Affine.coefficient_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.entire_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.series_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AffineEvolution.lean  exit=0  reports=8  sha256=87434813ad5abf9ce9f77194e9bf9ae2cdea046b35cf273cd3020a40bc224c9b
+'Detector.General.Affine.moving_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.domain_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.duhamel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.vector_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.operator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseToleranceTrace.lean  exit=0  reports=2  sha256=89a3f59a1a9f937709cf7f310e6f5e085694ed141c6f2df5e94ee0a455f7f056
+'Detector.Tolerance.matrix_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.cross_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBloch.lean  exit=0  reports=6  sha256=711c9b33670fa08981697220035b712d852b7fb588eed01767cf8bee3a9767b3
+'Detector.LocalBloch.ball_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.finite_optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.zero_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.capsule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.rotation_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarianceTest.lean  exit=0  reports=15  sha256=c8f0aa7a503e0bd8a4772e5d927c4b695c7a5aad200b771f2adb8f856db2de73
+'Detector.General.Variance.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.centered_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.centered_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.trace_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.spectral_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.phase_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.energy_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.fiber_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.finite_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.scalar_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.return_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.normalized_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.finite_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReturnNull.lean  exit=0  reports=3  sha256=5868118d6eb03753cb728465a7b41b6b3e39edd6e61a2f0edb091996130829f7
+'Detector.General.AnalyticEndpoint.countable_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.AnalyticEndpoint.null_by_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.AnalyticEndpoint.null_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VolterraBound.lean  exit=0  reports=3  sha256=6ccf66c0e1f8b828d1f2854ed160a33d4cc699f85415aeace63cd1561297432b
+'Detector.General.Affine.volterra_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.volterra_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.volterra_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AffineEvolutionGroup.lean  exit=0  reports=18  sha256=b9e6938ca8861dc824e45a40a2f21e1209aeae803dc1148ff564147a8619742f
+'Detector.General.Affine.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.kernel_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.interaction_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.interaction_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.interaction_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.interaction_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.lab_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.lab_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.perturbed_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.perturbed_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.difference_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.generator_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.perturbed_autonomous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.perturbed_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.affine_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseToleranceState.lean  exit=0  reports=5  sha256=baea66b7c617ff0e1b82faaa4cca7befb8238080d0e5516fdfea68de9323df30
+'Detector.Tolerance.normal_evolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.diff_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.residual_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.blend_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBlochJoint.lean  exit=0  reports=7  sha256=dfece3ce912367a2966e2a52ed9d054c5da8c40615bd9b16d00f74b9d6d6fd74
+'Detector.LocalBloch.Reads.ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.W_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.phase_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.test_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.test_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.pinching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AffineAnalytic.lean  exit=0  reports=5  sha256=4ece22ed4202bebd907e29269621159a17c305af8c96c459d50978019309d132
+'Detector.General.Affine.ray_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.ray_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.analytic_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.line_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.physical_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AffineEvolutionDomain.lean  exit=0  reports=9  sha256=bc5a0cd058d88b480cdc98832d3e1f27f8a1590e99c53566710fdbf665ea255e
+'Detector.General.Affine.average_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.dense_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.pair_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.symmetric_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.weak_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.unique_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.perturbed_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.perturbed_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PhaseTolerance.lean  exit=0  reports=8  sha256=2199091e9f481f4a75781cc63a6618d8d5d8415714026c49d28ea2d56d6caa33
+'Detector.Tolerance.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.price_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.attainable_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.sharp_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.exact_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.target_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.cost_small_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.cost_small_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RelativeCostProjection.lean  exit=0  reports=3  sha256=31f9ff3643ae34a1647812f3f8653f688808c7ec519b62a1c0bff2c31434089d
+'Detector.Marginal.projection_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.state_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.plus_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBlochLift.lean  exit=0  reports=6  sha256=56feb0c074912d4f3d69e6c18cb7d9165a7aca151cb5ad8e14b5a3a4e443ab80
+'Detector.LocalBloch.joint_capsule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.joint_local_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.joint_finite_optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.joint_zero_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBlochTrace.lean  exit=0  reports=7  sha256=935561539d385b07965fef47dc928f1a841cb80983d8c719260f65dc6a6d0311
+'Detector.LocalBloch.all_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.read_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.den_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.den_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.dual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.within_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBlochQubit.lean  exit=0  reports=2  sha256=258964c89c4ca42291da9784afbae4a5a33161e6d32b93210c4014a9b7c8b230
+'Detector.LocalBloch.halfSpin_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.qubit_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BoundedFamily.lean  exit=0  reports=5  sha256=5f294f38c5117ee72ff743b0844c2a3c7f3a6ad680e862451d80c6d420bc1439
+'Detector.General.Affine.generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.unique_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.zero_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.bounded_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.finite_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VarianceTestGroup.lean  exit=0  reports=6  sha256=e58c39976df696931fa13d921806a680154e1ad8fa8bd5770f16ad58042e7f38
+'Detector.General.Variance.eigenphase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.column_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.column_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.column_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.scalar_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Variance.finite_group_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CliffordPair.lean  exit=0  reports=4  sha256=4779a0dde037f328d8d94eb576d6ece0af2bb9c3112353e1c54c608fc324a76d
+'Detector.Clifford.eigen_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Clifford.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Clifford.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Clifford.sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CommutatorPriceFinite.lean  exit=0  reports=6  sha256=b441581566bc3ff951d2cf23ead42197b4c508e4d589c55ba6b1fb3f02710d21
+'Detector.Tolerance.bracket_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.bracket_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.zero_residual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.finite_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.finite_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RelativeCost.lean  exit=0  reports=3  sha256=fea3bdfc9fb8cd20cd2fdd35a7c1eec40d9ed47c6ce388d1177ca3d3f2fc492b
+'Detector.Marginal.on_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.relative_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.joint_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RelativeCostTrial.lean  exit=0  reports=4  sha256=1367ba9e5df81c34f9b77b46b433ab048215b507d740ac4ef639da35a6ee62fe
+'Detector.Marginal.sharp_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.trial_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.sharp_trial_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.sharp_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SourcePhase.lean  exit=0  reports=17  sha256=648c84954011342e96e00e688e014cc7b93f8d58b6622297cc760dfa6a929674
+'Detector.General.Source.analytic_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.shell_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.transformed_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.transformed_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.transformed_autonomous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.sector_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.sector_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.branch_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.phase_diff_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.phase_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.return_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.compensated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.protected_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.transverse_to_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Source.no_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBlochFull.lean  exit=0  reports=3  sha256=badddd3cb5c8b1c100c50c2306e66043a66a44ac45df16a12e45c601378d6982
+'Detector.LocalBloch.canRead_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AffineAverage.lean  exit=0  reports=3  sha256=54dfa5f9d75a0e9f9c198235a19fad20d2a4172c08d1d0240d4473352a7e4745
+'Detector.General.Affine.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.endpoint_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.endpoint_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpinPaths.lean  exit=0  reports=4  sha256=9414b2365075ae84c3c1e619c60ec322f936843680d4d7c8155e1e4eb71b0de7
+'Detector.Clifford.eigen_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Clifford.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Clifford.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Clifford.linear_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CommutatorPrice.lean  exit=0  reports=4  sha256=d29c11f672d79039961b1bc7c5f1e91f3539d711ca6afebb640b80d40d368458
+'Detector.Tolerance.leading_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.leading_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.higher_order_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Tolerance.first_nonscalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RelativeCostFock.lean  exit=0  reports=3  sha256=cceea04ca65101ab16a21f493c62e4150d163254a3b0f5d41bcb1a81e3f201ed
+'Detector.Marginal.uniform_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.fock_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EnergySelection.lean  exit=0  reports=2  sha256=539cb9b443e13ef15e3c414328d6f56e744be07b3118476d007e3be649d12274
+'Detector.General.Affine.energy_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.General.Affine.energy_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PauliExample.lean  exit=0  reports=7  sha256=ff3db3cb1afad485b6c54874d00fdf851c6984c2c9c13ab2432af45829aba8ba
+'Detector.Pauli.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.pauli_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.input_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.balanced_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.linear_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.rotating_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpinTaylor.lean  exit=0  reports=2  sha256=ce59036ed200a7b22f0a9c20e564c1b2766ed32772509794a4ad795173cc7db8
+'Detector.Clifford.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Clifford.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockLoss.lean  exit=0  reports=4  sha256=3a4b9da2f48907cbb683a67a51698e676163ee629bd815de2f4b9d455b3b6899
+'Detector.Marginal.joint_lower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.joint_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.pure_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Marginal.loss_fock' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PauliExampleExpansion.lean  exit=0  reports=2  sha256=938d9b438c1c1d318bc6cdf1d4010bceda5cefbe653492705ee75c950667e994
+'Detector.Pauli.same_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.quadratic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalBlochGenerator.lean  exit=0  reports=9  sha256=b80f68dac6fd05cded2922e63e11d8607cc0a368b1b1a97b1af891f3c86f9e91
+'Detector.LocalBloch.periodGate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.physical_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.physical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.physical_capsule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.physical_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.interaction_sector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.longitudinal_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.on_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.LocalBloch.on_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PauliFlow.lean  exit=0  reports=5  sha256=39ded3eafef6f1b37af6835afce3eb7f5bfa90481cfaa33f17b6e22dd371c141
+'Detector.Pauli.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.ham_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.flow_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]

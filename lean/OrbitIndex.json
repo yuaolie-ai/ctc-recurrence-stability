@@ -1,0 +1,118 @@
+{
+ "OrbitFlow": {
+  "Detector.Orbit.Flow.based": 37,
+  "Detector.Orbit.Flow.D": 40,
+  "Detector.Orbit.Flow.push_zero": 43,
+  "Detector.Orbit.Flow.push_add": 49,
+  "Detector.Orbit.Flow.push_inverse": 61,
+  "Detector.Orbit.Flow.tangent": 66,
+  "Detector.Orbit.Flow.push_generator": 74,
+  "Detector.Orbit.Flow.propagated": 95,
+  "Detector.Orbit.Flow.isometry": 107,
+  "Detector.Orbit.Flow.killing_iff": 114,
+  "Detector.Orbit.Flow.constant_norm": 120
+ },
+ "OrbitPeriod": {
+  "Detector.Orbit.Flow.positive_gap": 18,
+  "Detector.Orbit.Flow.least_return": 30,
+  "Detector.Orbit.Flow.closed_iff": 43,
+  "Detector.Orbit.Flow.all_periods": 51,
+  "Detector.Orbit.Flow.proper_period": 70,
+  "Detector.Orbit.Flow.clock": 88,
+  "Detector.Orbit.Flow.unit_tangent": 99
+ },
+ "OrbitLocal": {
+  "Detector.Orbit.Charts.path_deriv": 22,
+  "Detector.Orbit.Charts.space_deriv": 27,
+  "Detector.Orbit.Charts.variational": 35,
+  "Detector.Orbit.Charts.three_terms": 56
+ },
+ "OrbitSeam": {
+  "Detector.Orbit.Flow.isotropy": 16,
+  "Detector.Orbit.Flow.full_period": 29,
+  "Detector.Orbit.Flow.global_to_orbit": 37,
+  "Detector.Orbit.Seam.same_loop": 50,
+  "Detector.Orbit.Seam.unique": 61,
+  "Detector.Orbit.Seam.ray": 71,
+  "Detector.Orbit.Seam.frame_change": 77,
+  "Detector.Orbit.Seam.invariant": 86,
+  "Detector.Orbit.Seam.any_comparison": 98,
+  "Detector.Orbit.Seam.recalibrate": 105,
+  "Detector.Orbit.Seam.fixed_criterion": 109,
+  "Detector.Orbit.Seam.descends": 120,
+  "Detector.Orbit.Seam.projective_identity": 129,
+  "Detector.Orbit.Seam.projective_return": 135
+ },
+ "OrbitKilling": {
+  "Detector.Orbit.Flow.fixed_zero": 27,
+  "Detector.Orbit.Flow.spatial_id": 30,
+  "Detector.Orbit.Flow.center_velocity": 38,
+  "Detector.Orbit.Flow.center_metric": 43,
+  "Detector.Orbit.Flow.express": 52,
+  "Detector.Orbit.Flow.lie_formula": 88,
+  "Detector.Orbit.Flow.from_PDE": 95,
+  "Detector.Orbit.Flow.local_global": 102,
+  "Detector.Orbit.Flow.covariant": 108
+ },
+ "OrbitCylinder": {
+  "Detector.Orbit.Cylinder.lift_back": 17,
+  "Detector.Orbit.Cylinder.lift_local": 20,
+  "Detector.Orbit.Cylinder.rep_zero": 25,
+  "Detector.Orbit.Cylinder.chart_pt": 32,
+  "Detector.Orbit.Cylinder.moving": 37,
+  "Detector.Orbit.Cylinder.orbit_lift": 43,
+  "Detector.Orbit.Cylinder.derivative": 70,
+  "Detector.Orbit.Cylinder.velocity": 74,
+  "Detector.Orbit.Cylinder.period": 78,
+  "Detector.Orbit.Cylinder.eta_apply": 105,
+  "Detector.Orbit.Cylinder.symmetric": 107,
+  "Detector.Orbit.Cylinder.nondegenerate": 110,
+  "Detector.Orbit.Cylinder.flat_killing": 117,
+  "Detector.Orbit.Cylinder.flat_timelike": 122,
+  "Detector.Orbit.Cylinder.proper": 126,
+  "Detector.Orbit.Cylinder.regular": 134,
+  "Detector.Orbit.Cylinder.pde": 164
+ },
+ "OrbitConnection": {
+  "Detector.Orbit.Charts.raise_index": 18,
+  "Detector.Orbit.Charts.metric_jet": 37,
+  "Detector.Orbit.Charts.coefficients": 58,
+  "Detector.Orbit.Flow.connection": 87
+ },
+ "OrbitRotation": {
+  "Detector.Orbit.Rotation.moving_chart": 24,
+  "Detector.Orbit.Rotation.curve": 32,
+  "Detector.Orbit.Rotation.differential": 62,
+  "Detector.Orbit.Rotation.components": 75,
+  "Detector.Orbit.Rotation.rotation_isometry": 78,
+  "Detector.Orbit.Rotation.killing": 84,
+  "Detector.Orbit.Rotation.global": 90,
+  "Detector.Orbit.Rotation.axis": 96,
+  "Detector.Orbit.Rotation.axis_speed": 105,
+  "Detector.Orbit.Rotation.shorter_orbit": 112
+ },
+ "OrbitBridge": {
+  "Detector.Orbit.Flow.covariant_iff": 30,
+  "Detector.Orbit.Flow.paper_line": 44,
+  "Detector.Orbit.Seam.half_turn": 68,
+  "Detector.Orbit.Seam.phase_modulus": 83,
+  "Detector.Orbit.Seam.fibre_law": 90,
+  "Detector.Orbit.Seam.observable": 97,
+  "Detector.Orbit.Seam.geometry_to_dichotomy": 107,
+  "Detector.Orbit.Comparison.nonscalar": 134,
+  "Detector.Orbit.Comparison.same_geometry": 147
+ },
+ "OrbitInputs": {
+  "Detector.Orbit.Flow.new_speed": 32,
+  "Detector.Orbit.Flow.rescaled_period": 39,
+  "Detector.Orbit.Inputs.noncompact": 85,
+  "Detector.Orbit.Inputs.spatial_circle": 114
+ },
+ "OrbitReadout": {
+  "Detector.Orbit.Seam.up_to_phase": 15,
+  "Detector.Orbit.Seam.symm": 37,
+  "Detector.Orbit.Seam.scalar_independent": 40,
+  "Detector.Orbit.Seam.density_independent": 51,
+  "Detector.Orbit.Seam.distinct_gluings": 63
+ }
+}

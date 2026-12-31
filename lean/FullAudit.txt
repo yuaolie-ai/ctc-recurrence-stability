@@ -1,0 +1,688 @@
+Resonant emission and quantum recurrence on a closed timelike curve
+Aolie Yu | Theorem 4.2 | autonomous unitary groups, Dyson evolution and singular values
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+81 modules | 507 dependency reports | all compiler exit codes 0
+Only propext, Classical.choice and Quot.sound occur in these dependency reports.
+No additional spectral, dynamical or trace-class premise in Smear.theorem42_full.
+The singular-value trace norm and dual formula are proved equivalent. See FullVerification.md.
+Baseline: 60 unchanged modules and 414 reports from tmp/rebuild42 and tmp/specAudit.
+Each baseline SHA-256 was rechecked against its original compilation log.
+New: 21 modules, 93 reports freshly rebuilt in tmp/fullAudit using the baseline and Mathlib.
+There were no imports from the development cache in these builds.
+Arguments: lean -j 3 -DwarningAsError=true -o <build>/<module>.olean output/lean/<module>.lean
+The module logs below are ordered by dependencies. The count excludes the six extra
+dependency inspections in FullStatements.txt. SHA256SUMS covers the distributed files.
+
+output/lean/Detector.lean   SHA256 AA59E7A3FE69FD400F5701DA6B089671868386A41DF2183CC16A0DDF1545A1C2   exit 0
+'Detector.shell_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.dyson_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.dyson_full_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.prob_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.prob_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.population_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.recovery_error_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.recovery_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.no_simultaneous_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.no_affine_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.flip_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.theorem41_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.endpoint_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.incompatible_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.cutoff_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.skew_norm_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.cutoff_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.dysonCoeff_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.dyson_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.bounded_dyson_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.majorant_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.majorant_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.vacuum_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.dysonCoeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.strong_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.hilbert_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.recovery_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.full_period_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.emission_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.excitation_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.radial_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ladder_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.compression_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.ofLadder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.dyson_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.channel_ne_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.no_positive_left_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.no_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.theorem41_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.theorem41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.free_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.population_bigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.core_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.even_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.projected_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/CompactTime.lean   SHA256 C32368311A47A3100570E998FD8569DBE5FE86D02A4C5FB90BACE8571E1BB21F   exit 0
+'Detector.Boson.mode_ccr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.lower_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.create_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.segal_two_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.segal_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.area_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.area_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.area_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.null_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.transform_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.W_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.continuous_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.positive_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.bisolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.quotient_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_ccr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_two_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.p_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.free_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.freeUnitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.FieldCuts.particle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.FieldCuts.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.FieldCuts.vacuumSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.lower_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.adjoint_lower_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.lower_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.A_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.C_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.B_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.B_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.vacuum_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.angular_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.angular_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.field_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.packet_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_real_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.free_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.time_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Profile.B_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.radius_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.project_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.periodic_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.continuous_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.positive_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.periodic_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.field_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.periodic_two_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.periodic_ccr' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Wightman.lean   SHA256 9E735AB9C0DF65F056CA94C618433A1A5807F2EF006046DF788788C905816CEF   exit 0
+'Detector.Shell.periodic_image_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.reg_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.act_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.phase_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.abel_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.exp_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.pulse_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.poisson_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.image_abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.images_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.tail_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.wightman_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.image_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/LocalState.lean   SHA256 73C30A10EB737999A7791672BC3E1ACD95B0CCEE00135CD4ED24A7B0C5947901   exit 0
+'Detector.Shell.resolvent_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.correction_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.correction_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.correction_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kernel_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.smooth_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_hadamard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.f_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.area_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.momentum_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.minkowski_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.momentum_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.diamond_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.localVacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem41_with_local_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.evolution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.response_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/KGReal.lean   SHA256 54D682E87EB19CC56DF5DDACA1127AFDA23D06BAA5304431FE0CF8453543C876   exit 0
+'Detector.Shell.period_kg_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kg_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.deriv_diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.injectLocal_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.localKGLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/KGCone.lean   SHA256 2B101E43F0BCA36D8DDED73E48B5E2EAC8813E3E662465BF1FC8C666A76A037B   exit 0
+'Detector.Shell.shell_dt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.energy_detects_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_energy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.vector_null_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.cone_vector_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.radical_iff_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.signed_cone_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.radical_iff_full_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/KGQuotient.lean   SHA256 94765A2144C8446A38CBDF0FDE0D911C6E63EA2999A35F1A8A0DD821366205EB   exit 0
+'Detector.Shell.kg_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.oneKG_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.global_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_kg_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kernel_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.place_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kernel_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.division_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.division_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.reduced_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.reduced_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.oneReduced_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.restricted_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.global_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/WeylNorm.lean   SHA256 16BA83574B696B44B108FF085B77B3360ABCC68CCC10C3C9FA3ADFA07711E266   exit 0
+'Detector.Shell.growth_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.extend_star_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.box_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.Paired.norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.polynomial_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.complete_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/WeylCCR.lean   SHA256 1B3B49499A2E02FF5AC8592A69D25675EAFAB057C7851628FAF2638854FCA18C   exit 0
+'Detector.Weyl.left_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.left_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.left_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.left_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.Cocycle.maximal_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.Cocycle.W_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Weyl.Cocycle.embeds_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/FLocalCCR.lean   SHA256 72D2496EA0D0EF6D650D151ECEB829283DB8CB117F3411E001D7C1C604655430   exit 0
+'Detector.Shell.weylPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.phase_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.phase_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.phase_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.independent_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.independent_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kg_faithful_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kg_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.restricted_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.reduced_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kg_to_reduced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kgField_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kgField_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kgField_ccr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kgField_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.localCCRResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem41_with_ccr' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Kirchhoff.lean   SHA256 A66D1716FC499EA2399B5211763EEAD66F7B6EEE9351C6E8CB5F359158A1C8D1   exit 0
+'Detector.Shell.kirchhoff_diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kirchhoff_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kirchhoff_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.diamond_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.testOfDiamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.shift_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kirchhoff_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.retarded_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.signed_slice_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/KGBridge.lean   SHA256 634871F494DF1696FB607C88907CB3BBAEF79F90E5EDFC305AE2BADBB56236A4   exit 0
+'Detector.Shell.kirchhoff_spatial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.slice_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.retarded_eq_advanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.retarded_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.division_from_kirchhoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.intrinsic_from_kirchhoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/WaveSlice.lean   SHA256 2C5EC39A2FB67BEA35CFDBD1E5FC020E709DDCB5BC944940BF2A7753EE05A0BA   exit 0
+'Detector.Shell.spatial_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.spatialFT_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/AngularSine.lean   SHA256 EB21E10DD15E61DB6639B0DE4EB607CA03EA09FACB3C648C9202E25451168629   exit 0
+'Detector.Shell.AngularIntegral.ball_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.AngularIntegral.ball_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.AngularIntegral.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.angular_sine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/KirchhoffTransform.lean   SHA256 29C18A65DA5613EFF401DBF3F1FAC14700C57ECC39BE94564A20AA114A8A0CE8   exit 0
+'Detector.Shell.kirchhoff_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kirchhoff_transform_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SpatialDeriv.lean   SHA256 5A2A9E7280D9445104C0E0D9E46FCD47C6ACAFA3E9BE34EE84B8FB7AEC50B498   exit 0
+'Detector.Shell.spatialFT_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.spatialFT_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.spatialFT_kg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SignedSlice.lean   SHA256 C7778ED2F91FA76E6489067DEF42166A91F128A6D2D3646B972AD9843555BE83   exit 0
+'Detector.Shell.event_split_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.planeGap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kirchhoff_slice_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.slice_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/RetardedInverse.lean   SHA256 9CCC8E19410BDDE8F80FD2EE61F4EDF3311B582A87A189D60A4341CF538EDCF3   exit 0
+'Detector.Shell.sineKernel_first_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.retarded_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.spatial_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.retarded_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/IntrinsicKG.lean   SHA256 A2BFEBF804DB53147263D24ADD002BE07E2D7EDB053315268B712F0B74995ED8   exit 0
+'Detector.Shell.diamond_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.diamond_radical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.local_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.diamond_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.intrinsic_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.intrinsic_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.intrinsic_faithful_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.interiorD_iff_tsupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.kg_interiorD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_one_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_nondegenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_reduced_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.open_test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Shell.intrinsic_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/DetectorChannel.lean   SHA256 EAA9D0F7E402A9C46099807C5D8F8E60E230ABF8F31DDB6E20BF35A3384BA3D8   exit 0
+'Detector.ParticleData.Probe.channel_cp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.CompletelyPositive.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.channel_tp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.channel_cptp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.Probe.no_cptp_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SmearProfile.lean   SHA256 903E8114F2EDEA0054EC6692FE876FAF08DE40CE264B8EB7B2051230CDAFF4F0   exit 0
+'Detector.Boson.smear_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Theorem41.lean   SHA256 DEBB419C2AA85DDAEEEC86145D644B7AA914691AD76ABE3545136183C9E1C5F6   exit 0
+'Detector.Boson.Smear.rest_closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.freeJoint_closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.end_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.free_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.nonproduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.obstruction_of_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem41_intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem41_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/PhaseWitness.lean   SHA256 E76FA68370A04CB8396D65F87E3AB86AD3C286F0512FB2FC098B2F56C76D4F37   exit 0
+'Detector.PhaseWitness.cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.PhaseWitness.offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.PhaseWitness.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/TrialState.lean   SHA256 3DAECBDB2DCB60F54CA0C5E7FB07041ED160A1E8FDC72353E21B13CEFD59FB9E   exit 0
+'Detector.Trial.mixture_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Trial.mixture_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Trial.residual_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Trial.mixture_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Trial.mixture_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Trial.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/ResonantBlock.lean   SHA256 E9802920BCDF1AC738DD4B5130F9AB1A9BA836270A21E181A42A8E79F0D764D9   exit 0
+'Detector.Resonant.aligned_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Resonant.orthonormal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Resonant.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Resonant.eigen_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Resonant.nonzero_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Resonant.simple_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Resonant.simple_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/PhaseSplit.lean   SHA256 6DD5EB94DD99470020D81283F9844010A0E0F69B07216DE1E15FEA11AD0F2EE4   exit 0
+'Detector.Return.eventually_phase_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/ReturnDistance.lean   SHA256 16D2141AC18C85A27A76C9F9BF4ED60D3CA9C3BD6F23938633B7EA275B58DDAB   exit 0
+'Detector.Return.test_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.distance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.gap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.quadratic_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/ProjectionDistance.lean   SHA256 1AD3D065819310D5A228D543BD897CCAD292A0515DC9D44781A85B39FA6C211C   exit 0
+'Detector.Return.ensemble_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.projected_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.projection_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Theorem42.lean   SHA256 1746CA441C3111B0E0EDAEF6AA7A6907BAED0145055C1F28904836EE10D61F73   exit 0
+'Detector.Return.normal_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.quadratic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.theorem42_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Joint42.lean   SHA256 C74FCAF3D8A3C61DE918DF39798D312E1A81D452D5006A12D21E9AF441B1CFFC   exit 0
+'Detector.Return.zero_dyson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.branches_of_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.split_of_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.theorem42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem41_and_42' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/DirectBound.lean   SHA256 8DD03AEC3344008558D4EBF77260FCED1B262D759C1D27EF6313CCD9B170CD70   exit 0
+'Detector.Return.diff_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.direct_of_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.direct_from_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/TwoLimits.lean   SHA256 8EFFBF6922F0D71841A71C6FF576153E04186E9207BBFED2192013D7A558FCCC   exit 0
+'Detector.Return.unit_input_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.dyson_input_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.discontinuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.two_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Earlier spectral and trace modules ===
+
+output/lean/FreeGraph.lean   SHA256 7263767381890E192B86EBAC7C29AD855B78351FBE3E8974E6E583E1846A01F6   exit 0
+'Detector.Boson.Graph.acts_graphJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.Acts.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graphJ_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.acts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.Acts.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graphJ_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.shellP_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.shellP_invD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.invD_shellP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.shellP_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graph_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.number_le_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.shellP_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.invD_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graphJ_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.shellP_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphField.lean   SHA256 699A8084925E84668BCEF5BFED28586F7C02869B7DCA1B91AE4115CA08D78F52   exit 0
+'Detector.Boson.Graph.norm_cut_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graph_field_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graph_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphChart.lean   SHA256 D84BD13B492F13C5F3E5E864C236939C9E8C42191FFE96F1D241424C2BABB1C3   exit 0
+'Detector.Branch.Axis.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.Axis.adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.Axis.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphInverse.lean   SHA256 170510625E3E64E8D63E268DC5836498A8B24D7F8FF651164FDF9508D5DA7698   exit 0
+'Detector.Branch.solve_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.implicit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphLift.lean   SHA256 2E96B58F2D21F46519A690F4B6B88E45D551452A87523AEE98134BD6B888328A   exit 0
+'Detector.Branch.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.Axis.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.Axis.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphAxes.lean   SHA256 808AE0209EC6905A290196DE8D77A1F00A1AB1D965A696CDA5BD1E89B55EFED9   exit 0
+'Detector.Branch.diagonal_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphCompression.lean   SHA256 2170493329C9AD5DAAE038BED1FB0D283603EF8DA6FFACEEEA264B8CFC45936E   exit 0
+'Detector.Boson.Graph.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphDynamics.lean   SHA256 E43407827AC0903781B393C245D449EDC64778B575608F32071CBBC5F410CAE6   exit 0
+'Detector.Boson.Graph.endpoint_by_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.rot_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.trial_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphReality.lean   SHA256 1BBABB68723120784072959A64B5F1B1944DAA0490A80048600766F7EAC0365F   exit 0
+'Detector.Boson.Graph.Vcut_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.field_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.energy_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphAdjoint.lean   SHA256 FACD05EBE674377422162F483E5F9143B79D9EDC3D0D77E67E6C7B2EBCB93C3A   exit 0
+'Detector.Boson.Graph.graphJ_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graphJ_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.coupled_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.coupled_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.coupled_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.field_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.action_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.shifted_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.graph_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/GraphSpectrum.lean   SHA256 E61195CAF2079BDD7BD658487E9C6516089B7861A472CDC26C91D835ED76636B   exit 0
+'Detector.Boson.Graph.norm_convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.germ_of_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.analytic_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.EigenGerm.phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/RealBranch.lean   SHA256 D6A9E4733ECC19F667D4718D93979D50494F9462171EEAD8C87A6EA18C39CF06   exit 0
+'Detector.Branch.energy_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.energy_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.unitRay_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.unitRay_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.eventually_unitRay_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.unitRay_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/AnalyticRay.lean   SHA256 1D5F105AE0DCE1B96E32263D6DF1C85DB86ACBB8982A3FC7FC5924BA8997D295   exit 0
+'Detector.Branch.analytic_at_unit_from_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.unitRay_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/ModeContinuation.lean   SHA256 AC1009F3FAD3CA77A3061295B57CDE4804B1AF272452E2903BB650A3C1A05E6C   exit 0
+'Detector.Branch.mode_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Branch.continuation_of_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Spectral42.lean   SHA256 E6D436F8E935710EB0D020A3CAC5D92A065F7110B647552DE0E789B6E9FD6676   exit 0
+'Detector.Boson.Graph.EigenGerm.mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.physical_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.model_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem42_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Reflection.lean   SHA256 DF13CA704CACDFB5A8C21983FDA8D104787946BB32C42434FF6F64F61DFFCCBE   exit 0
+'Detector.Return.reflect_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/EffectTest.lean   SHA256 2CE95598297295E7FB332D724E9BE70F74A3CEEF802E2F6A4274A03881880AFF   exit 0
+'Detector.Return.effect_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/TraceSum.lean   SHA256 1643137EB3A9187C3578D4316BA0FEA26E4135F69C5409671D79C591B38F921E   exit 0
+'Detector.Return.trace_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.eval_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/RotateTest.lean   SHA256 C93B49160CA8DA38600620AC70FD96AC6F3345B26C9D8CEDBAE10D8C7FBA0AF5   exit 0
+'Detector.Return.rotate_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/BasisTrace.lean   SHA256 FCED983AB8625F160C42D917222096F06AFD726A27C2CC661376345AC38B3500   exit 0
+'Detector.Return.exchange_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.basis_sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.basis_of_normalState' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/BasisState.lean   SHA256 50AC9658BD45495F1AEEB2D6020BCA968F3892DF3E0AB1AE321208BAC43894C2   exit 0
+'Detector.Return.normalState_of_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/OperatorRoot.lean   SHA256 EF032D4FF065CF4B7C737031420D52F134108CD1FF24E8BEE217267AB678E469   exit 0
+'Detector.Return.operator_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/TraceDual.lean   SHA256 A91261161561761A82DDECCFE0AFC57521927F9D48F6D241C024D19C42B056AB   exit 0
+'Detector.Return.dual_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.dual_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/BranchError.lean   SHA256 77F05D8153B4FB1C2344D13705B912BA3CBACD3C90EF99D5E908B30F0CF02FF6   exit 0
+'Detector.Branch.energy_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/TraceBasisDual.lean   SHA256 5D324FD574F4E17B6C3D8D50C07803A3C1EAFB781642E9C34884E0D9008F532C   exit 0
+'Detector.Return.trace_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_norm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/PhysicalBranches.lean   SHA256 BEED91FEC6DB2D61A473F6D794772AC5E91F678A77F4187BED91AEA5940798BE   exit 0
+'Detector.Boson.Graph.vector_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.EigenGerm.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.physical_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/TraceReturn.lean   SHA256 93792803B0A1CD0A2801592B9C216BEE64854BCDD91BCFE24024B5E142D14ACA   exit 0
+'Detector.Return.density_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.recurrent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_costs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.no_return_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Complete42.lean   SHA256 B1954B750D070859D3AB47A548BE80D2E421204AFD40A55E1F7162C91EA071ED   exit 0
+'Detector.Boson.Smear.theorem42_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.theorem42_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== New all-time dynamics and trace-norm modules ===
+
+output/lean/AllTimeDyson.lean   SHA256 50FE8D5C2541A135610C3C79A1200C268A3EB53A9CCC95BC5BCA96ECEC2ACFBE   exit 0
+'Detector.ParticleData.dyson_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.turn_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.turn_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.flow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.flow_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/DysonCore.lean   SHA256 2F72885CE9C0CDCB5BA2754A1DE9C4F57D56EBD04D26B41D268B94A584A733D0   exit 0
+'Detector.ParticleData.dyson_core_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.dyson_first_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.dyson_core_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/FlowCore.lean   SHA256 C56714567A307420C292FD850E8E6B577E783F50CA66BCA2716488B13A971841   exit 0
+'Detector.Boson.Graph.turn_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.bare_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.interaction_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.turn_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.flow_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/PhysicalFlow.lean   SHA256 85C53E9192CAC404F6EFE57520DADF3C59A0D079FBF3565C94EC0F6D52EE962C   exit 0
+'Detector.Boson.Graph.fullFlow_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.fullFlow_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.fullFlow_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.fullFlow_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.fullFlow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.fullFlow_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.fullFlow_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.flow_deriv_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/AllAdjoint.lean   SHA256 74B635B4B0FFD990631C696B6EA55C2075D5ED8FF553043BABB93443C57A7B59   exit 0
+'Detector.Boson.Graph.Vcut_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.model_selfadjoint_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.model_closed_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/CompactDef.lean   SHA256 E316A303DBAEA7E6949D238A67D426FE34D8DCC82FA49FF883C8E521B0DA005F   exit 0
+'Detector.Return.SeqCompactOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/CompactSpectrum.lean   SHA256 B5DE43FB4C47A27410C3618834419C74E21CE410CCB78DCFE34DD8FFB3A2C381   exit 0
+'Detector.Return.positive_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/StateCompact.lean   SHA256 25078F24AFE61FEE77E1995D1D6C993B791C9017586B6049122CB07FD0DC3A3E   exit 0
+'Detector.Return.SeqCompactOp.comp_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.finite_trace_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.dual_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.state_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SingularTests.lean   SHA256 B92CF6F76C673B0A7C75F540312E08BA4FEB2199DFBD25BA61BA92673BDE747B   exit 0
+'Detector.Return.SingularSystem.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.test_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.finite_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SingularPairing.lean   SHA256 C9EDD8AF45829DC3F637A802F82E1E98ED7BC8C2E453358791AEC33B3EF5C140   exit 0
+'Detector.Return.SingularSystem.left_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SingularRoot.lean   SHA256 8D3FC1E87975CD43C2078695F1B6C859349FBFC54D0474E87A4A5A7CBCB9BB75   exit 0
+'Detector.Return.SingularSystem.modulus_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.modulus_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/UnitaryGraph.lean   SHA256 5497B5BD793640C76E906C4A1291CB879B6D6615FAD6F295D1126FA2A13410D1   exit 0
+'Detector.Generator.time_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Generator.close_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Generator.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Generator.of_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Generator.Autonomous.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Generator.Autonomous.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SingularSum.lean   SHA256 35F60F30E2E287E4827894C1161B767EFE154957ACBFF7EDFE69E29FD9CFDCCC   exit 0
+'Detector.Return.singular_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.partial_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.summable_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.SingularSystem.dual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.HasSingularSum.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.HasSingularSum.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/FiniteDual.lean   SHA256 EC6BD3A4C7903A6F8C83763589E30BE77B8CC3B90778B2290886EB0A370B1C80   exit 0
+'Detector.Return.bounded_dual_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/AutonomousDyson.lean   SHA256 079073B285084DF1BBE5C944416C468AE6EFA24F6E8F6DE6AD32539D821AF06A   exit 0
+'Detector.Boson.Graph.hamiltonian_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.hamiltonian_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.hamiltonian_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.dyson_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.autonomous_eq_dyson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.autonomous_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.group_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.free_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.all_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.period_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/DysonInterval.lean   SHA256 267FE7A54E7D853FEEE5C50E15F81419790EF9812009DF057CF7D590C5F95A35   exit 0
+'Detector.ParticleData.interval_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.interval_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.interval_of_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.ParticleData.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/IntervalIdentity.lean   SHA256 46CE0D554284A52762E7FF79FFA7342B436B1991C64638CA5D0499507B6786D9   exit 0
+'Detector.Boson.Graph.interval_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.interval_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.propagator_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.propagator_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.interval_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Graph.orbit_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/TraceEquivalence.lean   SHA256 0E0261EB4EB35B737FB6066F48298A1C3E9EEA740DD96FBF6E9604D323E57FCC   exit 0
+'Detector.Return.modulus_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.singular_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.singularNorm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_class_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.trace_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.density_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.singular_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/SingularGap.lean   SHA256 10D016B1406A117F1E080FE3214872BA9075D645323DC8F4503AD9D7EE7500E7   exit 0
+'Detector.Return.phase_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.singular_costs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.singular_gap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.singular_no_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/DensityTrace.lean   SHA256 5565767005F95AD8D657FEC9974A672ABB1B8BB1B4F4A20FBA4E6AB17A9A1189   exit 0
+'Detector.Return.state_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.mixed_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Return.density_singular_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+output/lean/Autonomous42.lean   SHA256 370B5F9F08D7AD8A8A65532BE193826412357BD7DC539AAF4AA8DAB6177A78DE   exit 0
+'Detector.Boson.Smear.theorem42_full' depends on axioms: [propext, Classical.choice, Quot.sound]

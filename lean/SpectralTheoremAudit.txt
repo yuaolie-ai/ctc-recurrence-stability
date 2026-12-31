@@ -1,0 +1,283 @@
+Lean 4.19.0 | Aolie Yu | Unbounded spectral resolution, energy lattice and Paper I
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+Prior archive SHA-256 9fc5ff78233f7535344ddf98eb4199fd19e79a24d83b7bb50f6bcd3d4674588f
+257 previous compiled modules reused. 47 new modules compiled in a separate build directory.
+lean -j2 -DwarningAsError=true | 165 distinct declarations checked with #print axioms.
+Only propext, Classical.choice and Quot.sound in those axiom reports.
+The distribution includes the project sources and the replay driver separately.
+
+Loaded 304 project modules with 4678 declarations (3642 theorem entries, including generated lemmas).
+External direct imports: 58. Unsafe/partial entries excluded by replay: 1209. Identical-name/type repeats: 4.
+No project module or declaration in the starting environment. Replaying...
+Replayed 30 modules (through Joint42).
+Replayed 60 modules (through Complete42).
+Replayed 90 modules (through UnboundedFamily).
+Replayed 120 modules (through MixedRegister).
+Replayed 150 modules (through VarianceTestGroup).
+Replayed 180 modules (through CostAttain).
+Replayed 210 modules (through PhaseAtoms).
+Replayed 240 modules (through InvariantCapBasis).
+Replayed 270 modules (through LatResolventNormal).
+Replayed 300 modules (through UnboundedSpectralTheorem).
+Replayed 304 modules (through PaperOneSpectral).
+Transitive axiom union: #[propext, Quot.sound, Classical.choice]
+Kernel replay passed for 4678 project declarations.
+
+GraphSpectrumInverse.lean  exit=0  reports=4  sha256=129133c631b4dd62750b5c8d610802a734d0abd3605d44cb819d856ae764aa56
+'Detector.Spectral.scale_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.dense_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.shift_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.bounded_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatResidual.lean  exit=0  reports=4  sha256=3be2d9faf203e82db18e57877da709a4c0c4c9399c7fd77d3ae833a4d03dfa2c
+'Detector.Pauli.sine_linear_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.residual_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.fixed_residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.fixed_residual_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatTolerance.lean  exit=0  reports=3  sha256=b402efa0ce897c3249e16129c219f2554d8be3632121d9830179ddcfd8f82aea
+'Detector.Pauli.resolution_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.resolution_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.resolution_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatticeNecBase.lean  exit=0  reports=4  sha256=41b00b4cde2e8e4177124bf6787c5207bd256d1068f9a922341c823cf335756f
+'Detector.Spectral.wave_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MeasureModel.lean  exit=0  reports=5  sha256=27c53439b1e723516741a06e130ed4cea5e0790b1ab396bb9018417a730339d5
+'Detector.Spectral.Rep.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.integral_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatGraphSpectrum.lean  exit=0  reports=4  sha256=1a7fdd320a031f5e52161c745d6baf234ab5f140f955a52cad07d1646686dd8d
+'Detector.Spectral.approx_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.spec_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.spec_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.real_spec_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatMeasureUnique.lean  exit=0  reports=1  sha256=d9b49b6aa8248889d9ed225f2e2c1fad64917508950b7147fbee9f858951e2b2
+'Detector.Spectral.wave_measure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatSmoothExample.lean  exit=0  reports=12  sha256=96009b4875b8276e369f171ef89675ba8084305eecdfb85ec4b9adfda09c4b3e
+'Detector.SmoothExample.h_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.h_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.h_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.h_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.phases_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.h_not_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.gate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.all_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.wave_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.gate_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.gate_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.SmoothExample.gate_not_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatticeNecOrbit.lean  exit=0  reports=4  sha256=62f97933b15bfb936b290f9080cacc0b38d266315ef3af3b73da26c1edd7fdc0
+'Detector.Spectral.wave_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.shifted_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.orbit_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_of_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MeasureAlgebra.lean  exit=0  reports=4  sha256=45591d0be043aeb2ea289af756e177a7074c225e954207af5deff2aaeb44dcf2
+'Detector.Spectral.Rep.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectionSetsRamps.lean  exit=0  reports=3  sha256=f874e15ef78c3114181646456a7fb17ab41a3b42152ab4fa69839e60476bad90
+'Detector.Spectral.indicator_ramps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.initialUnion_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.initialUnion_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RealModel.lean  exit=0  reports=5  sha256=6611c77697f774a0014712c70b24793c8a051af8589eff3ff1b69d5401bb610d
+'Detector.Spectral.realVector_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.realVector_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.vectorMeasure_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.vectorMeasure_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.realModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatResolventNormal.lean  exit=0  reports=4  sha256=70dd75af10838145b2e6060a1a06c5563bcc0e697dcf12be716d15ebb755d25b
+'Detector.Spectral.reg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.reg_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.reg_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.reg_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatticeNec.lean  exit=0  reports=4  sha256=81bfe4b5bdf955bee9456183ee94f8bb085827fb3641e83ae916b6c11b98bb6d
+'Detector.Spectral.wave_arg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.scalar_return_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.grid_of_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.grid_of_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MeasureStrong.lean  exit=0  reports=5  sha256=00b2561833e2ad164fdac51256204b76ced732b98af33e93440e9cc68f8c4788
+'Detector.Spectral.Rep.ae_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.op_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.strong_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectionSetsBorel.lean  exit=0  reports=1  sha256=84de06a365a2dcaef0c2b5fe7f6efc0755c1741370a146d07d766ad9b4da50cf
+'Detector.Spectral.borel_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NormalModel.lean  exit=0  reports=2  sha256=1a7688dd490f6ba6bbd21b8e41350f92d6d1be4a51a96ec1374855671f9b4ce7
+'Detector.Spectral.cfcModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.normal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatResolvent.lean  exit=0  reports=2  sha256=ba285c1f5bebebe836171e2387450d6f39897e674275db32e42715ef5fb8c8b6
+'Detector.Spectral.invert_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.spec_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MeasureLimits.lean  exit=0  reports=1  sha256=a60f60b5acf963f96f457a63db2a62a3a33e8761129893fe59536eafd93c8c1f
+'Detector.Spectral.Rep.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatEvolutionScalar.lean  exit=0  reports=2  sha256=2cc156dce2e7dc8036ff0b1acd36b1aee69ea344ffd1a6682c4591cd2ebe001a
+'Detector.Spectral.wave_error_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatTruncation.lean  exit=0  reports=2  sha256=fd3cc6913e460439822cd567532f0793e16a9fece47f9984de7e5ee5aabe21b3
+'Detector.Spectral.cut_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.cut_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Expectation.lean  exit=0  reports=4  sha256=bfc778770f46fa252cf396bfdbc00d6624bd19bb181bf41c937ba0fed377eb9d
+'Detector.Spectral.Rep.integrable_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.square_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.expectation_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MomentIntegral.lean  exit=0  reports=5  sha256=f403de64ab26318dc0d434cedb34beadbebe97eff3ec6d8329f6cf2a189ab0e7
+'Detector.Spectral.momentCut_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.momentCut_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.extended_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.moment_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.norm_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectionSets.lean  exit=0  reports=1  sha256=30194f141cbd108bece7e748bbd05c54841645a1bf15999236d6c1d9bf98ccc3
+'Detector.Spectral.indicator_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatEvolutionDerivative.lean  exit=0  reports=2  sha256=659eb263f8e1beced751e04fd62d991d5cbf3db44e41bb42356160b6aae81a00
+'Detector.Spectral.wave_reg_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_graph_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatSupport.lean  exit=0  reports=1  sha256=316c153bc69a514cef9d445e4a1877735942106661121530e205dd26a1ed1193
+'Detector.Spectral.support_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MomentDomain.lean  exit=0  reports=3  sha256=5cf6e021b0068325b65afac45f157174d66d8d30e152282b62ea8c5a3aed00fc
+'Detector.Spectral.momentCut_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.moment_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.domain_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectionLawAdjoint.lean  exit=0  reports=3  sha256=7fc1ce6a0ab5bf078ff6519d2e4b6964405a2dfb68eee70f7ef3e37a4bc06523
+'Detector.Spectral.Rep.pointwise_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.indicator_selfadjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectionSetsFunctions.lean  exit=0  reports=2  sha256=ee069ecfbdef7f42f1c2d6405c670e281cf33aa1b4dd630642ec0418c313ef11
+'Detector.Spectral.simple_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.bounded_borel_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatEvolution.lean  exit=0  reports=1  sha256=88ae09eda3be6ed5333dd7e9f100d0040565aea5880bbedfc7f0f9d1ca47dce1
+'Detector.Spectral.dynamics_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectionLawCountable.lean  exit=0  reports=3  sha256=89a53563f9dc383442e430291841fa4bc8bf810cc4561cb43c3099b503cd716c
+'Detector.Spectral.Rep.finset_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.partial_indicators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Rep.indicator_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatBorelIntegral.lean  exit=0  reports=3  sha256=1c4f6c9364c9aedc721d14a4c6214bdfffe78b3bd48776acb9e4012862fb34b2
+'Detector.Spectral.diagonal_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.borel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.integral_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EnergySymbols.lean  exit=0  reports=7  sha256=047a50bdaff9637626bb8673d6afd589ed353e24ba985e997750b4599de9d426
+'Detector.Spectral.proj_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.null_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.energy_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.truncE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.truncE_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.truncE_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_meas' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProjectionLaw.lean  exit=0  reports=2  sha256=b444bf3d7e7a3f6695483e87eb01ca2476164996aa156cf300e38960d2ec670c
+'Detector.Spectral.PVM.idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.projection_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EnergyModel.lean  exit=0  reports=5  sha256=d90a686764dd72c4d8cadb93e3754104e1061f8fd24a932d4db1796b738394a2
+'Detector.Spectral.energy_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.wave_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.cut_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.generator_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.reg_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatPvmSupport.lean  exit=0  reports=1  sha256=58805c1062032cb75bf3a74623ec8fd7a57249524d95821fb536c344c12738fb
+'Detector.Spectral.pvm_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatticeTheorem.lean  exit=0  reports=4  sha256=3a5d853d3d28054526ec685b2c1a9a51609adbad99234d6e0cb1987eb7cf37b7
+'Detector.Spectral.return_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.return_iff_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.scalar_iff_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.stone_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpectralResolution.lean  exit=0  reports=2  sha256=2b744d708580c59d8c22a027be5c1471a0b41b914a29de1d54e5e79efbc10f13
+'Detector.Spectral.Resolves.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Resolves.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpinAnalyticEndpoint.lean  exit=0  reports=8  sha256=339701d7a68f68920e40bed228ee9ec2188b92f18a50c0d034dd118f7e77c096
+'Detector.Boson.Weyl.spin_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatFirstMoment.lean  exit=0  reports=3  sha256=aa92c5d71728cb9b00784d13b13865971362aefd07a83643b609743e92d28456
+'Detector.Spectral.Resolves.first_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Resolves.first_integrable_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Resolves.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpectralExistence.lean  exit=0  reports=2  sha256=a732f042a0a7b7bd5ac3ac357c9fd1715e19280be4086db3bad7bfa6b889a25f
+'Detector.Spectral.push_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.spectral_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SpectralUniqueness.lean  exit=0  reports=3  sha256=f5b6b9851bdbe3f08b04d0d365fc9f935d5fb169f3f5626d47de9787bcbe658c
+'Detector.Spectral.Resolves.measure_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Resolves.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.spectral_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+UnboundedSpectralTheorem.lean  exit=0  reports=3  sha256=9fda2a78cc4dcc3f619b7368ad63f33cb84502afd8669330b3b234bcebf28066
+'Detector.Spectral.ray_iff_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.spectral_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.spectral_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+VectorLattice.lean  exit=0  reports=3  sha256=a735f3143b01d47c6ddc63fc5a642c5bf4aa6c4e86c95e8d1ad1e9da7648272f
+'Detector.Spectral.Rep.zero_on_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Resolves.vector_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Resolves.full_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatticeStability.lean  exit=0  reports=3  sha256=8464073fe93e0fea0517537032d44fc22e51b5ea2cec079ca7ad9ba7ee5e218a
+'Detector.Spectral.lattice_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.lattice_set_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.lattice_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LatRotation.lean  exit=0  reports=12  sha256=f1386bf1cda396d6d9cedfd812a2f58047fc35370f4ca3794b2374eb684d3d76
+'Detector.Pauli.ham_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.yx_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.skew_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.skew_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.turn_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.turn_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.turn_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.yx_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.spinRot_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.spinRot_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.spinRot_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Pauli.yx_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PaperOneSpectral.lean  exit=0  reports=3  sha256=7294602ba3caee27fe9190d2b4b19f0f4c98884b40c28502002b90b8f37d11f6
+'Detector.Spectral.Resolves.project_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.Resolves.projection_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Spectral.paper_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,141 @@
+{
+ "PeriodGroups": {
+  "Detector.Periods.multiple_positive": 16,
+  "Detector.Periods.least_multiple": 24,
+  "Detector.Periods.trichotomy": 31,
+  "Detector.Periods.scalar_phase": 74,
+  "Detector.Periods.quantum_closed": 85,
+  "Detector.Periods.quantum_cases": 89,
+  "Detector.Periods.no_least_for_all": 95,
+  "Detector.Periods.no_least_for_zero": 101,
+  "Detector.Periods.grid_of_least": 106,
+  "Detector.Periods.one_circuit": 114,
+  "Detector.Periods.fixed_seam": 122
+ },
+ "PeriodLevels": {
+  "Detector.Periods.wave_turns": 16,
+  "Detector.Periods.wave_product": 23,
+  "Detector.Periods.Levels.apply_U": 36,
+  "Detector.Periods.Levels.derivative": 41,
+  "Detector.Periods.Levels.dynamics": 57,
+  "Detector.Periods.Levels.diagonal": 72,
+  "Detector.Periods.Levels.ports": 79,
+  "Detector.Periods.Levels.scalar_iff": 86,
+  "Detector.Periods.Levels.transmission": 95,
+  "Detector.Periods.Levels.exact_grid": 98,
+  "Detector.Periods.Levels.least": 106,
+  "Detector.Periods.Levels.illustration": 110,
+  "Detector.Periods.Levels.reading_pi": 113,
+  "Detector.Periods.Levels.mismatch": 118,
+  "Detector.Periods.Levels.half_swap": 124
+ },
+ "PeriodFlow": {
+  "Detector.Periods.Geometry.event_closed": 38,
+  "Detector.Periods.Geometry.full_closed": 41,
+  "Detector.Periods.Geometry.least_global": 47,
+  "Detector.Periods.Geometry.periods": 58,
+  "Detector.Periods.Geometry.rescale_global": 75
+ },
+ "PeriodCharacter": {
+  "Detector.Periods.Character.inverse": 18,
+  "Detector.Periods.Character.regular": 22,
+  "Detector.Periods.Character.phase": 54
+ },
+ "PeriodRotation": {
+  "Detector.Periods.Helix.exponential": 19,
+  "Detector.Periods.Helix.generator": 21,
+  "Detector.Periods.Helix.cartesian": 29,
+  "Detector.Periods.Helix.interval": 33,
+  "Detector.Periods.Helix.causal": 40,
+  "Detector.Periods.Helix.phase": 45,
+  "Detector.Periods.Helix.full_iff": 53,
+  "Detector.Periods.Helix.off_axis": 62,
+  "Detector.Periods.Helix.on_axis": 68,
+  "Detector.Periods.Helix.event_iff": 74,
+  "Detector.Periods.Helix.lapse_one": 79,
+  "Detector.Periods.Helix.proper_axis": 83,
+  "Detector.Periods.Helix.full_least": 93,
+  "Detector.Periods.Helix.distinct_push": 96,
+  "Detector.Periods.Helix.translation_clock": 103
+ },
+ "PeriodFigure": {
+  "Detector.Periods.Figure.rows": 20,
+  "Detector.Periods.Figure.minima": 26,
+  "Detector.Periods.Figure.tick": 34,
+  "Detector.Periods.Figure.marks": 44,
+  "Detector.Periods.Figure.common": 52,
+  "Detector.Periods.Figure.common_least": 66,
+  "Detector.Periods.Figure.counts": 69,
+  "Detector.Periods.Figure.first_two": 73,
+  "Detector.Periods.Figure.complete": 85
+ },
+ "PeriodCovariance": {
+  "Detector.Periods.Axial.expectation": 31,
+  "Detector.Periods.Axial.rotation": 37,
+  "Detector.Periods.Axial.statistics": 46,
+  "Detector.Periods.Axial.lift": 54,
+  "Detector.Periods.Axial.identified": 82
+ },
+ "PeriodRepresentation": {
+  "Detector.Periods.Symmetry.endpoint": 22,
+  "Detector.Periods.Symmetry.same_class": 28,
+  "Detector.Periods.Symmetry.descent": 40,
+  "Detector.Periods.Symmetry.divisibility": 54,
+  "Detector.Periods.Symmetry.orbits": 71,
+  "Detector.Periods.Symmetry.excluded": 82,
+  "Detector.Periods.Symmetry.realizable": 86,
+  "Detector.Periods.Symmetry.half_turn": 93
+ },
+ "PeriodGenerator": {
+  "Detector.Periods.Axial.dilate": 20,
+  "Detector.Periods.Axial.translate": 28,
+  "Detector.Periods.Axial.graph": 38,
+  "Detector.Periods.Axial.angular": 61,
+  "Detector.Periods.Axial.domains": 67
+ },
+ "PeriodProbes": {
+  "Detector.Periods.Axial.test_action": 21,
+  "Detector.Periods.Axial.test_zero": 27,
+  "Detector.Periods.Axial.test_separates": 32,
+  "Detector.Periods.Axial.test_covariant": 39,
+  "Detector.Periods.Axial.test_observed": 44,
+  "Detector.Periods.Axial.test_period": 48,
+  "Detector.Periods.Axial.insufficient": 56
+ },
+ "PeriodConverse": {
+  "Detector.Periods.Axial.shifted_group": 36,
+  "Detector.Periods.Axial.equivalence": 48
+ },
+ "PeriodBridge": {
+  "Detector.Periods.Bridge.fixed_group": 17,
+  "Detector.Periods.Bridge.frame_adjusted": 27,
+  "Detector.Periods.Bridge.circle_spectrum": 33,
+  "Detector.Periods.Bridge.incl": 37,
+  "Detector.Periods.Bridge.periods_and_spectrum": 42
+ },
+ "PeriodSynthesis": {
+  "Detector.Periods.Axial.total_phase": 22,
+  "Detector.Periods.Axial.gavassino": 31,
+  "Detector.Periods.Axial.period_test": 52,
+  "Detector.Periods.Axial.figure_incompatible": 62,
+  "Detector.Periods.Axial.half_turn_model": 72,
+  "Detector.Periods.Axial.missing_separation": 82
+ },
+ "PeriodStability": {
+  "Detector.Periods.Stability.forced": 27,
+  "Detector.Periods.Stability.containment": 41,
+  "Detector.Periods.Stability.universal": 45,
+  "Detector.Periods.Stability.instability_branch": 51,
+  "Detector.Periods.Stability.null_branch": 70,
+  "Detector.Periods.Stability.gap_scan": 80
+ },
+ "PeriodCommutant": {
+  "Detector.Periods.Axial.separated_sector": 24,
+  "Detector.Periods.Axial.commutes_at_turn": 35,
+  "Detector.Periods.Axial.sector_turn": 41,
+  "Detector.Periods.Axial.unit_ext": 48,
+  "Detector.Periods.Axial.heisenberg": 65,
+  "Detector.Periods.Axial.sector_calibrated": 72,
+  "Detector.Periods.Axial.sector_gavassino": 91
+ }
+}

@@ -1,0 +1,155 @@
+﻿Group,Section,中文定位,中文 TeX 行,English TeX line,Lean declarations,Lean file and line,Proof scope,LaTeX
+1,I,双臂输入与末态,101,89,Detector.Reading.arms,ReadingPaths.lean:32,在正交归一的双臂上，按各自本征相位传播，验证亮、暗端口正交及归一化。,"\[
+ \ket{\pm}=\frac{\ket A\pm\ket B}{\sqrt2},\qquad
+ \ket{\psi_T}=\frac{e^{\ii\alpha}\ket A+e^{\ii\beta}\ket B}{\sqrt2}.
+\]"
+2,I,暗端口概率,106,94,Detector.Reading.dark,ReadingPaths.lean:50,振幅取模平方，得到弦长平方的四分之一和半角正弦平方。,"\[
+ p_{\rm dark}=|\langle -|\psi_T\rangle|^2
+   =\frac14|e^{\ii\alpha}-e^{\ii\beta}|^2
+   =\sin^2\!\frac{\alpha-\beta}{2}.
+\]"
+3,II A,轨道切向量与固有时,134,121,Detector.Reading.orbit_speed / Detector.Reading.proper_time,ReadingBridge.lean:16 / ReadingModels.lean:18,把切向量由流推前且度规保持作为几何输入，导出沿轨道的度规收缩不变、线元与正的固有周期。未形式化一般时空上的 Killing 流存在性。,"\[
+ \frac{\dd x^\mu}{\dd\ell}=\xi^\mu,\qquad
+ \dd\tau^2=-g_{\mu\nu}\dd x^\mu\dd x^\nu
+          =-g(\xi,\xi)\,\dd\ell^2 .
+\]"
+4,II C,局部读数与联合相位,191,178,Detector.Reading.bell_test,ReadingModels.lean:47,用两比特的复振幅求和写出两侧偏迹和 X⊗X 的期望，逐项验证正负号。,"\[
+ \ket{\Psi_\pm}=\frac{\ket{00}\pm\ket{11}}{\sqrt2},\qquad
+ \rho_1^\pm=\rho_2^\pm=\frac I2,\qquad
+ \langle X\otimes X\rangle_{\Psi_\pm}=\pm1 .
+\]"
+5,II G,相对相位与能差格点,339,326,Detector.Reading.relative_grid,ReadingPaths.lean:66,取 T>0，整数格点容许正、负及零能差。,"\[
+ \frac{e^{-\ii E_2T}}{e^{-\ii E_1T}}=1
+ \quad\Longleftrightarrow\quad
+ (E_2-E_1)T=2\pi n,\qquad n\in\mathbb Z .
+\]"
+6,II G,有限谱叠加的误差,351,338,Detector.Reading.finite_error / Detector.Reading.spectral_error,ReadingPaths.lean:77 / ReadingSpectrum.lean:101,先对有限正交族展开平方范数，再证明任意谱测度下的积分版本。,"\[
+ \|G(T)a-e^{-\ii\theta}a\|^2
+   =\sum_j |c_j|^2\,|e^{-\ii T E_j}-e^{-\ii\theta}|^2 .
+\]"
+7,III A,两个可独立调节的相位,408,395,Detector.Reading.two_knobs,ReadingBridge.lean:37,显式构造两个复数分支上的酉算符，证明本征作用及暗端口响应。,"\[
+ U_{u,v}\ket A=e^{\ii u}\ket A,\qquad
+ U_{u,v}\ket B=e^{\ii v}\ket B,\qquad
+ p_{\rm dark}=\sin^2\!\frac{u-v}{2}.
+\]"
+8,III B,沿初态和正交补分解,424,411,Detector.Reading.channel,ReadingPaths.lean:97,验证秩一投影分解和余项正交性，适用于任意输出向量。,"\[
+ a_{\rm out}(p)=U_p a
+   =\ip a{U_pa}\,a+(I-P_a)U_pa .
+\]"
+9,III B,仿射直线与 Tonelli 积分,449,436,Detector.Reading.slice_volume / Detector.Reading.tonelli_display,ReadingDynamics.lean:19 / ReadingDynamics.lean:31,用非负扩展实数积分处理可能的无穷体积。对有限维参数空间上的 Haar 测度证明截面体积缩放和交换积分。,"\[
+ 0=\int_{\cP}\left[\int_0^{1/2}
+ \mathbf 1_E((1-t)p+tw)\,\dd t\right]\dd p
+ =\int_0^{1/2}(1-t)^{-d}\,|E|\,\dd t .
+\]"
+10,B,相互作用绘景的求导,1138,1123,Detector.Reading.graph_derivative / Detector.Reading.interaction_derivative / Detector.Reading.cancel_terms,ReadingConsequences.lean:21 / ReadingDynamics.lean:67 / ReadingDynamics.lean:80,在共同图定义域上写出两个生成元项。利用旧工程的强导数定理把抵消后的结果延拓到所有向量。,"\[
+ \begin{aligned}
+ \frac{\dd}{\dd t}Y_s(t)x
+ &=\ii G_p(t)^\dagger H_p G_{p+sv}(t)x
+   -\ii G_p(t)^\dagger H_{p+sv}G_{p+sv}(t)x\\
+ &=-\ii s\,G_p(t)^\dagger J(v)G_{p+sv}(t)x
+  =-\ii s\,B_{p,v}(t)Y_s(t)x .
+ \end{aligned}
+\]"
+11,B,Dyson 展开的前两项,1160,1145,Detector.Reading.first_two,ReadingDynamics.lean:87,直接展开旧工程的 dysonCoeff 递推，先作用较早时刻的算符，使用有界线性映射与向量积分可交换。,"\[
+ D_1(t)x=-\ii\int_0^t B(r)x\,\dd r,\qquad
+ D_2(t)x=(-\ii)^2\int_0^t\dd r\int_0^r\dd q\, B(r)B(q)x .
+\]"
+12,V B,共轭产生能量差,670,655,Detector.Reading.rotating_entry,ReadingPaths.lean:103,输入自由传播的本征相位关系，证明旋转矩阵元的符号。自由本征态随时演化的关系可由原有 Clifford.eigen_time 得到。,"\[
+ \ip y{B_{p,v}(t)x}
+  =\ip{G_p(t)y}{J(v)G_p(t)x}
+  =e^{+\ii E_y t}e^{-\ii E_x t}\ip y{J(v)x}.
+\]"
+13,V B,共振积分的零频分支,681,666,Detector.Reading.resonance,ReadingDynamics.lean:107,假设能量差乘以周期为整圈，分开计算非零频率与零频率，不在零点除法。,"\[
+ \int_0^T e^{\ii\Delta E t}\,\dd t=
+ \begin{cases}
+ (e^{\ii\Delta E T}-1)/(\ii\Delta E)=0,&\Delta E\ne0,\\
+ T,&\Delta E=0 .
+ \end{cases}
+\]"
+14,V B,无翻转时的读出,693,678,Detector.Reading.readout,ReadingPaths.lean:116,保留四个矩阵元及其符号，对任意有界复线性 K 展开。,"\[
+ \ip b{K_p(v)a}
+ =\tfrac12\bigl(K_{xx}-K_{yy}+K_{xy}-K_{yx}\bigr),
+ \qquad K_{ij}=\ip i{K_p(v)j}.
+\]"
+15,V C,能隙平方和与方差,706,691,Detector.Reading.variance,ReadingDynamics.lean:129,有限非空指标集逐个无序对计数，核对因子 d 及去均值公式。,"\[
+ \sum_{i<j}(E_i-E_j)^2
+  =d\sum_i E_i^2-\left(\sum_i E_i\right)^2
+  =d\sum_i(E_i-\bar E)^2,\qquad
+ \bar E=\frac1d\sum_i E_i .
+\]"
+16,VI A,反对易算符配方,736,721,Detector.Reading.square_path,ReadingModels.lean:60,在两个自伴对合满足反对易关系时逐向量展开平方，再消去交叉项。实际 Pauli 对由原有 pauli_pair 提供。,"\[
+ C^2=a^2A^2+b^2B^2+ab(AB+BA)=r^2 I,\qquad r=\sqrt{a^2+b^2}.
+\]"
+17,VI A,相切路径的二阶差,755,740,Detector.Reading.hdiff / Detector.Reading.bend,ReadingModels.lean:72 / ReadingModels.lean:78,对具体二比特哈密顿量证明恒等式和算符范数下的三阶大 O 余项。,"\[
+ H_{\rm rot}(u)-H_{\rm lin}(u)
+ =\frac{\pi}{T}\big[(\cos u-1)A+(\sin u-u)B\big]
+ =-\frac{\pi}{2T}u^2 A+O(u^3).
+\]"
+18,VI B,固定输入的两支权重,773,758,Detector.Reading.probabilities,ReadingModels.lean:115,在 r>0 下对两种符号分别求投影向量的范数平方与期望，联用原有 input_data 和 Clifford 关系。,"\[
+ \|P_\pm\psi\|^2=\ip\psi{P_\pm\psi}
+   =\tfrac12\!\left(1\pm\frac{a\langle A\rangle_\psi+b\langle B\rangle_\psi}{r}\right)
+   =\tfrac12 .
+\]"
+19,VI B,返回振幅,779,764,Detector.Reading.returned,ReadingModels.lean:134,对实际自治酉演化求输入重叠，并验证其与两支相位加权和同为余弦。,"\[
+ \ip\psi{U\psi}
+ =e^{-\ii\pi r}\|P_+\psi\|^2+e^{\ii\pi r}\|P_-\psi\|^2
+ =\cos(\pi r).
+\]"
+20,IV A,残差和制备代价的关系,497,482,Detector.Reading.triangle / Detector.Reading.reverse_le / Detector.Reading.invariant_pure / Detector.Reading.detour / Detector.Reading.detour_price,ReadingTrace.lean:20 / ReadingTrace.lean:41 / ReadingTrace.lean:77 / ReadingTrace.lean:90 / ReadingConsequences.lean:50,从迹范数对偶性证明三角不等式、对称性及纯目标情形的酉不变性。实数下确界的下界明确要求可行集非空。,"\[
+ \begin{aligned}
+ R_U(P)&\le D(UPU^\dagger,U\sigma U^\dagger)+R_U(\sigma)+D(\sigma,P)\\
+       &=2D(P,\sigma)+R_U(\sigma).
+ \end{aligned}
+\]"
+21,IV B,两臂密度矩阵,515,500,Detector.Reading.input_block / Detector.Reading.outputs,ReadingTrace.lean:114 / ReadingTrace.lean:125,按顺序核对出发和返回的四个矩阵元，单圈后两个非对角元的相位符号相反。,"\[
+ P_\psi=\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix},
+ \qquad UP_\psi U^\dagger=\tfrac12
+ \begin{pmatrix}1&e^{\ii\delta}\\e^{-\ii\delta}&1\end{pmatrix}.
+\]"
+22,IV B,亮端口给出的严格下界,525,510,Detector.Reading.bright / Detector.Reading.feasible_disk,ReadingTrace.lean:136 / ReadingConsequences.lean:66,精确回归时证明非对角元消失、亮端口概率至多一半及迹距离下界。允许正交补中的任意布居。另给出有限容差的相干约束。,"\[
+ \bra{\psi}\sigma\ket{\psi}
+ =\tfrac12(\sigma_{xx}+\sigma_{yy})+\operatorname{Re}\sigma_{xy}
+ \le\tfrac12,\qquad \sigma_{ij}=\bra i\sigma\ket j .
+\]"
+23,VI C,容差阈值反解,842,827,Detector.Reading.first_window,ReadingModels.lean:150,证明正弦不等式的等价变换，限制在首个单调区间 1≤r≤3/2 和 0≤ε≤1。,"\[
+ \sin[\pi(r-1)]\le\ep
+ \quad\Longleftrightarrow\quad
+ r\le 1+\frac{\arcsin\ep}{\pi}.
+\]"
+24,VII B,两个频率壳的位移与能移,958,944,Detector.Reading.two_shells / Detector.Boson.Weyl.two_shell_shift,ReadingModels.lean:160 / ReadingBridge.lean:62,计算两个位移范数。将实际 Fock 场源的 S_shells 化为两壳的和，保留各壳全部角向自由度。Lean 内部用 0、1 表示前两个壳。,"\[
+ \|\alpha f_1\|=\frac{|\alpha|g_\star}{\omega_1},\qquad
+ \|\alpha f_2\|=\frac{|\alpha|g_\star}{2\omega_1},\qquad
+ S_g=\frac{g_\star^2}{\omega_1}+\frac{g_\star^2}{2\omega_1}
+    =\frac{3g_\star^2}{2\omega_1}.
+\]"
+25,VII B,占据数相位相消,965,951,Detector.Reading.turns / Detector.Boson.Weyl.occupation_phase,ReadingModels.lean:169 / ReadingBridge.lean:77,任意自然数占据数的整圈相位严格为一，并与完整场源演化在任意 Fock 向量上的结果相接。,"\[
+ e^{-\ii T(n_1\omega_1+n_2\omega_2-\alpha^2 S_g)}
+    =e^{-2\pi\ii(n_1+2n_2)} e^{\ii T\alpha^2 S_g}
+    =e^{\ii T\alpha^2 S_g}.
+\]"
+26,VIII,暗端口、残差和精确代价,1027,1013,Detector.Reading.three_readings / Detector.Boson.Weyl.spin_readout / Detector.Boson.Weyl.vacuum_test,ReadingPaths.lean:125 / ReadingBridge.lean:90 / ReadingConsequences.lean:87,先在一般希尔伯特空间证明，再代入具体纵向自旋与场的自治演化，给出真空输入的零残差判据、精确代价和有限容差阈值。,"\[
+ p_{\rm dark}=s^2,\qquad R_U(P_\psi)=s,\qquad
+ L_0(P_\psi,U)=\tfrac12\quad(0<s\le1).
+\]"
+27,VIII,上一篇论文的弱耦合极限,1036,1022,Detector.Boson.Smear.previous_distance,ReadingTrace.lean:166,直接专门化上一篇的 theorem42_full，包含共振、涂抹尺度等假设。严格区分零耦合与去心邻域中的二阶余项。这一组属于既有结果。,"\[
+ d(0)=0,\qquad d(\lambda)=\tfrac12+O(\lambda^2)
+ \quad(\lambda\to0,\ \lambda\ne0).
+\]"
+28,A 1,预解变量的模,1063,1048,Detector.Reading.compressed,ReadingSpectrum.lean:12,直接计算复数模。一般无界算符的谱映射构造见原有 EnergyModel。,"\[
+ z(E)=\frac{1}{1+\ii E},\qquad |z(E)|=\frac{1}{\sqrt{1+E^2}} .
+\]"
+29,A 1,能量投影的 Born 权重,1088,1073,Detector.Reading.weight_reading,ReadingSpectrum.lean:18,对任意 Borel 集和向量验证测度、投影期望与投影范数平方的关系。归一化后是概率。,"\[
+ \nu_x(C)=\ip{x}{P_H(C)x}=\|P_H(C)x\|^2 .
+\]"
+30,A 2,谱截断的高能尾项,1095,1080,Detector.Reading.tail,ReadingSpectrum.lean:24,从同一自治酉群的 Resolves 谱表示和表示唯一性导出精确壳层积分，开闭端点均按原式。,"\[
+ \|(L_m-L_n)x\|^2
+   =\int_{n<|E|\le m} E^2\,\dd\nu_x(E).
+\]"
+31,A 2,差商极限和可积控制,1112,1097,Detector.Reading.wave_change / Detector.Reading.quotient,ReadingSpectrum.lean:64 / ReadingSpectrum.lean:74,证明相位差商在去心邻域趋于 −iE，误差平方受 4E² 控制。可积性由原有定义域与二阶矩等价提供。,"\[
+ \frac{e^{-\ii h E}-1}{h}\longrightarrow-\ii E,\qquad
+ \left|\frac{e^{-\ii h E}-1}{h}+\ii E\right|^2\le 4E^2 .
+\]"
+32,A 2,窄能窗波包,1122,1107,Detector.Reading.spectral_error / Detector.Reading.packet / Detector.Reading.packet_exists,ReadingSpectrum.lean:101 / ReadingSpectrum.lean:121 / ReadingSpectrum.lean:151,使用一般谱积分界证明任意归一化窗内向量的估计，并从谱点和正窗宽构造满足它的单位向量，无须预设本征向量。,"\[
+ \|(G(T)-e^{-\ii T E_0}I)x_\delta\|^2
+ \le T^2\delta^2 .
+\]"

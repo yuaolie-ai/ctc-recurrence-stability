@@ -1,0 +1,110 @@
+﻿论文位置,主题,文件,行号,Lean 声明
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,16,Detector.Periods.multiple_positive
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,24,Detector.Periods.least_multiple
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,31,Detector.Periods.trichotomy
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,74,Detector.Periods.scalar_phase
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,85,Detector.Periods.quantum_closed
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,89,Detector.Periods.quantum_cases
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,95,Detector.Periods.no_least_for_all
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,101,Detector.Periods.no_least_for_zero
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,106,Detector.Periods.grid_of_least
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,114,Detector.Periods.one_circuit
+II D,全态回归时刻的闭子群分类及固定识别,PeriodGroups.lean,122,Detector.Periods.fixed_seam
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,16,Detector.Periods.wave_turns
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,23,Detector.Periods.wave_product
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,36,Detector.Periods.Levels.apply_U
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,41,Detector.Periods.Levels.derivative
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,57,Detector.Periods.Levels.dynamics
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,72,Detector.Periods.Levels.diagonal
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,79,Detector.Periods.Levels.ports
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,86,Detector.Periods.Levels.scalar_iff
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,95,Detector.Periods.Levels.transmission
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,98,Detector.Periods.Levels.exact_grid
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,106,Detector.Periods.Levels.least
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,110,Detector.Periods.Levels.illustration
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,113,Detector.Periods.Levels.reading_pi
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,118,Detector.Periods.Levels.mismatch
+II D / Fig. 1,两能级强连续酉群、生成元与概率,PeriodLevels.lean,124,Detector.Periods.Levels.half_swap
+II A,事件与流的最小周期、时钟换算,PeriodFlow.lean,38,Detector.Periods.Geometry.event_closed
+II A,事件与流的最小周期、时钟换算,PeriodFlow.lean,41,Detector.Periods.Geometry.full_closed
+II A,事件与流的最小周期、时钟换算,PeriodFlow.lean,47,Detector.Periods.Geometry.least_global
+II A,事件与流的最小周期、时钟换算,PeriodFlow.lean,58,Detector.Periods.Geometry.periods
+II A,事件与流的最小周期、时钟换算,PeriodFlow.lean,75,Detector.Periods.Geometry.rescale_global
+II F,连续相位与能量零点,PeriodCharacter.lean,18,Detector.Periods.Character.inverse
+II F,连续相位与能量零点,PeriodCharacter.lean,22,Detector.Periods.Character.regular
+II F,连续相位与能量零点,PeriodCharacter.lean,54,Detector.Periods.Character.phase
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,19,Detector.Periods.Helix.exponential
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,21,Detector.Periods.Helix.generator
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,29,Detector.Periods.Helix.cartesian
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,33,Detector.Periods.Helix.interval
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,40,Detector.Periods.Helix.causal
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,45,Detector.Periods.Helix.phase
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,53,Detector.Periods.Helix.full_iff
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,62,Detector.Periods.Helix.off_axis
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,68,Detector.Periods.Helix.on_axis
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,74,Detector.Periods.Helix.event_iff
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,79,Detector.Periods.Helix.lapse_one
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,83,Detector.Periods.Helix.proper_axis
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,93,Detector.Periods.Helix.full_least
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,96,Detector.Periods.Helix.distinct_push
+II B,平直商上的螺旋流及标架输运,PeriodRotation.lean,103,Detector.Periods.Helix.translation_clock
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,20,Detector.Periods.Figure.rows
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,26,Detector.Periods.Figure.minima
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,34,Detector.Periods.Figure.tick
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,44,Detector.Periods.Figure.marks
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,52,Detector.Periods.Figure.common
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,66,Detector.Periods.Figure.common_least
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,69,Detector.Periods.Figure.counts
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,73,Detector.Periods.Figure.first_two
+II D–E / Fig. 1,全部刻度与最小共同回归时刻,PeriodFigure.lean,85,Detector.Periods.Figure.complete
+II F,协变读数与完整演化识别,PeriodCovariance.lean,31,Detector.Periods.Axial.expectation
+II F,协变读数与完整演化识别,PeriodCovariance.lean,37,Detector.Periods.Axial.rotation
+II F,协变读数与完整演化识别,PeriodCovariance.lean,46,Detector.Periods.Axial.statistics
+II F,协变读数与完整演化识别,PeriodCovariance.lean,54,Detector.Periods.Axial.lift
+II F,协变读数与完整演化识别,PeriodCovariance.lean,82,Detector.Periods.Axial.identified
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,22,Detector.Periods.Symmetry.endpoint
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,28,Detector.Periods.Symmetry.same_class
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,40,Detector.Periods.Symmetry.descent
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,54,Detector.Periods.Symmetry.divisibility
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,71,Detector.Periods.Symmetry.orbits
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,82,Detector.Periods.Symmetry.excluded
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,86,Detector.Periods.Symmetry.realizable
+II E,射影实现、整除判据和半周反例,PeriodRepresentation.lean,93,Detector.Periods.Symmetry.half_turn
+II F,无界生成元的图关系及定义域,PeriodGenerator.lean,20,Detector.Periods.Axial.dilate
+II F,无界生成元的图关系及定义域,PeriodGenerator.lean,28,Detector.Periods.Axial.translate
+II F,无界生成元的图关系及定义域,PeriodGenerator.lean,38,Detector.Periods.Axial.graph
+II F,无界生成元的图关系及定义域,PeriodGenerator.lean,61,Detector.Periods.Axial.angular
+II F,无界生成元的图关系及定义域,PeriodGenerator.lean,67,Detector.Periods.Axial.domains
+II F,可区分纯态的具体秩一检验,PeriodProbes.lean,21,Detector.Periods.Axial.test_action
+II F,可区分纯态的具体秩一检验,PeriodProbes.lean,27,Detector.Periods.Axial.test_zero
+II F,可区分纯态的具体秩一检验,PeriodProbes.lean,32,Detector.Periods.Axial.test_separates
+II F,可区分纯态的具体秩一检验,PeriodProbes.lean,39,Detector.Periods.Axial.test_covariant
+II F,可区分纯态的具体秩一检验,PeriodProbes.lean,44,Detector.Periods.Axial.test_observed
+II F,可区分纯态的具体秩一检验,PeriodProbes.lean,48,Detector.Periods.Axial.test_period
+II F,可区分纯态的具体秩一检验,PeriodProbes.lean,56,Detector.Periods.Axial.insufficient
+II F,从生成元相等反推全时间等式,PeriodConverse.lean,36,Detector.Periods.Axial.shifted_group
+II F,从生成元相等反推全时间等式,PeriodConverse.lean,48,Detector.Periods.Axial.equivalence
+II A–E / II G,三个周期、端点与谱格点,PeriodBridge.lean,17,Detector.Periods.Bridge.fixed_group
+II A–E / II G,三个周期、端点与谱格点,PeriodBridge.lean,27,Detector.Periods.Bridge.frame_adjusted
+II A–E / II G,三个周期、端点与谱格点,PeriodBridge.lean,33,Detector.Periods.Bridge.circle_spectrum
+II A–E / II G,三个周期、端点与谱格点,PeriodBridge.lean,37,Detector.Periods.Bridge.incl
+II A–E / II G,三个周期、端点与谱格点,PeriodBridge.lean,42,Detector.Periods.Bridge.periods_and_spectrum
+II F / II G,对应 Gavassino 的读数推导及算例检验,PeriodSynthesis.lean,22,Detector.Periods.Axial.total_phase
+II F / II G,对应 Gavassino 的读数推导及算例检验,PeriodSynthesis.lean,31,Detector.Periods.Axial.gavassino
+II F / II G,对应 Gavassino 的读数推导及算例检验,PeriodSynthesis.lean,52,Detector.Periods.Axial.period_test
+II F / II G,对应 Gavassino 的读数推导及算例检验,PeriodSynthesis.lean,62,Detector.Periods.Axial.figure_incompatible
+II F / II G,对应 Gavassino 的读数推导及算例检验,PeriodSynthesis.lean,72,Detector.Periods.Axial.half_turn_model
+II F / II G,对应 Gavassino 的读数推导及算例检验,PeriodSynthesis.lean,82,Detector.Periods.Axial.missing_separation
+II E–F / III C,完整对称性与解析扰动族的关系,PeriodStability.lean,27,Detector.Periods.Stability.forced
+II E–F / III C,完整对称性与解析扰动族的关系,PeriodStability.lean,41,Detector.Periods.Stability.containment
+II E–F / III C,完整对称性与解析扰动族的关系,PeriodStability.lean,45,Detector.Periods.Stability.universal
+II E–F / III C,完整对称性与解析扰动族的关系,PeriodStability.lean,51,Detector.Periods.Stability.instability_branch
+II E–F / III C,完整对称性与解析扰动族的关系,PeriodStability.lean,70,Detector.Periods.Stability.null_branch
+II E–F / III C,完整对称性与解析扰动族的关系,PeriodStability.lean,80,Detector.Periods.Stability.gap_scan
+II F,附录 B 脚注 6 的对易关系和相干扇区条件,PeriodCommutant.lean,24,Detector.Periods.Axial.separated_sector
+II F,附录 B 脚注 6 的对易关系和相干扇区条件,PeriodCommutant.lean,35,Detector.Periods.Axial.commutes_at_turn
+II F,附录 B 脚注 6 的对易关系和相干扇区条件,PeriodCommutant.lean,41,Detector.Periods.Axial.sector_turn
+II F,附录 B 脚注 6 的对易关系和相干扇区条件,PeriodCommutant.lean,48,Detector.Periods.Axial.unit_ext
+II F,附录 B 脚注 6 的对易关系和相干扇区条件,PeriodCommutant.lean,65,Detector.Periods.Axial.heisenberg
+II F,附录 B 脚注 6 的对易关系和相干扇区条件,PeriodCommutant.lean,72,Detector.Periods.Axial.sector_calibrated
+II F,附录 B 脚注 6 的对易关系和相干扇区条件,PeriodCommutant.lean,91,Detector.Periods.Axial.sector_gavassino

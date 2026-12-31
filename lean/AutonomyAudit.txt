@@ -1,0 +1,118 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Autonomous control and joint quantum recurrence | Aolie Yu
+Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+15 new modules | 80 dependency reports | -j2 -DwarningAsError=true
+Lean path: isolated output directory, archived baseline build directories, Mathlib and its dependencies.
+Baseline: 110 cached modules. All 110 source files byte-identical to CTC_Local_Pulse_Lean.zip.
+Original zip SHA-256 c15d8842b3cffe6d5e6f8bcf9a7423dbfc1aac588584f2f9ad2e5d0d5aa63ee2
+The audit below concerns only the 15 new modules. For statements inspect the named Lean files.
+
+ControlledFlow.lean  exit=0  reports=5  sha256=3ef93b88e4af04a7e6d5c8252129f628a472a48cfbe227b424fc95c6a7657a88
+'Detector.Autonomy.switch_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.common_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.off_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.on_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.excludes_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Programming.lean  exit=0  reports=8  sha256=f9c4c87af888b46edb6b457682d5274085e9dcc59a2638596ee244cc480ad5c6
+'Detector.Programming.Processor.fixed_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.nonorthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.change_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.locally_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.gate_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.finite_gates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.return_forces_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TimeWindow.lean  exit=0  reports=14  sha256=4c4ebd388f3a00a761af75ce4c9b3144ce69361b44e98a47725433e2a07f8cfd
+'Detector.TimeWindow.group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.flow_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.ket_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.analytic_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.no_strict_pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.spectrum_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.program_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.no_finite_pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.comb_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.comb_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.comb_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.TimeWindow.narrow_comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SingleInput.lean  exit=0  reports=5  sha256=79971fa31997c4f908788da1aee980efabbfc2364af50d9100240b60fe30081f
+'Detector.Programming.Processor.product_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.input_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.target_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Programming.Processor.exact_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PulseAccuracy.lean  exit=0  reports=3  sha256=e788eb44475bfd7b598087d3280ec637d324af02cc8760749960f2c9be97b8fd
+'Detector.Autonomy.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.error_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CalibrationObstruction.lean  exit=0  reports=2  sha256=a670a5f48be7a03a5bc92b5b3665899cfa38d4e63bb48d994985eaec7dd870f1
+'Detector.Autonomy.returning_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ProgramRigidity.lean  exit=0  reports=4  sha256=2ef891478aedbaa55e18c6348f55607e131676f91904286e9182c45565983d7e
+'Detector.Autonomy.same_eigenphase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.forbidden_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FockControl.lean  exit=0  reports=11  sha256=7af7d5d4bfddc2e4e3567662f8a068ef6ba9400b9c31ecc1987dcf6a38ce20b6
+'Detector.Autonomy.Field.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.autonomous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.dense_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.unique_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.branch_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.branch_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.nonreturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.lift_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.switched_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Echo.lean  exit=0  reports=4  sha256=5fc803d1359509ae6c95910c68e20d6706b3950a3fa01a7369505678c38066ba
+'Detector.Autonomy.Field.echo_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.quarter_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MixedRegister.lean  exit=0  reports=3  sha256=04cc6d6bd84be1a8c13e5c5844567a48d9aec945000ac7e550c435e8c0a0ee1f
+'Detector.Autonomy.kill_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.on_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.unique_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExactSelection.lean  exit=0  reports=3  sha256=957b0bcc6ef4aa98863608da37632054a7fe0860fa8912f762703b516912c057
+'Detector.Autonomy.rank_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.off_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.exact_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CountableFlow.lean  exit=0  reports=9  sha256=b0412d167a98341a5d064264cc58af3472f5da3febe6d8cb188b5e6fdd6dc518
+'Detector.Autonomy.CountableFlow.returns_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.insert_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.insert_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.action_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.uniform_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.continuous_evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.bank_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.bank_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.CountableFlow.returns_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WeakBank.lean  exit=0  reports=4  sha256=ea397d3775dd9e90b7a9f72715c772da3bfdd0f58b81d6ecb4162f66d79a4a64
+'Detector.Autonomy.Field.weak_setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.single_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.ladder_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+NearReturn.lean  exit=0  reports=2  sha256=cc306821ecba6a89d3aef22bd792c88f584eca4f5b41749d87b21176c5b75bfa
+'Detector.Autonomy.near_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Field.vanishing_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Autonomy.lean  exit=0  reports=3  sha256=abbaf84ca58e6341acaea3dade57d2bc892eb39bac319bdebfcee6f20d3c7c1e
+'Detector.Autonomy.Experiment.dark_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Experiment.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Autonomy.Experiment.no_ctc' depends on axioms: [propext, Classical.choice, Quot.sound]

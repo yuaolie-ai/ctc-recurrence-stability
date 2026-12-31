@@ -1,0 +1,1266 @@
+% !TeX program = xelatex
+% Aolie Yu. CC BY 4.0. Compile with XeLaTeX (two or three passes) or Tectonic.
+% REVTeX 4.2, single column. Figures and reference list are embedded.
+\documentclass[aps,prd,onecolumn,11pt,notitlepage,amsmath,amssymb,nofootinbib,nobibnotes]{revtex4-2}
+\usepackage{amsthm,mathtools}
+\usepackage{xcolor}
+\usepackage{xeCJK}
+\IfFontExistsTF{SimSun}{
+  \setCJKmainfont[BoldFont={Microsoft YaHei Bold},ItalicFont=KaiTi]{SimSun}
+  \setCJKsansfont[BoldFont={Microsoft YaHei Bold}]{Microsoft YaHei}
+  \setCJKmonofont{SimSun}
+}{
+  \setCJKmainfont[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
+  \setCJKsansfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
+  \setCJKmonofont{FandolSong-Regular.otf}
+}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{172A3A}
+\definecolor{accent}{HTML}{1E577A}
+\definecolor{quiet}{HTML}{475563}
+\usepackage[unicode,colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=accent,bookmarksnumbered=true]{hyperref}
+\definecolor{warm}{HTML}{A14520}
+\definecolor{faint}{HTML}{ACC3CB}
+\newcommand{\papertitle}{闭合类时曲线上精确量子回归的结构不稳定性}
+\hypersetup{pdftitle={\papertitle},pdfauthor={Aolie Yu},pdfsubject={Quantum dynamics on closed timelike orbits of periodic Killing flows}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\newtheoremstyle{paper}{.8em}{.55em}{\normalfont}{}{\bfseries}{.}{.6em}{\thmname{#1}\thmnumber{ #2}\thmnote{（#3）}}
+\theoremstyle{paper}
+\newtheorem{theorem}{定理}
+\newtheorem{proposition}[theorem]{命题}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\renewcommand{\proofname}{证明}
+\renewcommand{\figurename}{图}\renewcommand{\appendixname}{附录}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\tablename}{表}
+\linespread{1.16}
+\newcommand{\topic}[1]{\par\smallskip\noindent{\bfseries #1}\enspace\ignorespaces}
+\newcommand{\Pg}{Q_g}
+
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\vac}{\lvert0\rangle}
+\newcommand{\ket}[1]{\lvert#1\rangle}
+\newcommand{\bra}[1]{\langle#1\rvert}
+\newcommand{\ee}{\ket e\bra e}
+\newcommand{\gproj}{\ket g\bra g}
+\newcommand{\dd}{\mathrm d}
+
+\newcommand{\ii}{\mathrm i}
+\newcommand{\proj}[1]{\ket{#1}\!\bra{#1}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\Norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\abs}[1]{\left\lvert#1\right\rvert}
+\newcommand{\refdoi}[2]{\href{https://doi.org/#1}{#2}}
+\let\flextitle\topic
+\definecolor{blue}{HTML}{245888}
+\definecolor{pale}{HTML}{DBEDEA}
+\definecolor{fog}{HTML}{E3EAF0}
+\definecolor{ochre}{HTML}{C37826}
+\setlength{\textfloatsep}{12pt plus 3pt minus 3pt}
+\setlength{\intextsep}{10pt plus 2pt minus 3pt}
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.1}
+\renewcommand{\floatpagefraction}{.75}
+\setcounter{topnumber}{2}
+\newcommand{\LambdaT}{\Lambda_{T,\theta}}
+\newcommand{\Borel}{\mathfrak B}
+\begin{document}
+\title{\papertitle}
+\author{Aolie Yu}
+\noaffiliation
+\begin{abstract}
+当干涉仪沿闭合类时轨道回到出发事件时，暗端口出现信号的概率可以任意小。要使量子态精确回归，初态需要改动多少？我们研究由周期 Killing 流生成的闭合类时轨道。设单圈酉算符随参数强连续，矩阵元沿每条仿射直线实解析。我们证明，要么所有参数都使全部量子态回归，要么存在一个固定初态，在开稠密的参数集上无法回归。若两条本征分支的单圈相位差不是 $2\pi$ 的整数倍，它们的等权叠加态到最近精确回归态的迹距离就等于 $1/2$。我们给出有限容差下的最小距离，并在探测器与场的纵向耦合模型中说明，能级布居始终不变时也会出现这一效应。
+\end{abstract}
+\maketitle
+
+\section{引言}\label{sec:intro}
+
+对能谱离散的量子系统，等待足够长的时间，系统可以再次任意接近初态~\cite{Bocchieri}。闭合类时轨道把等待时间固定了下来。随船时钟走过一圈的固有时间后，飞船回到出发事件。只要仪器的物理朝向已经对齐，同一段候选历史就必须在首尾两端为同一测量给出相同的统计预言。
+
+考虑飞船上的一台干涉仪。粒子以相同的振幅进入两条正交的路径 $A$ 和 $B$。调节合束器，使一个输出端口完全没有信号。假设绕行一圈只改变两臂的相位。用 $\ket{+}$ 表示输入态，$\ket{-}$ 表示暗端口所对应的态，$\ket{\psi_T}$ 表示候选演化给出的末态，则
+\[
+ \ket{\pm}=\frac{\ket A\pm\ket B}{\sqrt2},\qquad
+ \ket{\psi_T}=\frac{e^{\ii\alpha}\ket A+e^{\ii\beta}\ket B}{\sqrt2}.
+\]
+在任意一臂探测到粒子的概率都保持为 $1/2$。合束时，两路振幅在暗端口相减，得到
+\[
+ p_{\rm dark}=|\langle -|\psi_T\rangle|^2
+   =\frac14|e^{\ii\alpha}-e^{\ii\beta}|^2
+   =\sin^2\!\frac{\alpha-\beta}{2}.
+\]
+若这个概率不为零，它就与出发时同一端口的预言发生冲突。这里比较的是同一事件上的两个理论预言，无须在飞行途中测量。检验排除的是这一初态与这一演化的组合。若每次只开放一臂，两臂都能单独通过检验。
+
+信号有多弱，并不能直接告诉我们初态需要改动多少。假设绕行一圈后，粒子从暗端口出射的概率只有万分之一。此时初态与末态的迹距离仅为百分之一。再看出发时的亮端口。原来的输入态以概率一从这里出射。保持动力学不变，改用任何能够精确回归的初态，这个概率就不会超过一半。预先调节两臂的相对相位只会平移出发时的干涉条纹。要精确回归，必须消除两臂之间的相干。即使允许粒子占据其他能级，这个限制仍然成立。
+
+绕行一圈能否产生这样的相位差，首先取决于时空对称性如何作用于量子系统。在 Gavassino 的轴对称模型中~\cite{Gavassino}，飞船每绕行一圈恰好完成一次整周旋转。由这一对称性确定物理演化后，同一相干扇区内的全部态只获得一个公共相位。只要相互作用保持这种对应，结论依然成立。若从轨道覆盖线上独立给定的哈密顿量出发，就需要检验它能否满足这种对应。探测器向场中共振发射便是一个例子。自由探测器和自由场可以分别回归，而相互作用能使激发态探测器与场真空组成的初态在一圈后变成另一个联合态~\cite{Yu}。
+
+如果稍微改变相互作用，原先满足的回归条件能否继续成立？回答这个问题需要考察完整系统，包括那些只能通过联合测量读出的相位。我们固定时空几何、首次绕行的固有时间 $T$ 和端点的物理比较规则。第~\ref{sec:orbit} 节区分事件回返与整个等距变换恢复恒等，推导量子周期必须满足的整除判据。
+
+定理~\ref{thm:main} 给出一个稳定性判据。只要允许的解析参数族中有一个点无法使所有态回归，就能选定一套制备和读出，在每个全态回归点附近检出回归失效。反过来，若固定相互作用，定理~\ref{thm:tolerance} 给出两条本征分支的等权叠加态满足指定容差所需的最小制备改动。我们把这两个结果用于具有相同一阶响应的两种耦合，再用于纵向场源。后一模型中，探测器各能级的布居始终不变，干涉条纹却能读出两个分支积累的相位差。
+
+\section{闭合轨道的几何与量子回归条件}
+\label{sec:orbit}
+一只随船时钟、一个有方向的标记和一台干涉仪，可以分别检验三件事。时钟记录两次经过同一事件之间的固有时间。仪器中心回来时，随流运动的标记能告诉我们仪器转过了多少角度。把测量方向对齐后，干涉条纹还能检验量子态的相对相位。下面把三项检验都换算成同一只时钟的读数。
+
+\subsection{轨道周期与流的周期}\label{sec:clock}
+取 $c=\hbar=1$，度规号差为 $(-,+,+,+)$。设 $\xi$ 在时空 $M$ 上生成光滑的周期 Killing 流 $\Phi_\ell$。选取满足 $g_x(\xi,\xi)<0$ 的事件 $x$，定义两个最小正周期
+\[
+ L=\min\{\ell>0:\Phi_\ell x=x\},\qquad
+ P_\Phi=\min\{\ell>0:\Phi_\ell=\id_M\}.
+\]
+$L$ 只检验所选轨道，$P_\Phi$ 要求时空中每个点都回到原处。由于轨道在 $x$ 处的速度非零，充分小的非零参数不可能使它回返。使 $x$ 回返的参数构成 $\mathbb R$ 中含正元素的闭加法子群，因而有最小正元素 $L$。将任一回返参数除以 $L$ 取余，余数也必须是回返参数，只能为零。故回返参数恰为 $L\mathbb Z$。整个流的周期组成其中的非零子群，于是 $P_\Phi=mL$，其中 $m\ge1$ 为整数。
+
+随船时钟把流参数 $\ell$ 换成固有时间 $\tau$，
+\[
+ \frac{\dd x^\mu}{\dd\ell}=\xi^\mu,\qquad
+ \dd\tau^2=-g_{\mu\nu}\dd x^\mu\dd x^\nu
+          =-g(\xi,\xi)\,\dd\ell^2 .
+\]
+由 Killing 方程 $\nabla_\mu\xi_\nu+\nabla_\nu\xi_\mu=0$，有
+$\frac{\dd}{\dd\ell}\Phi_\ell^*g=\Phi_\ell^*(\mathcal L_\xi g)=0$。
+再对 $\Phi_\ell(\Phi_s x)=\Phi_s(\Phi_\ell x)$ 在 $s=0$ 处求导，得到
+$(d\Phi_\ell)_x\xi_x=\xi_{\Phi_\ell x}$。前者说明流保持度规，后者说明它把轨道的切向量带到下一点的切向量。故 $N=\sqrt{-g_x(\xi,\xi)}$ 沿轨道不变，最小固有周期为
+\begin{equation}
+ T=\int_0^L\sqrt{-g(\xi,\xi)}\,\dd\ell
+   =L\sqrt{-g(\xi,\xi)} .
+ \label{eq:period}
+\end{equation}
+当整个流恢复恒等时，这只时钟已走过 $NP_\Phi=mT$。将 $\xi$ 乘以正常数 $a$，$L$ 缩小为原来的 $1/a$，而 $N$ 增大为原来的 $a$ 倍，$T$ 不变。我们只要求 $\xi$ 在所选轨道上为类时。一般的闭合类时曲线未必具有这种对称性。
+
+\subsection{第一次回返时的半周旋转}\label{sec:rotation}
+选定一个长度单位，在四维平直时空上取
+\[
+ M=(\mathbb R/\pi\mathbb Z)\times\mathbb C\times\mathbb R,\qquad
+ \dd s^2=-\dd t^2+|\dd z|^2+\dd r^2 .
+\]
+时间坐标 $[t]$ 以 $\pi$ 为周期，$z=X+\ii Y$ 表示一个空间平面，$r$ 是余下的空间坐标。令时间平移与平面旋转同时进行，
+\[
+ \Phi_\ell([t],z,r)=([t+\ell],e^{\ii\ell}z,r).
+\]
+两个变换都保持度规。生成元为 $\xi=\partial_t-Y\partial_X+X\partial_Y$，故 $g(\xi,\xi)=-1+|z|^2$。在轴上 $z=0$，有 $N=1$ 和 $L=T=\pi$。此时轴外的点却从 $z$ 转到了 $-z$，整个流要到 $P_\Phi=2\pi$ 才恢复恒等。在轴上的出发事件处，推前满足
+\[
+ (d\Phi_\pi)_x(\delta t,\delta z,\delta r)=(\delta t,-\delta z,\delta r).
+\]
+想象一支箭从轴心指向旁边随流运动的标记。一圈之后，箭尾已回到出发事件，箭头却在对面。可见 $\Phi_L x=x$ 不能推出 $(d\Phi_L)_x=I$。这里箭的方向按等距变换的微分输运。若换成自由陀螺，还要另行指定其输运规律。
+
+作为对照，纯时间平移 $([t],z,r)\mapsto([t+\ell],z,r)$ 在轴上给出完全相同的世界线和时钟读数，但在 $\ell=\pi$ 时它的微分为恒等。可见仅凭这一条世界线，无法确定横向标架怎样转动。
+
+\subsection{端点的物理比较与联合态回归}\label{sec:frames}
+在 $x$ 处把轨道剪开，沿固有时展开为覆盖线上的区间 $[0,T]$。记 $F_p(T,0)$ 为参数 $p$ 下的候选酉演化。两端是同一个事件，所以给定量子态丛后，两端对应同一个物理 Hilbert 空间，即该点的纤维 $\cK_x$。设酉映射 $A,B$ 分别把起点和终点的仪器坐标换算到 $\cK_x$ 中。终点向量 $v$ 用起点坐标写成 $Sv$，就要求 $A(Sv)=Bv$。这唯一确定了 $S=A^{-1}B$。实际需要检验的单圈算符为
+\begin{equation}
+       U_p=S F_p(T,0).
+       \label{eq:seam}
+\end{equation}
+例如，若仪器标架绕一根横轴转过半圈，沿末端坐标轴读出的自旋“向上”，对应沿原坐标轴的“向下”。先用 $S$ 对齐标架，才能比较同一物理方向的读数。第~\ref{sec:rotation} 节的微分作用在时空切向量上。要确定 $S$，还需要给出仪器的实际输运方式，以及这一变换对全部量子自由度的作用。
+
+若在两端各换一次坐标，令 $A\mapsto AR$、$B\mapsto BQ$，其中 $R,Q$ 均为酉算符，则 $F_p\mapsto Q^{-1}F_pR$、$S\mapsto R^{-1}SQ$，因而 $U_p\mapsto R^{-1}U_pR$。这样的共轭变换保持回归判据。即使只用测量概率校准标架，只要两种酉识别对每个输入和每个秩一投影给出的概率都相同，输出就落在同一条射线上。由线性性，在同一相干扇区内，这两种识别至多相差一个公共相位。
+
+下文改变相互作用参数 $p$ 时，固定 $T$ 和物理比较规则。若允许针对每个 $p$ 另选 $S_p=F_p(T,0)^{-1}$，任何候选演化都会自动通过检验。
+
+固定了端点的比较规则，仍须说明检验的是哪一个态。把干涉仪的一臂挡住，读数对另一臂获得的公共相位不敏感。分别打开两臂，逐个检验两条射线，都不能代替合束后对相对相位的检验。
+
+令 $\cH$ 为非零复 Hilbert 空间，内积对第二个变量线性。所比较的态处在同一可相干叠加的物理扇区。对单位向量 $a$，记 $P_a=\proj a$。用正迹类算符 $\rho$ 表示正常态，且 $\tr\rho=1$。固定一个端点 $U$，需要区分
+\begin{align}
+  &\text{给定纯态回归}      && Ua=z_a a,\quad |z_a|=1, \label{eq:ray}\\
+  &\text{给定密度算符回归}  && U\rho U^\dagger=\rho,\quad\text{即 }[U,\rho]=0,\label{eq:rho}\\
+  &\text{所有态回归}        && U=zI,\quad |z|=1 . \label{eq:all}
+\end{align}
+第三式蕴含前两式。若第一式对每个 $a$ 成立，在任意两个线性无关向量及其和上应用线性性，就得到两个本征值必须相同。若系统有超选择扇区，且不同扇区间的相干从来不可观测，这一步只能逐个相干扇区使用。
+
+有些相位差只有在比较两个子系统的测量结果时才显现出来。考虑两个量子比特。令 $X$ 交换 $\ket0$ 和 $\ket1$，$\rho_1,\rho_2$ 是分别对另一个比特取偏迹得到的状态。以下两个联合态给出完全相同的单比特测量统计，
+\[
+ \ket{\Psi_\pm}=\frac{\ket{00}\pm\ket{11}}{\sqrt2},\qquad
+ \rho_1^\pm=\rho_2^\pm=\frac I2,\qquad
+ \langle X\otimes X\rangle_{\Psi_\pm}=\pm1 .
+\]
+取偏迹时，交叉项带有因子 $\langle 0|1\rangle=0$，相对符号消失了。把两个比特都沿 $X$ 方向测量，将两个读数相乘，$\ket{\Psi_+}$ 给出的乘积恒为 $+1$，$\ket{\Psi_-}$ 给出的乘积恒为 $-1$。若一圈演化将两态互换，任何单比特检验都会漏掉这次变化。式~\eqref{eq:rho} 必须用在完整的联合态上。
+
+\subsection{量子系统的回归时间}\label{sec:qperiod}
+在同一标架内，考虑自治酉群 $G(\tau)=e^{-\ii H\tau}$。在一个允许相干叠加的扇区内，定义全态回归的时间集合
+\[
+ \mathcal P_{\rm q}=\{\tau\in\mathbb R:G(\tau)=e^{\ii\alpha}I
+                   \text{ 对某个 }\alpha\in\mathbb R\text{ 成立}\}.
+\]
+群的复合律保证它是加法子群，强连续性保证它是闭集。具体地，若一列回归时刻收敛，在任一单位向量上取矩阵元就知道公共相位也收敛。将这个极限用于所有向量，即知极限时刻仍然回归。实直线上的闭加法子群只有三种可能。若 $\mathcal P_{\rm q}=\{0\}$，没有正的全态回归时间。若 $\mathcal P_{\rm q}=\mathbb R$，每一刻都回归。只有 $\mathcal P_{\rm q}=T_{\rm q}\mathbb Z$ 且 $T_{\rm q}>0$ 时，才有最小正量子回归周期 $T_{\rm q}$。
+
+当 $S=I$ 时，一圈全态回归要求 $T\in\mathcal P_{\rm q}$。若 $T_{\rm q}$ 存在，只需 $T$ 是它的整数倍。若端点识别为一般的 $S$，则要求 $G(T)=e^{\ii\alpha}S^{-1}$。此时 $S G(\tau)$ 未必满足群的复合律。
+
+事实上，只有 $S=I$ 才能在固定左乘 $S$ 后保留严格的群律。在零时刻应用群律将给出 $S=S^2$，而 $S$ 可逆。若 $S$ 是公共相位，它在射线层面没有作用。一般的标架变换仍须保留在端点检验中。
+
+用轴线上的两能级系统，可以直接比较随船时钟与量子系统的周期。在第~\ref{sec:rotation} 节的轴线上取 $S=I$，以所选长度单位的倒数为能量单位。对 $H=\operatorname{diag}(0,E)$，其中 $E>0$，分别将两个对角元取指数，得 $G_E(\tau)=\operatorname{diag}(1,e^{-\ii E\tau})$。它在零点的强导数为 $-\ii H$。相对相位恢复为一的充要条件是 $E\tau\in2\pi\mathbb Z$，所以 $T_{\rm q}=2\pi/E$。对第~\ref{sec:intro} 节的等权叠加态，暗端口概率为
+\begin{equation}
+ p_-(\tau)=\tfrac14|1-e^{-\ii E\tau}|^2=\sin^2(E\tau/2).
+ \label{eq:clockport}
+\end{equation}
+图~\ref{fig:periods} 取 $H=\operatorname{diag}(0,2/3)$，相对相位为 $e^{-2\ii\tau/3}$，故 $T_{\rm q}=3\pi$。由式~\eqref{eq:clockport} 得 $p_-(\pi)=p_-(2\pi)=3/4$。出发后第一次重新测得零概率要等到 $3\pi$。覆盖线上稍后的回归无法消除第一圈的读数差异。
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[x=1.66cm,y=.83cm,font=\small,line cap=round,line join=round,>=Latex]
+ \foreach \i in {0,...,6} {
+    \draw[faint,densely dotted] (\i,-.06) -- (\i,2.30);
+    \node[below,inner sep=3pt,text=quiet] at (\i,-.37) {$\i$};}
+ \foreach \j in {0,1,2} \draw[faint,line width=.65pt] (-.1,\j) -- (6.16,\j);
+ \node[anchor=east,text=accent] at (-.17,2) {轴上事件};
+ \node[anchor=east,text=ink] at (-.17,1) {整个流};
+ \node[anchor=east,text=warm] at (-.17,0) {全部量子态};
+ \foreach \i in {0,...,6} \fill[accent] (\i,2) circle[radius=2.65pt];
+ \foreach \i in {0,2,4,6} \fill[ink] ([shift={(-2.35pt,-2.35pt)}]\i,1) rectangle ++(4.7pt,4.7pt);
+ \foreach \i in {0,3,6} {
+   \begin{scope}[shift={(\i,0)}]
+    \fill[warm] (0,3.6pt) -- (3.6pt,0) -- (0,-3.6pt) -- (-3.6pt,0) -- cycle;
+   \end{scope}}
+ \draw[quiet,->] (-.1,-.35) -- (6.30,-.35) node[right,text=quiet] {$\tau/\pi$};
+\end{tikzpicture}
+\caption{用轴线上的同一只时钟进行三项检验。圆点表示事件回返，方块表示整个流恢复恒等，菱形表示能隙为 $2/3$ 的两能级系统发生全态回归。第一圈在 $\tau/\pi=1$ 时结束。三种标记第一次在出发后重合要等到 $\tau/\pi=6$，此时的重合无法改变第一圈的读数。}
+\label{fig:periods}
+\end{figure}
+
+\subsection{三个周期的整除判据}\label{sec:divide}
+
+两个几何周期都用流参数计量。为了和量子周期比较，先把它们换算成同一只随船时钟的读数。飞船第一次回到出发事件时，时钟走过 $T=NL$。整个流第一次恢复恒等时，时钟已走过 $NP_\Phi=mT$。本小节取已经对齐的物理标架，令 $S=I$，并在同一个非零相干扇区内考虑强连续自治酉群 $G$。
+
+用 $[W]$ 表示酉算符 $W$ 在相差公共相位意义下的等价类。覆盖线上的候选哈密顿量给每个流参数 $\ell$ 指派 $[G(N\ell)]$。同一个群元素可以用相差一个整周期的两个参数表示。它们必须对任意输入射线给出相同的输出射线。因此，这一指派能定义圆群 $\mathbb R/P_\Phi\mathbb Z$ 的射影作用，当且仅当
+\begin{equation}
+ [G(N(\ell+P_\Phi))]=[G(N\ell)]\quad\text{对所有 }\ell
+ \quad\Longleftrightarrow\quad \exists\,z\in\mathbb C,\quad |z|=1,\quad G(mT)=zI .
+ \label{eq:descent}
+\end{equation}
+令 $\ell=0$ 即得右式。反过来，由酉群的复合律，对每个 $j\in\mathbb Z$ 都有 $G(N(\ell+jP_\Phi))=z^jG(N\ell)$。因此，射线的变换与所选的角度代表元无关，并且服从群的复合律。还须检验这个射影作用是否按仪器的实际旋转规律变换它的可观测量。
+
+\topic{整除判据}
+设式~\eqref{eq:descent} 成立，且 $\mathcal P_{\rm q}=T_{\rm q}\mathbb Z$，其中 $T_{\rm q}>0$。则存在正整数 $m,n$，使得
+\begin{align}
+ P_\Phi &=mL,\qquad NP_\Phi=mT=nT_{\rm q}, \label{eq:windings}\\
+ G(T)\ \text{为标量算符} &\quad\Longleftrightarrow\quad m\mid n .
+ \label{eq:divide}
+\end{align}
+\begin{proof}
+使事件回返的参数子群包含整个流的周期子群，由此得到第~\ref{sec:clock} 节的整数 $m$。式~\eqref{eq:descent} 保证正时间 $mT$ 属于 $\mathcal P_{\rm q}$，因而得到整数 $n$。若 $G(T)$ 为标量算符，则存在正整数 $r$ 使 $T=rT_{\rm q}$。代入可得 $n=mr$。反之，若 $n=mr$，则由式~\eqref{eq:windings} 得 $T=rT_{\rm q}$，故绕行一圈后所有态回归。
+\end{proof}
+
+这两个整数可以直接从时钟读数理解。在整个流的一个周期内，飞船沿所选轨道绕行 $m$ 圈，量子系统在射线意义下完成 $n$ 个周期。因此飞船每绕行一圈，量子系统走过 $n/m$ 个周期。当 $m=1$ 时，整周对称性保证单圈回归，量子系统在这一圈内甚至可以已经回归多次。若 $\mathcal P_{\rm q}=\mathbb R$，系统在任意时刻都回归，无须引入最小正周期。若 $\mathcal P_{\rm q}=\{0\}$，则任何正的流周期都无法满足式~\eqref{eq:descent}。
+
+保持轨道不变，只调节能隙，就能看出整除条件与周期群的实现条件有什么区别。在第~\ref{sec:rotation} 节的轴线上，$N=1$，$m=2$。用前述单位表示能隙 $E$。事件第一次回返时，相对相位为 $e^{-\ii\pi E}$。整个流恢复恒等时，相对相位为 $e^{-2\pi\ii E}$。前一项回归检验要求 $E\in2\mathbb Z$，后一项要求 $E\in\mathbb Z$。
+
+取 $E=1$，旋转 $V(\ell)=\operatorname{diag}(1,e^{-\ii\ell})$ 满足 $V(2\pi)=I$。此时 $T_{\rm q}=2\pi$，所以 $n=1$，$m\nmid n$。半周旋转 $V(\pi)=\operatorname{diag}(1,-1)$ 把等权叠加态 $\ket{+}$ 变成与它正交的 $\ket{-}$。射影群的复合律只要求 $V(\pi)^2$ 为标量。此时仪器中心已经回到出发事件，横向标记却指向相反的方向。
+
+图~\ref{fig:periods} 取 $E=2/3$，此时 $mT/T_{\rm q}=2/3$。式~\eqref{eq:descent} 已经失效，因而不存在可供式~\eqref{eq:divide} 检验的整数 $n$。图中三行标记第一次在正时刻重合要等到 $6\pi$，届时飞船已绕行六圈。后来的重合无法消除第一圈读数的差异。
+
+\subsection{轴对称性与物理时间演化}\label{sec:gavassino}
+在 Gavassino 的轴对称模型中~\cite{Gavassino}，绕行一圈使方位角增加 $2\pi$，因而 $m=1$。应用式~\eqref{eq:divide} 的关键在于确认物理演化怎样实现旋转。我们沿用文献~\cite{Gavassino} \href{https://arxiv.org/pdf/2405.18640}{附录~B} 的推导，分别写出可观测量在旋转下的变换规律，以及独立给定的哈密顿量必须满足的读数条件。
+
+\subsubsection{整周旋转对量子态的作用}
+按文献~\cite{Gavassino} 的符号约定，以强连续酉群 $V(b)=e^{\ii bJ_z}$ 表示实角参数下的旋转。以下采用有界可观测量，例如所测物理量的谱投影。用 $O_i(\varphi)$ 表示仪器 $i$ 在方位角 $\varphi$ 处的标量读数，仪器朝向已计入测量的定义。暂略指标 $i$，旋转协变性给出
+\[
+ V(b)^\dagger O(\varphi)V(b)=O(\varphi+b).
+\]
+令 $\varphi=0$，在归一化向量 $\psi$ 上取期望值得
+\begin{equation}
+ \ip{V(b)\psi}{O_i(0)V(b)\psi}=\ip{\psi}{O_i(b)\psi}.
+ \label{eq:rotationread}
+\end{equation}
+右边把可观测量沿轨道移到方位角 $b$ 处。左边固定出发点的测量规则，把态旋转角度 $b$。对每个投影测量，两种描述预言的概率相等。
+
+取 $b=2\pi$。由单值性 $O_i(2\pi)=O_i(0)$，得到 $[V(2\pi),O_i(0)]=0$。我们把文献~\cite{Gavassino} 的对易性论证（预印本脚注~6）所需的扇区条件明确写出。假定在所研究的相干扇区内，任何与全部 $O_i(0)$ 对易的酉算符都只能是标量算符。于是 $V(2\pi)=e^{\ii\beta}I$。若缺少这项条件，对易关系仍允许旋转在这些测量看不见的自由度上产生不同的作用。
+
+一组容易理解的充分条件是，全部 $O_i(0)$ 的期望值能够区分纯态射线。此时，与它们对易的酉算符保持每一条射线。在两个线性无关的向量及其和上应用线性性，可知两个向量获得的相位相同。例如，对所有单位向量 $a$ 取 $O_a(b)=V(b)^\dagger\proj a V(b)$。在 $b=0$ 处，期望值为 $|\ip a\psi|^2$。令 $a=\psi$，只有与 $\psi$ 同射线的态才能同样给出概率一。群律保证这组投影具有协变性，而 $V(2\pi)$ 为标量就保证投影在整周后单值。这组检验说明了分辨射线所需的测量信息。实际仪器能否实现它们仍须另行说明。
+
+作为另一个极端，若只能测量 $O(b)=I$，任意旋转都满足协变性，任意酉演化也给出相同的读数。回到第~\ref{sec:intro} 节的干涉仪，若只统计两臂中的粒子数，$\ket{+}$ 与 $\ket{-}$ 给出的读数完全相同。合束测量才能读出此前遗漏的相干信息。
+
+\subsubsection{由测量统计确定物理演化}
+令 $k=2\pi/T$，故 $b=k\tau$。设 $G(\tau)=e^{-\ii H\tau}$ 为计入相互作用后的候选动力学。要使它与同一组仪器沿轨道的读数一致，必须满足
+\begin{equation}
+ \ip{G(\tau)\psi}{O_i(0)G(\tau)\psi}
+       =\ip{\psi}{O_i(k\tau)\psi}
+ \quad\text{对所有 }i,\tau,\ \|\psi\|=1 .
+ \label{eq:physicalread}
+\end{equation}
+Gavassino 用旋转后的态给出这些读数的薛定谔绘景。若先独立给出一个 $H$，式~\eqref{eq:physicalread} 就是一项有待验证的物理相容条件。孤立性允许我们对完整系统采用酉演化，但它本身并不确定哪一个酉群会产生沿轨道的这些读数。
+
+由齐次性，式~\eqref{eq:rotationread} 和式~\eqref{eq:physicalread} 在所有向量上给出相同的二次型。应用复极化恒等式，即依次代入 $x\pm y$ 及 $x\pm\ii y$ 以恢复非对角矩阵元，得到
+\begin{equation}
+ G(\tau)^\dagger O_i(0)G(\tau)
+  =V(k\tau)^\dagger O_i(0)V(k\tau).
+ \label{eq:compareobs}
+\end{equation}
+左乘 $G(\tau)$，右乘 $V(k\tau)^\dagger$，便知 $G(\tau)V(k\tau)^\dagger$ 与所有 $O_i(0)$ 对易。再次应用上述扇区条件，可得
+\begin{equation}
+ G(\tau)=f(\tau)V(k\tau),\qquad |f(\tau)|=1 .
+ \label{eq:commonfactor}
+\end{equation}
+这个相位对所有输入都相同。若所用测量足以区分纯态射线，也可直接由输出射线相等和线性性得到同一结论。
+
+\subsubsection{能量零点与生成元的定义域}
+固定单位向量 $a$，则 $f(\tau)=\ip{V(k\tau)a}{G(\tau)a}$ 是连续函数。两个酉群的复合律给出 $f(t+s)=f(t)f(s)$ 和 $f(0)=1$。为说明无需另行假设相位可微，令 $A(t)=\int_0^t f(s)\,\dd s$。因 $A'(0)=1$，可取 $h$ 使 $A(h)\ne0$。由群律，
+\begin{equation}
+ A(t+h)-A(t)=f(t)A(h).
+ \label{eq:character}
+\end{equation}
+等式两边同除以非零常数 $A(h)$，便知 $f$ 可微。在 $s=0$ 处对群律求导，得 $f'(t)=f(t)f'(0)$。模长不变意味着 $\operatorname{Re}f'(0)=0$。写成 $f'(0)=-\ii c_0$，其中 $c_0$ 为实数，便有 $f(t)=e^{-\ii c_0t}$。
+
+对于可能无界的生成元，$x\in D(H)$ 当且仅当 $G(t)x$ 在零点有强导数。式~\eqref{eq:commonfactor} 中的相位可微且永不为零，时间缩放因子 $k\ne0$。所以既可以从 $V(kt)x$ 的可微性推出 $G(t)x$ 的可微性，又可以乘以逆相位并把变量换回旋转角度，反向推出可微性。因此 $D(H)=D(J_z)$，且在共同定义域上有
+\begin{equation}
+ -\ii Hx=-\ii c_0 x+\ii kJ_zx .
+ \label{eq:graph}
+\end{equation}
+反过来，若上式在共同定义域上成立，由强连续酉群与其自伴生成元的一一对应关系即可恢复演化公式~\cite{ReedSimon}。利用 $kT=2\pi$，得到
+\[
+ H=-\frac{2\pi}{T}J_z+c_0 I,\qquad
+ e^{-\ii HT}=e^{-\ii c_0 T}V(2\pi)=e^{\ii\alpha}I .
+\]
+其中 $\alpha=\beta-c_0T$，相位按模 $2\pi$ 理解。改变能量零点会使各分支的相位一起移动。令 $\theta=Tc_0-\beta$，由第~\ref{sec:energy} 节的谱判据，$\spec H$ 落在同一组格点 $\{(\theta+2\pi j)/T:j\in\mathbb Z\}$ 上。只要加入相互作用后完整系统仍满足上述对应关系，公共相位的结论依然成立。
+
+回到图~\ref{fig:periods} 的干涉仪。当角速度取一时，式~\eqref{eq:physicalread} 要求整周旋转后的暗端口概率仍为零，能隙 $2/3$ 的候选演化却给出 $3/4$。对于单值、协变且足以区分射线的观测族，这个候选演化不满足读数条件。能隙取 $1$ 的例子通过了整周检验，但第一次绕行只转过半周。两个例子分别说明了轴对称性结论中两个不同前提的作用。
+
+\subsection{给定固有时间下的谱判据}\label{sec:energy}
+给定一个候选哈密顿量，可以直接检验它的能谱。在 $S=I$ 的情形下，决定干涉条纹能否恢复的是能量差。叠加态中任意两个具有非零振幅的能量分量，在给定时间 $T$ 内积累的相对相位都必须是 $2\pi$ 的整数倍。
+
+先取两个能量 $E_1,E_2$ 均有非零振幅的叠加态。除去第一支积累的整体相位，第二支余下的因子必须等于一，
+\[
+ \frac{e^{-\ii E_2T}}{e^{-\ii E_1T}}=1
+ \quad\Longleftrightarrow\quad
+ (E_2-E_1)T=2\pi n,\qquad n\in\mathbb Z .
+\]
+这里 $T$ 已经固定。因此，选定一个能量作参照，就能逐一检验其余能量是否与它相差 $2\pi/T$ 的整数倍。这些允许的能量构成一列格点，格点之间可以有空位。
+
+设演化由自伴算符 $H$ 生成，$G(t)=e^{-\ii t H}$。不要求 $H$ 有界。记其投影值谱测度为 $P_H$，能量落在 Borel 集 $B$ 内的权重为 $\nu_a(B)=\|P_H(B)a\|^2$。对于实相位参数 $\theta$，定义
+\[
+ \Lambda_{T,\theta}=\{(\theta+2\pi n)/T:n\in\mathbb Z\}.
+\]
+若先把输入写成有限个正交能量本征向量的叠加 $a=\sum_j c_j\ket{E_j}$，每个分量与指定相位的偏差按模方相加，
+\[
+ \|G(T)a-e^{-\ii\theta}a\|^2
+   =\sum_j |c_j|^2\,|e^{-\ii T E_j}-e^{-\ii\theta}|^2 .
+\]
+正交性使交叉项消失。对于一般输入，谱测度 $\nu_a$ 代替离散权重 $|c_j|^2$，即使能量无法逐个列举，同样的论证仍然成立。利用 $|e^{-\ii TE}-e^{-\ii\theta}|^2=4\sin^2[(TE-\theta)/2]$，由谱定理~\cite{ReedSimon} 得到
+\begin{equation}
+ \|G(T)a-e^{-\ii\theta}a\|^2
+  =4\int_{\mathbb R}\sin^2\!\left(\frac{TE-\theta}{2}\right)\dd\nu_a(E).
+ \label{eq:vector}
+\end{equation}
+如图~\ref{fig:lattice} 所示，被积函数非负，且恰在 $\Lambda_{T,\theta}$ 上为零。因此给定输入以此相位回归，当且仅当它在格点之外的谱权重为零。一个能量本征态总能选到合适的相位。若所有输入必须共用一个相位，则有
+\begin{equation}
+ e^{-\ii TH}=e^{-\ii\theta}I
+ \quad\Longleftrightarrow\quad
+ \spec H\subseteq\Lambda_{T,\theta}.
+ \label{eq:lattice}
+\end{equation}
+为说明必要性，假设有一个谱点位于格点之外。取一个包含该点且避开所有格点的小开区间，其谱投影必非零。在投影的值域中选取单位向量，式~\eqref{eq:vector} 右端严格为正，出现矛盾。反向由谱测度支撑在 $\spec H$ 上立即得到。这个论证也适用于连续谱。附录~\ref{app:spec} 给出无界情形下的构造和支撑论证。
+
+式~\eqref{eq:vector} 把末态向量同一个指定相位的向量比较。若指定的相位不合适，即使能量本征态也会给出非零距离，但它的射线始终回归。第~\ref{sec:cost} 节用密度算符的迹距离衡量实际可区分的变化，整体相位会自动消去。
+
+图~\ref{fig:lattice} 中有一个能量分量比最近的格点多转了四分之一圈。若该分量的权重为 $\eta$，其余权重都在格点上，式~\eqref{eq:vector} 的右侧就等于 $2\eta$。把 $\eta$ 调到零，所选输入可以通过检验，但哈密顿量的这个谱点仍在。要保证任意输入都回归，还必须检验这一能量与其他能量的叠加。
+
+给 $H$ 加上常数 $cI$ 只使 $\theta$ 平移 $Tc$。若 $S\ne I$，必须直接检验 $SG(T)$。单凭 $H$ 的能谱通常无法决定其回归性。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small,>=Latex,line cap=round,line join=round,x=5.25cm,y=.60cm]
+ \foreach \v in {2,4} \draw[fog] (0,\v)--(2.15,\v);
+ \foreach \i in {0.5,1,1.5,2}
+   \draw[fog] (\i,0)--(\i,4);
+ \draw[->,quiet] (-.085,0)--(2.24,0) node[right] {$q$};
+ \draw[->,quiet] (0,-.1)--(0,4.85) node[right] {$w(q)$};
+ \foreach \i in {0,0.5,1,1.5,2} \draw (\i,0)--(\i,-.09) node[below] {$\i$};
+ \foreach \v in {2,4} \draw (0,\v)--(-.012,\v) node[left] {$\v$};
+ \draw[blue,line width=1.2pt] plot[domain=0:2.16,samples=127] (\x,{4*sin(180*\x)^2});
+ \foreach \i in {0,1,2} \fill[blue] (\i,0) circle (2.2pt);
+ \draw[warm,densely dashed] (1.25,0)--(1.25,2);
+ \fill[warm] (1.25,2) circle (2.3pt);
+ \node[anchor=west,warm,fill=white,inner sep=1.5pt] at (1.30,1.91) {$q=5/4$};
+\end{tikzpicture}
+\caption{能量如何影响回归。令 $q=(TE-\theta)/(2\pi)$，式~\eqref{eq:vector} 中的权重为 $w(q)=4\sin^2(\pi q)$。若初态只占据 $q=0,1,2$ 的能级，则这三个分量都以同一相位回归。若系统另有 $q=5/4$ 的能级，它与前三者相差四分之一圈。即使该能级在初态中未被占据，它的存在也会破坏全态回归。}\label{fig:lattice}
+\end{figure}
+
+\section{相互作用变化下的回归稳定性}\label{sec:analytic}
+在一个给定的耦合强度下，所有态能否回归取决于一个酉算符。讨论稳定性，还须说明在该耦合强度附近，实验能够实现怎样的一族酉算符。以下固定时空几何和两端的物理比较规则。
+
+\subsection{可独立调节的相互作用参数}
+用实赋范向量空间 $\cP$ 表示可以独立改变的动力学参数。定义
+\begin{equation}
+ \cR_{\rm all}=\{p\in\cP:U_p\in\mathbb C I\},\qquad
+ \cR_a=\{p\in\cP:U_pa\in\mathbb C a\}.
+ \label{eq:sets}
+\end{equation}
+若 $p_0$ 的某个开邻域完全包含在 $\cR_{\rm all}$ 中，就称全态回归在 $p_0$ 对这些参数稳定。邻域由所选参数空间的范数规定。背景度规保持不变。
+
+对调节方式施加限制，就可能改变稳定性。沿用引言中的装置，以 $u,v$ 分别表示两臂在一圈中获得的相位。此处参数空间是平面。单圈作用和暗端口概率为
+\[
+ U_{u,v}\ket A=e^{\ii u}\ket A,\qquad
+ U_{u,v}\ket B=e^{\ii v}\ket B,\qquad
+ p_{\rm dark}=\sin^2\!\frac{u-v}{2}.
+\]
+全态回归恰好发生在直线 $u-v=2\pi n$ 上。沿 $u=v$ 同步调节两臂，暗端口始终没有信号。固定 $v$，只把 $u$ 改动 $\delta$，同一端口就以 $\sin^2(\delta/2)$ 的概率出射。每条回归直线上都有无穷多个点，却容不下一个再小的开圆盘。若装置从物理上只允许 $u=v$，这条直线本身就成了全部允许的参数空间。两种稳定性判断都正确。
+
+\subsection{检验回归失效的固定制备与读出}\label{sec:fixedtest}
+假设对每个 $x\in\cH$，映射 $p\mapsto U_px$ 连续。还假设对任意 $a,b\in\cH$ 和 $p,v\in\cP$，
+\begin{equation}
+ t\longmapsto\ip b{U_{p+tv}a}\quad\text{在 }\mathbb R\text{ 上实解析}.
+ \label{eq:analytic}
+\end{equation}
+这里包括不经过原点的仿射直线。这个条件让我们能把任意待检验的参数同一个已知不回归的参数连起来，沿线追踪同一个跃迁振幅。
+
+一般系统可以有许多输出通道。将末态分解到输入方向和它的正交补上，
+\[
+ a_{\rm out}(p)=U_p a
+   =\ip a{U_pa}\,a+(I-P_a)U_pa .
+\]
+第一项是沿原方向返回的振幅乘以输入向量。第二项的范数平方给出从其余通道出射的总概率。我们将从一组已知回归失效的参数出发，挑出一个固定的输出通道，用它在整个参数空间内检验同一个输入。
+
+\begin{theorem}[全态回归的二分性]\label{thm:main}
+或者 $\cR_{\rm all}=\cP$，或者 $\cR_{\rm all}$ 闭且无处稠密。在后一种情形下，给定任意 $w\notin\cR_{\rm all}$，存在与待检验参数无关的单位向量 $a$，使得 $\cP\setminus\cR_a$ 开且稠密，且沿每条经过 $w$ 的直线，$a$ 的回归参数均无有限聚点。若 $\cP$ 有限维，则 $\cR_a$ 和 $\cR_{\rm all}$ 的 Lebesgue 测度均为零。
+\end{theorem}
+\begin{proof}
+选取非标量端点 $U_w$。由第~\ref{sec:orbit} 节的射线判据，存在单位向量 $a$ 使 $(I-P_a)U_w a\ne0$。取
+\[
+ b=\frac{(I-P_a)U_w a}{\|(I-P_a)U_w a\|},
+ \qquad f(p)=\ip b{U_p a}.
+\]
+读出方向 $b$ 与 $a$ 正交，且 $f(w)\ne0$。若 $f(p)\ne0$，则 $a$ 不回归。
+
+固定任意 $p$，考虑 $g(t)=f(p+t(w-p))$。由于 $g(1)\ne0$，它的实部或虚部至少有一个在 $1$ 处非零。由一元实解析函数的唯一性定理，$g$ 的零点没有有限聚点。可以选取任意接近零的 $t$ 使 $g(t)\ne0$，故 $a$ 的非回归参数稠密。沿每条经过 $w$ 的直线，回归参数都是上述函数的零点。又因 $\cR_a$ 是连续函数 $p\mapsto U_pa-\ip a{U_pa}a$ 的零集而闭。所有单位向量的回归集之交为 $\cR_{\rm all}$，故它也是闭集，且没有内点。
+
+在有限维情形，令 $E=\cR_a$。对每个 $p$，满足 $(1-t)p+tw\in E$ 的实数 $t$ 至多可数。对这一条件的指示函数使用 Tonelli 定理并交换积分次序。对几乎所有 $t$，满足条件的 $p$ 构成零测集。选取一个这样的 $t\ne1$，仿射变换 $p\mapsto(1-t)p+tw$ 可逆，故 $E$ 为零测集。由 $\cR_{\rm all}\subseteq E$ 得到结论。
+\end{proof}
+
+定理的物理内容可以用一个干涉仪的暗端口来说明。把端口选在与输入 $a$ 正交的方向 $b$，精确回归时，粒子从这个端口出射的概率必为零。一旦在某个参数 $w$ 确立了非零跃迁概率，证明就给出一套固定的制备和读出方式。此后无须为每个新参数重新选择初态。任一全态回归点附近，都有任意小的参数改动使这个端口出现非零信号。定理没有给出信号强度的统一下限。
+
+在有限维情形下，还可以直接从体积的变化看出证明中最后一步的含义。记 $E=\cR_a$。当 $0\le t\le1/2$ 时，映射 $p\mapsto(1-t)p+tw$ 把所有长度缩为原来的 $1-t$ 倍。对每个 $p$，至多只有可数多个 $t$ 使变换后的点落入 $E$。因此在 $d$ 维参数空间中，
+\[
+ 0=\int_{\cP}\left[\int_0^{1/2}
+ \mathbf 1_E((1-t)p+tw)\,\dd t\right]\dd p
+ =\int_0^{1/2}(1-t)^{-d}\,|E|\,\dd t .
+\]
+缩放因子在这段区间上严格为正，故 $|E|=0$。这仍允许前例中的整条回归直线。要从零测度得到实验概率的陈述，还需规定参数如何取样。
+
+与通常的实解析零集结论~\cite{Mityagin} 相比，这里只用了单变量解析性，并保留了同一对输入和读出方向。固定的输入可依赖 $w$。其他态仍可能在每个参数下回归。无限维参数空间中的开稠密性只描述拓扑。
+
+\subsection{对称性对参数族的限制}
+考虑每圈对应一次整周旋转且固定物理比较规则的参数族。记 $\mathcal C$ 为完整动力学满足第~\ref{sec:gavassino} 节的旋转协变性、整周单值性、扇区条件及读数对应的参数集。可观测量及其旋转表示本身可以随 $p$ 改变。对每个参数分别应用该节的证明，得到
+\begin{equation}
+ \mathcal C\subseteq\cR_{\rm all}.
+ \label{eq:compatible}
+\end{equation}
+如果全部允许参数都满足这些条件，定理~\ref{thm:main} 就落在全参数回归的分支。若找到一个参数使全态回归失效，由回归集的闭性可知 $\overline{\mathcal C}\subseteq\cR_{\rm all}$。于是 $\mathcal C$ 的闭包内点为空，且在有限维参数空间中 $\mathcal C$ 为零测集。这里无需假设可观测量对参数有任何正则性，解析性条件施加在单圈算符的矩阵元上。一条始终保持对称性的受限路径，仍可能完全落在这一例外集合内。
+
+\subsection{含有稳定区间的光滑参数族}
+设 $Z$ 是 Pauli 矩阵，令
+\[
+ U_u=e^{-\ii h(u) Z},\qquad
+ h(u)=\begin{cases}0,&u\le0,\\ e^{-1/u^2},&u>0.\end{cases}
+\]
+函数 $h$ 在零点的各阶导数都为零，故 $U_u$ 在算符范数下光滑。负半轴上 $U_u=I$，而 $u>0$ 时 $0<h(u)<1$，两支相位 $e^{\pm\ii h(u)}$ 不相等。因此全态回归集为 $(-\infty,0]$，有非空内部却不是整个实轴。这也说明了只检验任意有限阶导数的局限。两条 $Z$ 本征射线始终回归。
+
+这个例子说明了解析性究竟在哪一步起作用。一个光滑的跃迁振幅可以在分界点的一侧连同各阶导数一起消失，在另一侧却立刻变成非零。因而，要判断附近的相互作用能否破坏回归，必须知道整个参数族的正则性。下面把参数固定在一个回归已失效的位置，考察这对初态的选择有什么影响。
+
+\section{从给定制备到精确回归态的距离}\label{sec:cost}
+
+\subsection{用同一套测量区分两个距离}
+固定单圈酉算符 $U$。用迹距离 $D(\rho,\sigma)=\|\rho-\sigma\|_1/2$ 衡量两个态有多容易区分，其中迹范数是奇异值之和。对所有可能的测量取最优值，两个态为同一结果给出的概率之差的绝对值，最大恰为这个距离~\cite{Watrous}。定义单圈残差
+\begin{equation}
+ R_U(\sigma)=D(U\sigma U^\dagger,\sigma).
+ \label{eq:residual}
+\end{equation}
+它比较同一制备在出发和返回时的状态。现在把希望制备的纯态记作 $P$。若 $R_U(P)$ 超过容许的误差 $\ep$，原定制备就无法通过回归检验。保持仪器和相互作用不变，怎样调整初态，才能让出发时的测量统计改动最小？
+
+后一个问题比较的是两个出发时的制备。我们把所需的最小改动称为制备代价，定义为
+\begin{equation}
+ L_\ep(P,U)=\inf_{\substack{\sigma\ge0,\ \tr\sigma=1\\R_U(\sigma)\le\ep}}
+ D(P,\sigma),\qquad 0\le\ep\le1 .
+ \label{eq:L}
+\end{equation}
+这里允许在给定扇区内选择任意正常态，包括混合态。代价衡量制备在物理上有多容易区分，单位与残差相同。要把容差 $\ep$ 换算为仪器分辨率，还需给出测量方案和统计误差。
+
+若可行集为空，约定 $L_\ep=+\infty$。在下文的两相位模型中，我们会对每个容差直接构造达到最小值的态。
+
+每次检验回归时，都只比较同一制备的前后状态。为了估计代价，可以在计算 $P$ 的前后距离时，插入候选态 $\sigma$ 及其末态作为两个中间点。三角不等式和迹距离的酉不变性给出
+\[
+ \begin{aligned}
+ R_U(P)&\le D(UPU^\dagger,U\sigma U^\dagger)+R_U(\sigma)+D(\sigma,P)\\
+       &=2D(P,\sigma)+R_U(\sigma).
+ \end{aligned}
+\]
+对满足容差的 $\sigma$ 取下确界，便有 $L_\ep\ge\max\{R_U(P)-\ep,0\}/2$。这个下界在 $R_U(P)\to0$ 时也趋于零。要判断初态能否只改动一点，还得找出一圈后哪些矩阵元必须严格不变。
+
+\subsection{两个本征相位之间的相干}\label{sec:coherence}
+回到干涉仪。把两臂看作单圈演化的两个本征态。每一臂单独传播都只积累相位，合束测量却能读出它们之间的相干。
+
+设 $x,y$ 是正交单位向量，$Ux=e^{\ii\alpha}x$，$Uy=e^{\ii\beta}y$。取
+\[
+ \psi=\frac{x+y}{\sqrt2},\qquad
+ s=\frac{|e^{\ii\alpha}-e^{\ii\beta}|}{2}
+   =\left|\sin\frac{\alpha-\beta}{2}\right|.
+\]
+记 $\delta=\alpha-\beta$。在 $x,y$ 张成的子空间中，把出发和返回时的密度矩阵并排写出，
+\[
+ P_\psi=\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix},
+ \qquad UP_\psi U^\dagger=\tfrac12
+ \begin{pmatrix}1&e^{\ii\delta}\\e^{-\ii\delta}&1\end{pmatrix}.
+\]
+两矩阵之差的对角元为零，非对角元互为共轭，模都是 $s$。其本征值为 $\pm s$，故迹范数为 $2s$。
+
+于是 $R_U(P_\psi)=s$。两臂之间的相干由密度矩阵的非对角元表示。一圈后，这个复数在复平面上转过两支的相位差。哪怕只转过极小的角度，只要没有转过整数圈，唯一能留在原处的复数就是零。这也解释了为什么预先调相无法解决问题。它改变了复数的初始方向，却没有改变一圈转过的角度。
+
+先要求精确回归，且 $s>0$。对任意候选态 $\sigma$，回归条件的 $xy$ 矩阵元满足 $(e^{\ii\delta}-1)\sigma_{xy}=0$，故 $\sigma_{xy}=0$。出发时用亮端口 $P_\psi$ 检验制备，目标态以概率一通过。任何精确回归态的通过概率至多为一半，
+\[
+ \bra{\psi}\sigma\ket{\psi}
+ =\tfrac12(\sigma_{xx}+\sigma_{yy})+\operatorname{Re}\sigma_{xy}
+ \le\tfrac12,\qquad \sigma_{ij}=\bra i\sigma\ket j .
+\]
+即使把布居移到其他能级，$\sigma_{xx}+\sigma_{yy}$ 也只能减小。仅凭这一个测量就有 $D(P_\psi,\sigma)\ge1/2$。等概率混合 $(P_x+P_y)/2$ 达到下界。若允许非零残差，还能保留一部分相干，须把测量相位也作为可调量。
+
+这个优化与相干性的迹距离度量有关~\cite{Rana}。这里由动力学决定哪些相干受到限制。同一本征相位内仍允许相干。在有限容差下，仍需证明把布居转移到两臂之外也无法降低代价。
+
+\begin{theorem}[两相位的制备代价]\label{thm:tolerance}
+对任意维数的正交补和任意本征相位简并度，式~\eqref{eq:L} 的最小值为
+\begin{equation}
+ L_\ep(P_\psi,U)=
+ \begin{cases}
+   \tfrac12[1-\ep/s]_+, &s>0,\\
+   0, &s=0 ,
+ \end{cases}
+ \qquad [t]_+=\max\{t,0\}.
+ \label{eq:cost}
+\end{equation}
+\end{theorem}
+\begin{proof}
+若 $s=0$，取 $\sigma=P_\psi$。设 $s>0$。对任意自伴迹类算符 $A$，以
+$X_\gamma=e^{\ii\gamma}\ket x\bra y+e^{-\ii\gamma}\ket y\bra x$
+探测非对角元。因 $X_\gamma^2=P_x+P_y$，有 $\|X_\gamma\|=1$。选择 $\gamma$ 使两项同相，迹对偶性给出
+\begin{equation}
+ 2|\bra x A\ket y|=\max_\gamma|\tr(X_\gamma A)|\le\|A\|_1 .
+ \label{eq:witness}
+\end{equation}
+记 $m=\bra x\sigma\ket y$。一圈后该矩阵元变为 $e^{\ii(\alpha-\beta)}m$。把式~\eqref{eq:witness} 分别用于 $U\sigma U^\dagger-\sigma$ 和 $P_\psi-\sigma$，得到
+\[
+ 2s|m|\le R_U(\sigma)\le\ep,\qquad
+ D(P_\psi,\sigma)\ge|1/2-m|\ge1/2-|m| .
+\]
+这就给出式~\eqref{eq:cost} 的下界，未限制 $\sigma$ 的支撑。为达到该界，保持两支布居各为 $1/2$，只调节相干。令
+\begin{equation}
+ \label{eq:optstate}
+ \sigma_*=\begin{pmatrix}1/2&m_*\\m_*&1/2\end{pmatrix}_{x,y}
+       \oplus0,\qquad m_*=\tfrac12\min\{1,\ep/s\}.
+\end{equation}
+两个本征值 $1/2\pm m_*$ 均非负且和为一。两差矩阵均仅含一对共轭的非对角元，故 $R_U(\sigma_*)=2s m_*$，$D(P_\psi,\sigma_*)=1/2-m_*$。
+\end{proof}
+
+\subsection{有限分辨率与取极限的次序}
+证明中的 $\gamma$ 是合束前可调的相位。扫描它就能读出复数 $m$ 的模。正性给出 $|m|^2\le\sigma_{xx}\sigma_{yy}\le1/4$。当 $s>0$ 时，容差又要求 $|m|\le\ep/(2s)$，于是可选的 $m$ 落在以零为圆心、半径为 $\min\{1/2,\ep/(2s)\}$ 的圆盘内。目标位于实轴上的 $1/2$。圆盘内离它最近的点正是 $m_*$，式~\eqref{eq:optstate} 说明对应的距离确实可以由物理态达到。
+
+两支相位不同时，为了精确回归，一个最优选择是保留两臂各一半的布居，把等权纯叠加换成等概率混合。逐臂计数完全不变，合束时的干涉条纹却消失了。这里的 $1/2$ 是这两种初态之间的迹距离。演化本身仍是酉的，并没有在途中抹去相干。
+
+在 $s>0$ 时，上述最优态保留原相干的比例为 $\min\{1,\ep/s\}$。因此对每个 $s>0$，精确回归都要求付出 $1/2$ 的代价。对固定 $\ep>0$，一旦 $s\le\ep$，原制备已可行。记式~\eqref{eq:cost} 的右侧为 $L(s,\ep)$，则
+\begin{equation}
+ \lim_{s\downarrow0}\lim_{\ep\downarrow0}L(s,\ep)=\tfrac12,\qquad
+ \lim_{\ep\downarrow0}\lim_{s\downarrow0}L(s,\ep)=0 .
+ \label{eq:limits}
+\end{equation}
+
+这些数值可以直接从干涉条纹读出。对式~\eqref{eq:optstate} 的制备，在合束前给一臂加上相位 $\varphi$，亮端口的概率为 $p_+(\varphi)=1/2+m_*\cos\varphi$。条纹可见度 $(p_{\max}-p_{\min})/(p_{\max}+p_{\min})=2m_*$，恰好等于保留下来的相干比例。
+
+取引言中的例子，$s=0.01$。要求精确回归时，最优制备在亮端口的通过概率为 $1/2$。若容差为 $\ep=0.002$，可以保留原来五分之一的相干，通过概率升至 $0.6$。若把容差放宽到 $\ep=0.01$，原来的纯态便能直接通过检验。表~\ref{tab:bright} 把同一台装置在这三个容差下的结果列在一起。只有先把容差取为零，再让两个本征相位趋于重合，才会看到代价的跳变。
+
+\begin{table}[htb]
+\caption{固定本征相位，改变容差。原定的等权叠加态绕行一圈后，暗端口概率为 $10^{-4}$。中间两列给出式~\eqref{eq:optstate} 中最优态在出发时保留的相干比例和亮端口概率。最后一列为它与原定初态之间的迹距离。}
+\label{tab:bright}
+\centering
+\begin{ruledtabular}
+\begin{tabular}{cccc}
+容差 $\ep$ & 相干比例 $2|m_*|$ & 亮端口概率 & 制备代价 $L_\ep$ \\
+\hline
+$0$     & $0$   & $0.5$ & $0.5$ \\
+$0.002$ & $0.2$ & $0.6$ & $0.4$ \\
+$0.010$ & $1$   & $1$   & $0$   \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{一般纯态的制备代价下界}
+即使初态含有两个以上的本征分量，微小的单圈变化也可能伴随有限的制备代价。原因在于精确回归要求密度算符与 $U$ 对易。对易子乘上一个很小的非零系数后，范数会变小，使它严格为零的初态集合却保持不变。
+
+设沿某条参数路径，在算符范数下有
+\begin{equation}
+ U(u)=z(u)I+u^m C+o(|u|^m),\qquad C\notin\mathbb C I,\quad m\ge1 .
+ \label{eq:firstnon}
+\end{equation}
+这里 $m$ 为整数，标量部分无需可微。选定与 $u$ 无关的秩一投影 $P$，使 $[C,P]\ne0$。这样的选择总是存在，否则 $C$ 保持每一条射线，必为标量。记 $B(u)=U(u)-z(u)I$，则 $R_{U(u)}(P)=\|[B(u),P]\|_1/2\le\|B(u)\|\to0$。
+
+然而，每个精确回归态 $\sigma$ 都与 $B(u)$ 对易。令 $D_0=P-\sigma$，其正负部分的迹均为 $D(P,\sigma)$，因为 $\tr D_0=0$。故 $\|D_0\|\le D(P,\sigma)$，从而
+\[
+ \|[B(u),P]\|=\|[B(u),D_0]\|\le 2\|B(u)\|D(P,\sigma).
+\]
+对充分小的非零 $u$，可将上式除以 $2\|B(u)\|$。分子 $\|[B(u),P]\|$ 与分母都按 $|u|^m$ 缩小，取比值时这个小因子消去了。对精确回归态取下确界，再用 $u^{-m}B(u)\to C$，得到
+\begin{equation}
+ \liminf_{\substack{u\to0\\u\ne0}} L_0(P,U(u))
+ \ge \frac{\|[C,P]\|}{2\|C\|}>0 .
+ \label{eq:gap}
+\end{equation}
+式~\eqref{eq:gap} 的两个范数均为算符范数。决定下界的是首个非标量项对给定射线的作用。式~\eqref{eq:firstnon} 比定理~\ref{thm:main} 的假设更强，且下界可随扰动方向而变。
+
+\section{相互作用如何改变回归振幅}\label{sec:dyn}
+在哈密顿量中增加一项，可以使粒子在能级之间跃迁，也可以只改变两个已占据分支的相对相位。在一阶近似下，这两种效应由同一个算符决定，即相互作用在一圈内的时间积分。先说明什么时候可以对耦合强度作这样的展开。
+
+\subsection{有界相互作用的变化}
+设 $H_0$ 自伴，允许无界，$J:\cP\to\mathcal B(\cH)$ 连续且实线性，每个 $J(p)$ 都自伴。由有界扰动定理~\cite{Kato}，$H_p=H_0+J(p)$ 在公共定义域 $D(H_0)$ 上自伴。记其强连续酉群为 $G_p(t)=e^{-\ii tH_p}$。在整个参数族中固定 $T>0$ 和酉识别 $S$，令 $U_p=SG_p(T)$。
+
+取任意基点 $p$ 和方向 $v$，比较两次演化。一次保持原来的耦合，另一次把参数改为 $p+sv$。在第二次演化后施加第一次演化的逆算符，就得到以 $H_p$ 为参照的相互作用绘景。令
+\[
+ B_{p,v}(t)=G_p(t)^\dagger J(v)G_p(t),\qquad
+ Y_s(t)=G_p(t)^\dagger G_{p+sv}(t).
+\]
+两次实验采用同一端点识别 $S$，因此比较它们时，参考演化可以消去，得到 $U_{p+sv}=U_pY_s(T)$。附录~\ref{app:dyson} 对相互作用绘景的演化方程积分。记 $M=T\|J(v)\|$，用 $D_n$ 表示迭代式~\eqref{eq:dyson} 得到的时间有序系数，则
+\begin{equation}
+ U_{p+sv}=U_p\sum_{n=0}^\infty s^n D_n,\qquad
+ \|D_n\|\le \frac{M^n}{n!}.
+ \label{eq:expansion}
+\end{equation}
+对实参数 $s$，保留到 $N-1$ 阶时，余项范数至多为 $(|s|M)^N/N!$。这里固定绕行时间 $T$，级数对耦合增量 $s$ 给出整函数延拓。取 $N=1$、$s=1$ 和 $v=p'-p$，可得 $\|U_{p'}-U_p\|\le T\|J(p')-J(p)\|$。即使 $H_0$ 无界且含有连续谱，定理~\ref{thm:main} 所需的两个正则性条件仍然成立。
+
+取 $S=I$，由式~\eqref{eq:lattice} 和式~\eqref{eq:sets}，定理~\ref{thm:main} 中的集合可以写成
+\begin{equation}
+ \cR_{\rm all}=\{p:\exists\theta\in\mathbb R,\ 
+ \spec(H_0+J(p))\subseteq\Lambda_{T,\theta}\}.
+ \label{eq:gridset}
+\end{equation}
+允许格点的平移量 $\theta$ 随 $p$ 改变。只要找到一个参数，使其能谱无论怎样平移都无法落在格点上，就足以排除整个参数族中任何全态回归的开区域。
+
+\subsection{一阶跃迁振幅与相对相位}
+设基点满足 $U_p=z_0 I$。即使耦合始终开启，它在不同时刻产生的跃迁振幅仍可能在一圈内彼此抵消。要判断哪个信号能保留下来，需要先把振幅相加，再计算概率。在余项估计中取 $N=2$ 得
+\begin{equation}
+ \begin{aligned}
+ K_p(v)&=\int_0^T B_{p,v}(t)\,\dd t,\\
+ U_{p+sv}&=z_0\bigl[I-\ii sK_p(v)+R_2(s)\bigr],
+ \qquad \|R_2(s)\|\le \tfrac12 |s|^2M^2 .
+ \end{aligned}
+ \label{eq:K}
+\end{equation}
+若 $K_p(v)=cI$，方括号的前两项就是 $e^{-\ii sc}I$ 的一阶展开。若它把某个输入的一部分送进正交通道，一阶振幅的模与 $|s|$ 成正比。余项至多与 $s^2$ 成正比，因而在足够小的耦合下无法把这个信号完全抵消。
+
+若存在 $v_*$ 使 $K_p(v_*)$ 非标量，可取单位向量 $a$ 使 $K_p(v_*)a$ 有垂直于 $a$ 的非零分量。将该分量归一化为 $b$，则 $\ell(v)=\ip b{K_p(v)a}$ 是非零的连续实线性映射。其核是闭的真子空间，故 $\ell(v)\ne0$ 的方向构成开稠密集。对这些方向，同一对输入和读出向量满足
+\begin{equation}
+ |\ip b{U_{p+sv}a}|
+ \ge |s|\,|\ell(v)|-\tfrac12 |s|^2 M^2>0
+ \quad\left(0<|s|<\frac{2|\ell(v)|}{M^2}\right).
+ \label{eq:linear}
+\end{equation}
+因此 $a$ 的射线失去回归。扰动强度的上限随方向改变。若 $K_p(v)$ 为标量，一阶效应只有公共相位，高阶项仍可能使回归失效。
+
+进一步取 $S=I$。设 $x,y$ 是 $H_p$ 的归一化本征向量，能量分别为 $E_x,E_y$。右侧向量 $x$ 带来相位 $e^{-\ii E_x t}$。内积的第一个变量要取复共轭，故 $y$ 的相位符号相反，
+\[
+ \ip y{B_{p,v}(t)x}
+  =\ip{G_p(t)y}{J(v)G_p(t)x}
+  =e^{+\ii E_y t}e^{-\ii E_x t}\ip y{J(v)x}.
+\]
+把各个时刻的振幅相加，便得到
+\begin{equation}
+ \ip y{K_p(v)x}=\ip y{J(v)x}\int_0^T e^{\ii(E_y-E_x)t}\,\dd t .
+ \label{eq:selection}
+\end{equation}
+记 $\Delta E=E_y-E_x$。在全态回归的基点，式~\eqref{eq:lattice} 保证 $\Delta E\,T\in2\pi\mathbb Z$，所以
+\[
+ \int_0^T e^{\ii\Delta E t}\,\dd t=
+ \begin{cases}
+ (e^{\ii\Delta E T}-1)/(\ii\Delta E)=0,&\Delta E\ne0,\\
+ T,&\Delta E=0 .
+ \end{cases}
+\]
+若能量不同，复平面上的相位在一圈内转过整数圈，各个时刻的贡献相消。若能量相同，被积函数始终为一，所有贡献同相累加。后一种情形仍需 $\ip y{J(v)x}\ne0$ 才有跃迁。这个检验只决定一阶振幅。
+
+例如，探测器从激发态降到基态，同时场中增加一个量子。取单位制 $\hbar=1$，探测器失去能量 $\Omega$，场获得能量 $\omega$，所以 $\Delta E=\omega-\Omega$。共振时 $\omega=\Omega$，两个不同的联合态具有相同的总能量。这正是文献~\cite{Yu} 中的共振发射机制。该模型的场耦合无界，演化的收敛性需单独证明。
+
+探测器还可以在不发生能级跃迁的情况下读出扰动。取正交归一的能量本征向量 $x,y$，制备 $a=(x+y)/\sqrt2$ 并读出 $b=(x-y)/\sqrt2$。逐项展开得到
+\[
+ \ip b{K_p(v)a}
+ =\tfrac12\bigl(K_{xx}-K_{yy}+K_{xy}-K_{yx}\bigr),
+ \qquad K_{ij}=\ip i{K_p(v)j}.
+\]
+由于 $K_p(v)$ 自伴，$K_{xy}-K_{yx}$ 为纯虚数。对角项由式~\eqref{eq:selection} 的零能差情形给出，因此实部为 $T[\ip x{J(v)x}-\ip y{J(v)y}]/2$。即使没有能级翻转，两个对角能移之差仍能在暗端口产生信号。
+
+\subsection{一阶响应消失时的谱检验}
+一阶响应为零时，能级间距仍可能在改变。对有限维系统，把所有能级间距的平方相加，就能得到一项不受公共能移影响的独立检验。
+
+仍取 $S=I$。在 $d$ 维空间中，设 $H(t)=A+tB$，其中 $t$ 为实参数，$A,B$ 为厄米矩阵，$B$ 非标量。即使一阶检验没有检出失稳，任意有界区间内的全态回归参数仍只有有限个。
+
+为消去公共能移，记 $\widetilde H=H-(\tr H/d)I$，对 $A,B$ 也作同样定义。设 $E_i(t)$ 为计入重数的本征值。先把每一对能量差的平方相加，
+\[
+ \sum_{i<j}(E_i-E_j)^2
+  =d\sum_i E_i^2-\left(\sum_i E_i\right)^2
+  =d\sum_i(E_i-\bar E)^2,\qquad
+ \bar E=\frac1d\sum_i E_i .
+\]
+除以 $d$ 后，右边就是去掉平均能量的哈密顿量的平方迹。结合式~\eqref{eq:lattice}，得到全态回归的必要条件
+\begin{equation}
+ \tr\bigl(\widetilde H(t)^2\bigr)
+ =\frac1d\sum_{i<j}\bigl(E_i(t)-E_j(t)\bigr)^2
+ \in \frac{4\pi^2}{dT^2}\mathbb N_0 .
+ \label{eq:variance}
+\end{equation}
+左侧是关于 $t$ 的二次多项式，最高项系数 $\tr(\widetilde B^2)>0$，因为 $\widetilde B$ 厄米且非零。在有界区间内该多项式只能取到有限多个格点值，每个值至多对应两个参数。这一证明无须在能级交叉处连续选取本征向量。它依赖有限维迹和仿射参数化，下一节的非线性路径将说明后一条件的作用。
+
+\section{用同一初态检验两种耦合方案}\label{sec:two}
+
+第~\ref{sec:dyn} 节的一阶响应只取决于哈密顿量沿参数路径的切向量。两条路径即使在起点相切，沿其中一条也可能始终回归，沿另一条却立即失去回归。用两个量子比特可以在切换路径时保持输入态和读出方式不变。
+
+\subsection{固定裸能隙和调节裸能隙的两条路径}
+考虑两种调节方式。第一种只增加两个比特间的耦合，保持单比特的能隙不变。第二种也打开耦合，同时略微减小能隙。我们让两种操作在起点具有相同的一阶变化，再比较它们一圈后的干涉信号。
+
+在 $\mathbb C^2\otimes\mathbb C^2$ 中取
+\[
+ A=Z\otimes I,\qquad B=X\otimes X,\qquad
+ H(a,b)=\frac{\pi}{T}(aA+bB),
+\]
+其中 $X,Y,Z$ 为 Pauli 矩阵，$a,b$ 为无量纲实参数。$B$ 在 $Z$ 基底中同时翻转两个比特。下文取 $S=I$。
+
+令 $C=aA+bB$。把 $C$ 作用两次，先翻转再作用 $A$ 与先作用 $A$ 再翻转的振幅符号相反。由 $A^2=B^2=I$ 和 $AB=-BA$ 得
+\[
+ C^2=a^2A^2+b^2B^2+ab(AB+BA)=r^2 I,\qquad r=\sqrt{a^2+b^2}.
+\]
+于是 $C^{2k}=r^{2k}I$，$C^{2k+1}=r^{2k}C$。把 $e^{-\ii TH}=e^{-\ii\pi C}$ 的偶次幂和奇次幂分别相加，便得到余弦项和正弦项，
+\begin{equation}
+ U(a,b)=\cos(\pi r)I-\ii\sin(\pi r)\frac{aA+bB}{r}.
+ \label{eq:twospin}
+\end{equation}
+在 $r=0$ 处按连续性取 $U=I$。由于 $aA+bB$ 迹为零，$r>0$ 时具有 $\pm r$ 两个本征值，重数各为二。两个本征相位相等当且仅当 $e^{-2\pi\ii r}=1$。因此回归集合在参数平面中正好是 $r\in\mathbb N_0$。它可以包含连续的曲线，但没有二维内部。
+
+圆和切线在切点处有相同的切向量（图~\ref{fig:two}a）。取通过 $(1,0)$ 的两条路径，以 $u$ 为无量纲扰动参数，
+\begin{align}
+ H_{\rm lin}(u)&=\frac{\pi}{T}(A+uB),&
+ H_{\rm rot}(u)&=\frac{\pi}{T}(\cos u\,A+\sin u\,B).
+ \label{eq:paths}
+\end{align}
+两者的自由项相同，在 $u=0$ 处的导数均为 $(\pi/T)B$。由于 $B$ 仅连接自由能差为 $\pm2\pi/T$ 的子空间，式~\eqref{eq:selection} 的积分为零。两条路径在一阶上都不改变端点。
+
+要找出一阶检验漏掉了什么，可以直接把两条路径的哈密顿量相减，
+\[
+ H_{\rm rot}(u)-H_{\rm lin}(u)
+ =\frac{\pi}{T}\big[(\cos u-1)A+(\sin u-u)B\big]
+ =-\frac{\pi}{2T}u^2 A+O(u^3).
+\]
+沿直线打开耦合会增大能隙 $2\pi r/T$。沿圆周调节时，$A$ 项系数恰好从二阶开始减小，补偿了这个变化。
+
+在线性路径上，$r=\sqrt{1+u^2}$，两支相对相位超出一整圈的部分大小为
+\begin{equation}
+ \Delta(u)=2\pi(\sqrt{1+u^2}-1)=\pi u^2+O(u^4).
+ \label{eq:split}
+\end{equation}
+于是 $0<|u|<\sqrt3$ 时均无全态回归。旋转路径则始终满足 $r=1$，从而始终有 $U_{\rm rot}=-I$。事实上，$H_{\rm rot}(u)$ 可由 $\exp(-\ii uY\otimes X/2)$ 共轭 $H_{\rm lin}(0)$ 得到。旋转路径上，能量本征向量发生转动，两个能级之间的距离却保持不变。实验上，若两个参数可独立调节，沿圆周的精确回归依赖两项调节之间的配合。任何围绕圆周上一点的小邻域都包含改变半径的调节。
+
+\subsection{以乘积态为输入的干涉实验}
+随着耦合改变，能量本征向量也在改变。若每次都要先测出新的本征向量，再制备它们的等权叠加，比较的就会是不同的输入。这里可以让制备装置始终保持同一设置。
+
+取固定乘积态 $\psi=\ket{+_y}\otimes\ket{0_z}$，其中 $\ket{+_y}=(\ket{0_z}+\ii\ket{1_z})/\sqrt2$，$Y\ket{+_y}=\ket{+_y}$，$Z\ket{0_z}=\ket{0_z}$。第一个比特沿 $Z$ 的两个结果等可能，故 $\langle A\rangle_\psi=0$。第二个比特满足 $\langle X\rangle_{0_z}=0$，乘积态的期望可因子化，故 $\langle B\rangle_\psi=0$。在 $r>0$ 时令 $P_\pm=(I\pm C/r)/2$。测量能量得到两支的概率为
+\[
+ \|P_\pm\psi\|^2=\ip\psi{P_\pm\psi}
+   =\tfrac12\!\left(1\pm\frac{a\langle A\rangle_\psi+b\langle B\rangle_\psi}{r}\right)
+   =\tfrac12 .
+\]
+定义 $x=\sqrt2P_+\psi$ 和 $y=\sqrt2P_-\psi$，有 $\psi=(x+y)/\sqrt2$。虽然 $x,y$ 随参数移动，实际制备 $\psi$ 始终相同。让两支分别积累相位，再投影到起始态上，得到返回振幅
+\[
+ \ip\psi{U\psi}
+ =e^{-\ii\pi r}\|P_+\psi\|^2+e^{\ii\pi r}\|P_-\psi\|^2
+ =\cos(\pi r).
+\]
+这个重叠给出投影测量中重新得到输入态的振幅。对纯态，第~\ref{sec:cost} 节定义的迹距离也由同一个重叠决定~\cite{Watrous}，
+\begin{equation}
+ D(UP_\psi U^\dagger,P_\psi)=\sqrt{1-|\ip\psi{U\psi}|^2}
+                  =|\sin(\pi r)|.
+ \label{eq:fixed}
+\end{equation}
+把投影到 $\psi$ 的结果称为亮端口。末态落在正交补中的概率是 $1-|\ip\psi{U\psi}|^2$，恰好等于式~\eqref{eq:fixed} 中迹距离的平方。这个特定测量与定义迹距离时对所有测量所做的优化需要区分。
+
+在线性路径上记此距离为 $s(u)$。利用 $\sqrt{1+u^2}-1=u^2/(\sqrt{1+u^2}+1)$ 和 $|\sin t-t|\le t^2$（$t\ge0$）可得
+\begin{equation}
+ \left|s(u)-\frac{\pi u^2}{2}\right|
+ \le\left(\frac{\pi}{8}+\frac{\pi^2}{4}\right)u^4.
+ \label{eq:quartic}
+\end{equation}
+例如，取 $u=0.1$，线性路径上的迹距离约为 $0.0157$，正交端口的概率约为 $2.455\times10^{-4}$。旋转路径在同一 $u$ 下给出的两个数都为零。
+
+在弱耦合区，把线性路径上的耦合减半，迹距离的主项降为原来的四分之一，正交端口出射概率的主项降为原来的十六分之一。只要两支相位仍有差异，精确制备代价就保持在 $1/2$。沿圆周调节能隙使两支相位重新对齐，三个量便同时为零。图~\ref{fig:two} 对比了两条路径的结果。
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small,>=Latex,line cap=round,line join=round]
+\begin{scope}[x=1.84cm,y=1.84cm]
+ \node[anchor=west,font=\small\sffamily\bfseries] at (-1.37,1.57) {(a)\quad 两条参数路径};
+ \draw[->,quiet] (-1.25,0)--(1.50,0) node[right] {$a$};
+ \draw[->,quiet] (0,-1.23)--(0,1.28) node[above right] {$b$};
+ \draw[blue,thick] (0,0) circle (1);
+ \draw[blue,line width=1.3pt,->] (1,0) arc (0:58:1);
+ \draw[warm,line width=1pt] (1,-1.13)--(1,1.12);
+ \draw[warm,line width=1pt,->] (1,.26)--(1,.78);
+ \draw[quiet,densely dashed] (0,0)--(1,.78);
+ \fill[ink] (1,0) circle (1.9pt);
+ \node[below left,fill=white,inner sep=1.3pt] at (.96,-.08) {$(1,0)$};
+ \node[blue,left] at (-.68,.86) {$r=1$};
+ \node[warm,right] at (1,1.02) {$a=1$};
+ \fill[ink] (0,0) circle (1.45pt);
+\end{scope}
+\begin{scope}[shift={(4.43cm,-1.68cm)},x=6.93cm,y=3.75cm]
+ \node[anchor=west,font=\small\sffamily\bfseries] at (-.065,1.22) {(b)\quad 线性路径上的残差与制备代价};
+ \foreach \v in {.25,.5,.75,1} \draw[fog] (0,\v)--(1,\v);
+ \draw[->,quiet] (0,0)--(1.054,0) node[right] {$u$};
+ \draw[->,quiet] (0,0)--(0,1.09);
+ \foreach \v/\lab in {0/0,.5/0.5,1/1} \draw (0,\v)--(-.012,\v) node[left] {$\lab$};
+ \foreach \v in {0.2,0.4,0.6,0.8,1} \draw (\v,0)--(\v,-.018) node[below] {$\v$};
+ \draw[blue,line width=1.2pt] plot[domain=0:1,samples=105] (\x,{sin(180*(sqrt(1+\x*\x)-1))});
+ \draw[quiet,densely dashed,thick] (0,.5)--(1,.5);
+ \draw[warm,line width=1.25pt] (0,0)--(.227231,0)
+   plot[domain=.227231:1,samples=122] (\x,{max(0,.5-.04/sin(180*(sqrt(1+\x*\x)-1)))});
+ \fill[ink] (0,0) circle (1.65pt);
+ \draw[quiet,fill=white] (0,.5) circle (1.9pt);
+ \node[blue] at (.72,.857) {$s(u)$};
+ \node[quiet] at (.24,.595) {$L_0$};
+ \node[warm] at (.82,.326) {$L_{0.08}$};
+\end{scope}
+\end{tikzpicture}
+\caption{同一切向量，两种回归行为。图 (a) 中旋转路径沿 $r=1$ 的回归圆运动，线性路径沿切线离开圆。图 (b) 中蓝线为固定输入的单圈残差，虚线为精确制备代价，在 $u=0$ 处取实心点所示的零值。橙线取 $\ep=0.08$，在 $u\le 0.2272$ 的图示范围内无需改变制备。}\label{fig:two}
+\end{figure}
+
+\subsection{给定容差下的耦合阈值}
+沿线性路径，$\psi=\ket{+_y}\otimes\ket{0_z}$ 在两个随参数变化的本征子空间中始终各占一半权重。由式~\eqref{eq:fixed} 和定理~\ref{thm:tolerance}，在 $0<|u|<\sqrt3$ 时有 $L_0=1/2$，在 $u=0$ 时有 $L_0=0$。在第一个单调区间 $1\le r=\sqrt{1+u^2}\le3/2$ 上，单圈残差为 $s(u)=\sin[\pi(r-1)]$。要求 $s(u)\le\ep$，得到
+\[
+ \sin[\pi(r-1)]\le\ep
+ \quad\Longleftrightarrow\quad
+ r\le 1+\frac{\arcsin\ep}{\pi}.
+\]
+将 $r$ 换回耦合强度，得到
+\begin{equation}
+ \label{eq:threshold}
+ L_\ep=0\quad\Longleftrightarrow\quad
+ |u|\le u_\ep=\sqrt{(1+\pi^{-1}\arcsin\ep)^2-1}.
+\end{equation}
+对 $0<\ep\le\sin 1$，令 $x=\arcsin\ep$。泰勒余项给出 $0\le x-\sin x\le x^3/6\le x^2/4$，故 $x\le2\ep$ 及 $x-\ep\le\ep^2$。代入 $u_\ep^2=2x/\pi+x^2/\pi^2$，得到相对误差界
+\[
+ 0\le\frac{u_\ep}{\sqrt{2\ep/\pi}}-1\le(1+2/\pi)\ep .
+\]
+故 $u_\ep=\sqrt{2\ep/\pi}\,[1+O(\ep)]$。在零点附近，可保留原制备的扰动范围按 $\sqrt{\ep}$ 缩小。例如，把容差收紧为原来的四分之一，允许的耦合幅度上限约减半。旋转路径上所有 $u$ 都有 $s=0$，原制备始终精确回归。
+
+\section{纵向场耦合产生的相对相位}
+\label{sec:longitudinal}
+
+相互作用若与探测器的能量对易，逐个测量能级布居就看不出回归是否失效。仍然可以把两个能级当作干涉仪的两臂。不同能级对场施加不同的力。绕行一圈后，场在两条分支上都能恢复原状，探测器两臂的相对相位却可能已经改变。下面精确计算这个相位。
+
+\subsection{平衡位置移动后留下的相位}
+设振子的质量为 $M$，角频率为 $\omega$，位置为 $X$。强度为 $\alpha$ 的静态源在势能中加入线性项 $\alpha F X$，相应的力为 $-\alpha F$。配方得到
+\[
+ V_\alpha(X)=\frac{M\omega^2}{2}X^2+\alpha F X
+ =\frac{M\omega^2}{2}\left(X+\frac{\alpha F}{M\omega^2}\right)^2
+   -\frac{\alpha^2F^2}{2M\omega^2}.
+\]
+势阱的最低点移到了 $X=-\alpha F/(M\omega^2)$，曲率仍为 $M\omega^2$。因此振子完成一次振动所需的时间不变。势阱底部的能量却降低了。若两臂的源强不同，这个通常可以略去的常数就可能在干涉测量中显现出来。
+
+将振子量子化，取 $[a,a^\dagger]=I$，$X=(a+a^\dagger)/\sqrt{2M\omega}$，并从两臂同时减去零点能 $\omega/2$。位置耦合对应 $\kappa=F/\sqrt{2M\omega}$。为便于推广到场的任意模式，以下允许 $\kappa$ 为复数，$\alpha$ 仍为实数。令 $\beta=\alpha\kappa/\omega$，则
+\[
+ \begin{aligned}
+ H_{\rm osc}(\alpha)
+ &=\omega a^\dagger a+\alpha(\kappa a^\dagger+\bar\kappa a)\\
+ &=\omega(a^\dagger+\bar\beta I)(a+\beta I)
+      -\frac{\alpha^2|\kappa|^2}{\omega}I .
+ \end{aligned}
+\]
+展开乘积，交叉项恰好给出线性源，多出来的常数为 $\omega|\beta|^2$，因此最后一项带负号。图~\ref{fig:weylshift} 展示了这次配方对势阱和能谱的影响。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small,>=Latex,line cap=round,line join=round]
+\begin{scope}[x=1.05cm,y=1.0cm]
+ \node[anchor=west,font=\small\sffamily\bfseries] at (-3.55,3.41) {(a)\quad 平衡位置的移动};
+ \draw[quiet,->] (-3.53,0)--(2.46,0) node[right] {$Q$};
+ \draw[quiet,->] (-3.53,-.81)--(-3.53,2.53) node[above] {$V/\omega$};
+ \draw[quiet] (-3.58,0)--(-3.48,0) node[left=2pt] {$0$};
+ \draw[quiet,densely dotted] (-3.53,-.5)--(-1,-.5)--(-1,0);
+ \node[anchor=east,quiet] at (-3.52,-.5) {$-\tfrac12$};
+ \draw[accent,line width=1.1pt] plot[domain=-2.145:2.145,samples=65] (\x,{.5*\x*\x});
+ \draw[warm,line width=1.1pt] plot[domain=-3.36:1.36,samples=65] (\x,{.5*\x*\x+\x});
+ \fill[accent] (0,0) circle(1.9pt);
+ \fill[warm] (-1,-.5) circle(1.9pt);
+ \node[quiet,below] at (0,-.08) {$0$};
+ \node[quiet,below] at (-1,-.52) {$-1$};
+ \node[accent] at (1.99,1.20) {$V_0$};
+ \node[warm] at (.57,1.72) {$V_\alpha$};
+\end{scope}
+\begin{scope}[shift={(4.72cm,0cm)},x=1cm,y=1cm]
+ \node[anchor=west,font=\small\sffamily\bfseries] at (-.53,3.41) {(b)\quad 能级间距保持不变};
+ \draw[quiet,->] (0,-.79)--(0,2.53) node[above] {$E/\omega$};
+ \foreach \j in {0,1,2} {
+   \draw[quiet] (-.06,\j)--(.06,\j) node[left=3pt] {$\j$};
+   \draw[accent,line width=1.2pt] (.42,\j)--(2.04,\j);
+   \draw[quiet,->] (2.13,\j)--(3.46,{\j-.5});
+   \draw[warm,line width=1.2pt] (3.55,{\j-.5})--(5.17,{\j-.5});
+ }
+ \draw[quiet,densely dotted] (0,-.5)--(3.45,-.5);
+ \node[anchor=east,quiet] at (0,-.5) {$-\tfrac12$};
+ \node[accent] at (1.23,2.42) {自由振子};
+ \node[warm] at (4.36,2.42) {有源振子};
+ \draw[<->,quiet] (5.4,.50)--(5.4,1.50) node[midway,right] {$1$};
+ \node[quiet] at (2.82,1.12) {$-\tfrac12$};
+\end{scope}
+\end{tikzpicture}
+\caption{单模配方。取 $Q=\sqrt{M\omega}\,X$，$\beta=1/\sqrt2$。（a）势能从 $V_0/\omega=Q^2/2$ 变为 $V_\alpha/\omega=Q^2/2+Q$。（b）扣除共同的零点能后，每个能级降低 $\omega/2$，相邻能级之差仍为 $\omega$。}\label{fig:weylshift}
+\end{figure}
+
+写 $b=a+\beta I$，仍有 $[b,b^\dagger]=I$。要确认 $b^\dagger b$ 和 $a^\dagger a$ 具有相同的谱及重数，可以直接构造把二者联系起来的酉变换。令
+\[
+ G_\beta=\beta a^\dagger-\bar\beta a,\qquad
+ D_1(\beta)=\exp(G_\beta).
+\]
+这里 $D_1$ 表示单模 Weyl 位移，取 $G_\beta$ 的斜自伴闭包后定义指数。在有限粒子向量上 $[a,G_\beta]=\beta I$，因而 $[a,G_\beta^n]=n\beta G_\beta^{n-1}$。在指数级数中逐项把 $a$ 移到右侧，便得到
+\[
+ a D_1(\beta)=D_1(\beta)(a+\beta I),\qquad
+ D_1(\beta)^\dagger a D_1(\beta)=b .
+\]
+附录~\ref{app:weyl} 中的有限粒子估计在单模时也保证上述求和成立。取伴随后代回配方，得到
+\[
+ H_{\rm osc}(\alpha)=D_1(\beta)^\dagger H_{\rm osc}(0)D_1(\beta)
+                         -\omega|\beta|^2 I .
+\]
+若 $\ket n$ 是自由振子的第 $n$ 个数态，新本征态就是 $D_1(\beta)^\dagger\ket n$，能量为 $n\omega-\omega|\beta|^2$。因而，振子的平衡位置发生了移动，相邻能级的相位差在 $2\pi/\omega$ 后仍恰好转过一圈。此时任意振子态都只获得相位 $\exp(2\pi\ii|\beta|^2)$。图~\ref{fig:weylshift} 中这一因子为 $-1$。若只对一臂施加该源，两臂合束时就会出现 $\pi$ 的相位差。
+
+\subsection{同一个量子场上的两种源强}
+对自由场的每个模式，配方需要的位移量都等于线性源的系数除以该模式的频率。在场的单粒子空间中，除以频率的操作由 $h^{-1}$ 实现。
+
+取端点识别 $S=I$，采用文献~\cite{Yu} 的周期自由场表示。单粒子哈密顿量 $h$ 在第 $n$ 个频率壳上取值 $\omega_n=2\pi n/T$，$n\ge1$。玻色 Fock 空间 $\cF$ 上的自由哈密顿量为 $H_F=\dd\Gamma(h)$，真空能取零。每个自旋扇区对应一个带线性源的玻色场问题~\cite{Derezinski}。令 $\Omega T=2\pi q$，$q$ 为正整数。在 $\mathbb C^2\otimes\cF$ 上考虑
+\begin{equation}
+ H_{\lambda,\mu,u}=H_F+(\Omega/2+u)Z+(\mu I+\lambda Z)\Phi(g),
+ \qquad \Phi(g)=a^\dagger(g)+a(g).
+ \label{eq:long}
+\end{equation}
+这里省略了恒等因子。实参数 $\lambda$ 控制纵向耦合，$\mu$ 控制两个能级共有的场源，$2u$ 是静态能隙偏移。两种源具有相同的空间轮廓。只需其单粒子向量 $g=(g_n)_{n\ge1}$ 非零且平方可和，$\|g_n\|$ 包含该壳的全部角向自由度。令 $f=h^{-1}g$。由 $\omega_1>0$，有 $f\in D(h)$ 且
+\[
+  0<S_g=\ip{g}{f}=\sum_{n\ge1}\frac{\|g_n\|^2}{\omega_n}
+       \le \frac{\|g\|^2}{\omega_1}.
+\]
+
+具体地，第 $n$ 个频率壳的位移向量为 $\alpha f_n=\alpha g_n/\omega_n$，能量修正为 $-\alpha^2\|g_n\|^2/\omega_n$。各壳的修正相加得到 $-\alpha^2 S_g$。频率下界还保证 $\|f\|\le\|g\|/\omega_1$，从而所有位移合成 Fock 空间上的一个酉算符 $D(\alpha f)$。位移算符 $D$ 以一个向量为参数，区别于第~\ref{sec:cost} 节的两态迹距离。
+
+以两个频率壳为例，可以逐项算出它们对能移的贡献。取探测器的一支 $Z=\zeta$，$\zeta=\pm1$。这支上的源强为 $\alpha=\mu+\zeta\lambda$。设 $g$ 只在前两个壳上非零，且 $\|g_1\|=\|g_2\|=g_\star$。第二个壳的频率是第一个壳的两倍。逐壳配方给出
+\[
+ \|\alpha f_1\|=\frac{|\alpha|g_\star}{\omega_1},\qquad
+ \|\alpha f_2\|=\frac{|\alpha|g_\star}{2\omega_1},\qquad
+ S_g=\frac{g_\star^2}{\omega_1}+\frac{g_\star^2}{2\omega_1}
+    =\frac{3g_\star^2}{2\omega_1}.
+\]
+两壳的源系数等大，高频壳的位移却只有低频壳的一半，对能量降低的贡献也只有一半。取每个壳中与源平行的模式，分别用 $n_1,n_2$ 标记位移后两个振子的占据数。其余模式取真空，暂时略去探测器自身的相位。一圈后的场相位为
+\[
+ e^{-\ii T(n_1\omega_1+n_2\omega_2-\alpha^2 S_g)}
+    =e^{-2\pi\ii(n_1+2n_2)} e^{\ii T\alpha^2 S_g}
+    =e^{\ii T\alpha^2 S_g}.
+\]
+无论这两个模式原来有多少个量子，完整圈数都会消去，留下的相位只依赖源。因而只要两支的 $\alpha^2$ 不同，就要检查能移差在时间 $T$ 内累积了多少相位。要把这一计算推广到无穷多个模式，还须处理无界算符的定义域。
+
+频率下界保证了位移向量的范数有限，因而位移可以作用在每个场态上。还需确认，如果一个态属于哈密顿量的定义域，位移后的态是否仍在这个定义域中。第~\ref{sec:dyn} 节的有界扰动估计不能直接用于无界场源。附录~\ref{app:weyl} 证明了定义域保持不变，并在 $\cD_F=D(H_F)$ 上完成配方。
+
+\subsection{可观测的相位差与补偿条件}
+令 $H_\alpha=H_F+\alpha\Phi(g)$，$D_\alpha=D(\alpha f)$。固定实源强 $\alpha$，移项后利用酉共轭下的函数演算得到
+\[
+ \begin{aligned}
+ H_\alpha &=D_\alpha^\dagger H_FD_\alpha-\alpha^2 S_g I,\\
+ e^{-\ii tH_\alpha}
+ &=e^{\ii t\alpha^2 S_g}\,
+      D_\alpha^\dagger e^{-\ii tH_F} D_\alpha .
+ \end{aligned}
+\]
+第二行从右向左读。先位移场态，让它自由演化，再施加逆位移。中间的自由演化通常使两个位移无法抵消。但在 $T$ 时刻，每个频率壳都有 $e^{-\ii T\omega_n}=1$，真空相位也为 $1$，故在整个 Fock 空间上有
+\[
+ e^{-\ii TH_F}=I,\qquad e^{-\ii TH_\alpha}=e^{\ii T\alpha^2 S_g} I .
+\]
+场已经复原。能移中的负号使指数中的相位取正号。单独一支的相位无法测量，合束时却能读出相位差。
+
+因 $[Z,H_{\lambda,\mu,u}]=0$，式~\eqref{eq:long} 在 $\cD_F\oplus\cD_F$ 上分为 $\zeta=\pm1$ 两支。源强 $\alpha_\zeta=\mu+\zeta\lambda$ 使该支能量降低 $\alpha_\zeta^2 S_g$。计入探测器相位，利用 $e^{-\ii T\zeta\Omega/2}=(-1)^q$，得到
+\begin{equation}
+ z_\zeta=(-1)^q\exp\!\left[-\ii T\zeta u+\ii T(\mu+\zeta\lambda)^2 S_g\right].
+ \label{eq:longphase}
+\end{equation}
+
+两种源轮廓相同，故共用 $S_g$。两支能移相减时，$\mu^2$ 和 $\lambda^2$ 项都抵消，交叉项给出
+\[
+ \delta E_+-\delta E_-=-S_g\bigl[(\mu+\lambda)^2-(\mu-\lambda)^2\bigr]
+                         =-4S_g\mu\lambda .
+\]
+加上静态偏移 $2u$，能隙由 $\Omega$ 变成 $\Omega+2u-4S_g\mu\lambda$。
+两支相位之比为 $z_+/z_-=\exp[-2\ii T(u-2S_g\mu\lambda)]$。因此全态回归等价于
+\begin{equation}
+ T(u-2S_g\mu\lambda)\in\pi\mathbb Z .
+ \label{eq:protected}
+\end{equation}
+由式~\eqref{eq:lattice}，这也恰是完整相互作用谱落在同一平移格点集上的条件。取 $\psi=(\ket{+}+\ket{-})\otimes\vac/\sqrt2$，其中 $Z\ket{\pm}=\pm\ket{\pm}$。两支布居始终相同，干涉条纹却随相对相位移动。由第~\ref{sec:cost} 节的两相位公式，残差为 $|z_+-z_-|/2=|\sin[T(u-2S_g\mu\lambda)]|$。
+
+将两支合束，考察初始时没有信号的暗端口 $(\ket{+}-\ket{-})/\sqrt2$。一圈后，出射振幅为 $(z_+-z_-)/2$，概率为
+\[
+ p_{\rm dark}=\frac{|z_+-z_-|^2}{4}
+              =\sin^2\!\bigl[T(u-2S_g\mu\lambda)\bigr].
+\]
+这个概率是迹距离残差的平方。此时逐个测量两个能级，得到的概率仍各为 $1/2$。
+
+现在可以逐项考察实验中能独立调节的参数。当 $\mu=u=0$ 时，两支施加的力大小相等、方向相反。平衡位置向相反方向移动，两个能级却降低相同的数值。因此无论 $\lambda$ 取何值，所有联合态都回归。仍令 $u=0$，但允许单独调节公共源 $\mu$，结论随之改变。在 $|2TS_g\mu\lambda|<\pi$ 的范围内，只有两条坐标轴 $\mu\lambda=0$ 上的参数保持回归。
+
+保持 $u=0$，沿 $\mu=\lambda$ 打开两个源。一支的源强为 $2\lambda$，另一支为零。上述等权叠加的残差随 $\lambda^2$ 趋于零，精确制备代价却对所有充分小的非零 $\lambda$ 保持为 $1/2$。固定正容差后，足够弱的耦合允许保留原制备。若能调节能隙，取 $u=2S_g\mu\lambda$ 即可补偿能移差，恢复全态回归。
+
+式~\eqref{eq:longphase} 保证对每个联合向量 $x$，端点 $p\mapsto U_p x$ 在 $p=(\lambda,\mu,u)$ 上实解析。因此定理~\ref{thm:main} 适用于这个无界耦合模型。在完整参数空间 $\mathbb R^3$ 中，式~\eqref{eq:protected} 给出的可数族曲面之并是闭的无处稠密集，Lebesgue 测度为零。上述固定制备在其开稠密补集上均不回归。
+
+\section{讨论与结论}\label{sec:end}
+
+在本文的两个模型中，如果干涉条纹在绕行前后看起来一样，可能有两种原因。两臂的相位确实重新对齐了，也可能是出发时的制备就已经失去了分辨相位差所需的相干性。测量出发时的条纹可见度，就能区分这两种情况。
+
+对两条正交本征分支的等权相干叠加，记两支的相位为 $\alpha$ 和 $\beta$，令 $s=|\sin[(\alpha-\beta)/2]|$。暗端口的探测概率、绕行一圈引起的态变化，以及为实现精确回归所需的最小制备改变量分别为
+\[
+ p_{\rm dark}=s^2,\qquad R_U(P_\psi)=s,\qquad
+ L_0(P_\psi,U)=\tfrac12\quad(0<s\le1).
+\]
+随着两支相位接近，前两个量连续地趋于零。第三个量只在相位重合时才降到零。若容许任意给定的正误差，这个跳变就会消失。表~\ref{tab:bright} 给出了引言算例中可以保留的条纹可见度。
+
+在第~\ref{sec:longitudinal} 节的模型中，可以固定相互作用，把等权叠加换成等概率混合。这会失去干涉条纹。也可以保留原制备，把能隙偏移调到 $u=2S_g\mu\lambda$。两支在一圈后重新同相，条纹恢复，所有联合态也一起回归。
+
+当初态还包含其他谱分量时，求制备代价需要额外的分析。文献~\cite{Yu} 的定理 4.2 已经在一个具体的探测器与场模型中发现了这个有限代价。那里固定的初态是激发态探测器与场真空的乘积 $\ket{e,0}$。在该文的共振和空间涂抹假设下，它到精确回归态集合的距离满足
+\[
+ d(0)=0,\qquad d(\lambda)=\tfrac12+O(\lambda^2)
+ \quad(\lambda\to0,\ \lambda\ne0).
+\]
+该文须估计 $\ket{e,0}$ 在相互作用本征分支上的权重以及其余谱分量。这里的定理~\ref{thm:tolerance} 从恰好落在两条分支上、权重各半的态出发，因而能对任意给定的相位差和容差求出精确代价。把这个公式直接套到有其他谱分量的态上，会漏掉上述估计。
+
+要判断回归是否稳定，首先要说清装置允许调节哪些参数。二比特实验中的两个哈密顿量在一阶近似下完全相同，但只有沿补偿路径调整时，能级间距才保持不变。更一般地，在定理~\ref{thm:main} 的假设下，只要有一组参数使全态回归失效，每个全态回归点附近就都有破坏回归的参数。至于给定的初态需要改变多少，则由定理~\ref{thm:tolerance} 另行刻画。
+
+在第~\ref{sec:rotation} 节的平直时空例子中，一圈只转过半周。即使量子系统实现了旋转群的作用，事件第一次回返时，输入态也可能变成正交态。式~\eqref{eq:divide} 给出了消除这项障碍的精确条件。Gavassino 的轴对称模型中，一圈恰好对应整周旋转，完整演化又实现了这种对称性，因而该扇区内所有态都回归~\cite{Gavassino}。相互作用若保持这一对应，结论依然成立。
+
+扰动可能改变物理时间演化与时空对称性之间的对应关系，即式~\eqref{eq:physicalread} 的物理假设。本文的判据用于判断给定轨道允许哪些制备和相互作用。即使单圈算符并非标量，仍可能有个别制备保持自洽。仅凭全态回归失效，无法排除闭合类时曲线的存在。
+
+\section*{作者贡献与人工智能使用说明}
+Aolie Yu 的贡献限于在讨论中提出问题和复查文稿。OpenAI 的 GPT 根据讨论内容展开物理分析，推导公式，撰写数学证明和 Lean 形式化代码，并起草和修订中英文稿。
+
+\section*{数据与代码可用性}
+本研究不涉及实验数据。随附的 Lean 4.19.0 工程~\cite{Lean,Mathlib} 包含源代码、依赖版本、定理索引与内核重放记录。\code{PeriodFigure} 和 \code{PeriodBridge} 分别验证图~\ref{fig:periods} 和整除判据。\code{PeriodSynthesis} 和 \code{PeriodCommutant} 给出对称性论证的两种表述。索引还列出了定理~\ref{thm:main}、定理~\ref{thm:tolerance}、谱构造及模型计算的证明入口。几何背景、仪器输运方式和实际动力学仍须独立给定。
+
+\appendix
+
+\section{无界生成元的谱表示}\label{app:spec}
+本附录说明式~\eqref{eq:vector}--\eqref{eq:lattice} 背后的算符构造。谱定理和 Stone 定理是标准结果~\cite{ReedSimon}。这里按形式化证明的顺序解释怎样处理无穷高能量，以及为什么连续谱点也能检验回归。
+
+自由场可以有任意多的量子，所以能量没有统一的上界。把态的能量为 $E$ 的分量乘以 $E$，可能得到一个范数无穷的表达式。把同一分量乘以 $e^{-\ii t E}$ 却始终保持它的模。这就是为什么演化能作用于所有向量，写出薛定谔方程的强导数时却要指定定义域。
+
+\subsection{从预解算子到能量测度}
+先看一个能量值。选定参考能量为单位，作变量替换
+\[
+ z(E)=\frac{1}{1+\ii E},\qquad |z(E)|=\frac{1}{\sqrt{1+E^2}} .
+\]
+无论 $|E|$ 多大，$z(E)$ 都落在闭单位圆盘内。我们先对这个有界变量构造投影，再把投影译回能量区间。唯一需要特别处理的是 $|E|\to\infty$ 时趋近的点 $z=0$。
+
+把 $H$ 写成图 $K(x,y)$，即 $x\in D(H)$ 且 $Hx=y$。图等于伴随图并满足 $K(0,y)\Rightarrow y=0$。Stone 定理给出唯一强连续酉群 $G(t)$，使 $K(x,y)$ 等价于 $G(t)x$ 在零点的强导数为 $-\ii y$。按前述单位，定义
+\[
+ R=(I+\ii H)^{-1},\qquad B=HR,\qquad R+\ii B=I .
+\]
+由于 $\|x+\ii Hx\|^2=\|x\|^2+\|Hx\|^2$，结合 $H$ 的闭性可知 $I+\ii H$ 的值域闭。由自伴性知该值域的正交补为零。因此 $R$ 处处有定义，且单射，满足 $\|R\|\le1$。自伴性给出 $R^\dagger=(I-\ii H)^{-1}$，故 $R$ 正规。
+
+对紧集 $X=\spec R$ 上的连续函数，连续函数演算给出 $f(R)$。正泛函 $f\mapsto\ip x{f(R)x}$ 的 Riesz 表示为有限测度 $\mu_x$，且
+\[
+ \|f(R)x\|^2=\int_X |f(z)|^2\,\dd\mu_x(z).
+\]
+一致有界的逐点收敛通过这一等式和支配收敛给出强收敛。先用连续函数逼近开集的指示函数，再用补集、有限交和递增并得到全部 Borel 集，最后用简单函数逼近有界 Borel 函数。令 $Q(C)=\mathbf1_C(R)$。由乘法及共轭法则，$Q(C)$ 是正交投影。对不交集合的有限并取极限，得到强可数可加性。
+
+无界 $H$ 可能使 $0\in X$。但 $RQ(\{0\})=0$，由 $R$ 单射可知 $Q(\{0\})=0$。因此可在 $z\ne0$ 处反解
+\[
+ e(z)=\operatorname{Re}\frac{z^{-1}-1}{\ii},\qquad
+ (1+\ii e(z))z=1,\qquad e(z)\in\spec H .
+\]
+后两式来自预解算子的谱映射关系。具体地，令 $w=(z^{-1}-1)/\ii$，则 $zI-R=\ii z(H-w)R$。若 $H-w$ 有处处定义的有界逆，则 $zI-R$ 也有有界逆，矛盾。自伴性保证 $w$ 为实数。令 $e(0)=0$ 不影响任何积分。取 $P_H(C)=Q(e^{-1}(C))$，相应的 $\nu_x$ 为 $\mu_x$ 在 $e$ 下的推前测度。
+
+这样就能回答一个测量问题。给定单位向量 $x$，测得的能量落在区间 $C$ 中的概率为
+\[
+ \nu_x(C)=\ip{x}{P_H(C)x}=\|P_H(C)x\|^2 .
+\]
+即使任意单个能量值的概率都为零，整个区间仍可能具有非零概率。
+
+\subsection{恢复定义域、演化与谱支撑}
+设 $L_n=\int_{|E|\le n} E\,\dd P_H(E)$。这相当于只保留 $|E|\le n$ 的能量分量，再乘以相应能量。把截断从 $n$ 提高到 $m>n$ 时，新增的分量与原来的分量正交，故
+\[
+ \|(L_m-L_n)x\|^2
+   =\int_{n<|E|\le m} E^2\,\dd\nu_x(E).
+\]
+右侧给出了高能部分对向量范数平方的贡献。现在需要确认，当 $n\to\infty$ 且这个尾项对所有 $m>n$ 一致趋于零时，所恢复的算符恰好是原先的 $H$。
+
+在 $X$ 上，$e(z)z=-\ii(1-z)$ 几乎处处有界，故 $L_n R u\to Bu$。由于 $\operatorname{ran}R=D(H)$，得到 $L_n x\to Hx$。反过来，若 $L_n x\to y$，由 $RL_n=L_nR$ 得 $R(x+\ii y)=x$，即 $K(x,y)$。再对截断的二阶矩使用单调收敛和向量的柯西准则，得到
+\begin{equation}
+ \begin{aligned}
+ x\in D(H)&\iff \int E^2\,\dd\nu_x(E)<\infty,\\
+ \|Hx\|^2&=\int E^2\,\dd\nu_x(E),\qquad
+ \ip x{Hx}=\int E\,\dd\nu_x(E)\quad (x\in D(H)).
+ \end{aligned}
+ \label{eq:moments}
+\end{equation}
+\topic{为什么可以对相位求导}
+单个能量分量的差商满足
+\[
+ \frac{e^{-\ii h E}-1}{h}\longrightarrow-\ii E,\qquad
+ \left|\frac{e^{-\ii h E}-1}{h}+\ii E\right|^2\le 4E^2 .
+\]
+式~\eqref{eq:moments} 保证右端在 $x\in D(H)$ 时可积。因此可以把逐点收敛提升为向量范数收敛。接着要检验按能量逐一加上相位所得的演化，与从 $H$ 出发构造的酉群是否一致。
+
+令 $V(t)=\int e^{-\ii tE}\,\dd P_H(E)$。因 $|e^{-\ii hE}-1|\le |hE|$，二阶矩控制定义域上的强导数。$V(t)$ 与 $R$ 对易，故保持定义域，且 $V'(t)x=-\ii HV(t)x$。于是 $\ip{V(t)x}{G(t)x}$ 的导数为零，两向量等范数且在零点相等，故处处相等。再用定义域稠密性延拓至全空间。对角矩阵元 $\ip x{G(t)x}$ 给出 $\nu_x$ 的傅里叶变换。有限测度的唯一性和复极化确定所有 Borel 谱投影。
+
+\topic{连续谱如何检验回归}
+若 $E_0$ 没有归一化本征向量，就考察一个窄能窗 $I_\delta=(E_0-\delta,E_0+\delta)$。只要 $P_H(I_\delta)\ne0$，便可在其值域内选单位向量 $x_\delta$。由 $|e^{-\ii TE}-e^{-\ii T E_0}|\le T|E-E_0|$ 得
+\[
+ \|(G(T)-e^{-\ii T E_0}I)x_\delta\|^2
+ \le T^2\delta^2 .
+\]
+因此能窗越窄，波包一圈后的相位就越接近 $e^{-\ii T E_0}$。若所有态都获得同一相位 $z$，左边便是 $|z-e^{-\ii T E_0}|^2$。让 $\delta$ 趋于零，就强制这个谱点也满足格点条件。还需证明每个谱点附近都能选出这样的波包。
+
+最后，若 $E_0$ 的某个半径 $\delta>0$ 的开区间投影为零，则
+\[
+ \|(H-E_0)x\|^2=\int |E-E_0|^2\,\dd\nu_x(E)\ge\delta^2\|x\|^2 .
+\]
+这个下界使 $H-E_0$ 的值域闭且核为零。由自伴性，值域还稠密，故存在有界逆。这与 $E_0\in\spec H$ 矛盾。反向由 $\spec H$ 闭且 $P_H$ 集中于其上得到。这样就证明了第~\ref{sec:orbit} 节所用的非零邻域投影性质，无须把谱点假定为本征值。
+
+\section{演化对有界扰动的解析依赖}\label{app:dyson}
+沿用第~\ref{sec:dyn} 节的记号推导式~\eqref{eq:expansion}。关键在于先在 $D(H_0)$ 上比较两组物理演化，再对扰动展开。
+
+对实数 $s$，两组演化保持公共定义域。取其中的向量 $x$，利用实线性给出的 $H_{p+sv}=H_p+sJ(v)$，对乘积的两个因子分别求导，
+\[
+ \begin{aligned}
+ \frac{\dd}{\dd t}Y_s(t)x
+ &=\ii G_p(t)^\dagger H_p G_{p+sv}(t)x
+   -\ii G_p(t)^\dagger H_{p+sv}G_{p+sv}(t)x\\
+ &=-\ii s\,G_p(t)^\dagger J(v)G_{p+sv}(t)x
+  =-\ii s\,B_{p,v}(t)Y_s(t)x .
+ \end{aligned}
+\]
+第一行两项中的 $H_p$ 恰好抵消。因此，虽然 $H_p$ 可以无界，比较两次演化只需控制有界的 $J(v)$。由 $Y_s(0)=I$ 积分，再用 $\|B_{p,v}(t)\|\le\|J(v)\|$ 及定义域的稠密性，将结果延至每个 $x\in\cH$，
+\begin{equation}
+ Y_s(t)x=x-\ii s\int_0^t B_{p,v}(r)Y_s(r)x\,\dd r .
+ \label{eq:dyson}
+\end{equation}
+本节中的积分均先把算符作用于向量再积分。强连续性已足够，无须假定 $G_p(t)$ 在算符范数下连续。
+
+令 $D_0(t)=I$，递归定义
+\[
+ D_{n+1}(t)x=-\ii\int_0^t B_{p,v}(r)D_n(r)x\,\dd r,\qquad D_n=D_n(T).
+\]
+
+暂将 $B_{p,v}$ 简记为 $B$。把递推式写出前两阶，
+\[
+ D_1(t)x=-\ii\int_0^t B(r)x\,\dd r,\qquad
+ D_2(t)x=(-\ii)^2\int_0^t\dd r\int_0^r\dd q\, B(r)B(q)x .
+\]
+在第二项里，$q$ 时刻的扰动先作用，$r$ 时刻的扰动后作用。一般不能交换两个算符的顺序。积分区域是正方形的一半，面积为 $t^2/2$。同理，$n$ 个时刻在立方体 $[0,t]^n$ 内有 $n!$ 种次序，指定一种后体积为 $t^n/n!$。
+
+记 $M=T\|J(v)\|$。逐次积分给出 $\|D_n(t)\|\le(t\|J(v)\|)^n/n!$，其中 $0\le t\le T$。将式~\eqref{eq:dyson} 迭代 $N$ 次，余项的最内层保留一个酉算符 $Y_s$，故同一估计给出
+\[
+ \left\|Y_s(T)-\sum_{n=0}^{N-1}s^nD_n\right\|
+ \le \frac{(|s|M)^N}{N!},\qquad N\ge1 .
+\]
+余项趋于零。两边左乘 $U_p$，就得到实际单圈演化 $U_{p+sv}=U_pY_s(T)$ 的展开式~\eqref{eq:expansion}。由阶乘估计，级数对任意复数 $s$ 都在算符范数下收敛。证明只在实轴上用到了酉性。
+
+这里的复变量是耦合的增量。整个论证都把时间固定在一圈以内。即使生成元无界，我们也没有把自由演化本身按时间作算符范数下的幂级数展开。
+
+\section{场哈密顿量定义域上的 Weyl 位移}\label{app:weyl}
+取 $f=h^{-1}g$，沿用第~\ref{sec:longitudinal} 节的约定。
+对一个谐振子，移动平衡位置就是将势能配成完全平方。对整个场，Weyl 位移同时完成所有模式的平移。场源是无界算符，因此还要验证位移后的等式在原哈密顿量的定义域上成立。
+
+记 $\cD_F=D(H_F)$，$P_{\le m}$ 为粒子数不超过 $m$ 的投影。对 $x\in\cD_F$，
+\[
+ \|\Phi(g)P_{\le m}\|\le 2\|g\|\sqrt{m+1},\qquad
+ \|(I-P_{\le m})x\|\le\frac{\|H_Fx\|}{\omega_1(m+1)} .
+\]
+第二式来自每个量子至少携带能量 $\omega_1$。合用两式，截止从 $m$ 提高到 $4m$ 时，场作用于 $x$ 的增量至多为 $C_{g,T} m^{-1/2}\|H_Fx\|$。沿 $m=4^j$ 求和控制尾项，故 $\Phi(g)$ 在 $\cD_F$ 上相对 $H_F$ 的界为零。
+
+这里的粒子数截断有两重作用。给定任意 $\eta>0$，把截断取得足够大，尾项就能控制在 $\eta\|H_Fx\|$ 以内。截断以下的部分则由一个依赖于截断的常数乘以 $\|x\|$ 控制。因此场源在图范数 $\|x\|+\|H_Fx\|$ 下连续。用这个范数取极限，要求态向量和哈密顿量作用后的向量同时收敛。
+
+为说明配方怎样在整个场上成立，先在有限粒子核心上计算对易子。取 $k\in D(h)$，玻色正则对易关系和自由场的逐粒子作用给出
+\[
+ [a(k),a^\dagger(f)]=\ip{k}{f}I,\qquad
+ [H_F,a^\dagger(f)]=a^\dagger(hf),\qquad
+ [H_F,a(f)]=-a(hf).
+\]
+第一个对易子给出两个模式的重叠。后两个等式说明，增加或移去一个量子时，能量的改变由单粒子算符 $h$ 给出。由于 $hf=g$，第一次对易会将位移向量还原为场源向量。第二次对易给出 $\ip{g}{f}+\ip{f}{g}=2S_g$，这是一个实数，后续的嵌套对易子全部为零。
+
+取 $A=a^\dagger(f)-a(f)=-\ii\Phi(\ii f)$。在 $\cD_F$ 内的有限粒子核心上有
+\[
+ [H_F,A]=\Phi(g),\qquad [\Phi(g),A]=2S_g I .
+\]
+对实数 $\alpha$，Weyl 位移 $D(\alpha f)$ 在该核心上可按 $\exp(\alpha A)$ 的级数计算。事实上，若 $P_{\le m}x=x$，每作用一次 $A$ 至多增加一个粒子，因此
+\[
+ \|A^n x\|\le (2\|f\|)^n\sqrt{(m+n)!/m!}\,\|x\|.
+\]
+指数级数分母中的阶乘保证绝对收敛。对 $n\ge2$，由对易关系得 $[H_F,A^n]=nA^{n-1}\Phi(g)+n(n-1)S_g A^{n-2}$。由同样估计，逐项作用 $H_F$ 后仍可求和。
+具体地，写成 $H_FA^nx=A^nH_Fx+[H_F,A^n]x$。向量 $H_Fx$ 和 $\Phi(g)x$ 分别至多含有 $m$ 和 $m+1$ 个粒子。对它们分别使用上面的估计，把求和指标平移一位或两位，所得级数仍然绝对收敛。由 $H_F$ 的闭性，逐项作用后再求和，确实得到 $H_F$ 作用在位移后的向量上的结果。
+
+将对易子乘以 $\alpha^n/n!$ 后在核心上求和。因 $n/n!=1/(n-1)!$，第一项给出 $\alpha D(\alpha f)\Phi(g)$。第二项从 $n=2$ 开始，利用 $n(n-1)/n!=1/(n-2)!$，得到
+\[
+ H_F D(\alpha f)x
+  =D(\alpha f)\bigl(H_F+\alpha\Phi(g)+\alpha^2 S_g I\bigr)x .
+\]
+右边在 $H_F$ 的图范数下连续。这一步允许我们从有限粒子向量过渡到粒子数没有上界的态。
+
+由于粒子数投影与 $H_F$ 对易，对任意 $x\in\cD_F$，既有 $P_{\le m}x\to x$，也有 $H_FP_{\le m}x\to H_Fx$。场源估计保证等式右端收敛，再由 $H_F$ 的闭性把上式延拓到 $\cD_F$。这样就有 $D(\alpha f)\cD_F\subseteq\cD_F$。把 $\alpha$ 换为 $-\alpha$，对逆位移应用相同的包含关系，得到
+\[
+ \begin{aligned}
+ D(\alpha f)\cD_F&=\cD_F,\\
+ D(\alpha f)^\dagger H_F D(\alpha f)
+   &=H_F+\alpha\Phi(g)+\alpha^2S_g I .
+ \end{aligned}
+\]
+因此 $H_F+\alpha\Phi(g)$ 在 $\cD_F$ 上自伴，并且是它在上述有限粒子核心上限制的闭包。
+
+\begin{samepage}
+同样，在这个核心上利用 $[a(k),A]=\ip{k}{f}I$ 对指数级数逐项求和，即得
+\[
+ D(\alpha f)^\dagger a(k) D(\alpha f)=a(k)+\alpha\ip{k}{f}I .
+\]
+这正是单模公式 $a\mapsto a+\beta I$ 对任意场模式 $k$ 的推广。
+\end{samepage}
+
+% Inline references. Suppress the automatic auxiliary BibTeX pass.
+\makeatletter\let\auto@bib@innerbib\@empty\let\write@bibliographystyle\relax\makeatother
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{.29em}
+\bibitem{Bocchieri}
+P. Bocchieri and A. Loinger, \refdoi{10.1103/PhysRev.107.337}{Quantum recurrence theorem},
+\emph{Phys. Rev.} \textbf{107}, 337 (1957).
+\bibitem{Gavassino}
+L. Gavassino, \refdoi{10.1088/1361-6382/ad98df}{Life on a closed timelike curve},
+\emph{Class. Quantum Grav.} \textbf{42}, 015002 (2025).
+\bibitem{Yu}
+A. Yu, \refdoi{10.5281/zenodo.25725344}{Resonant emission and quantum recurrence on a closed timelike curve},
+Zenodo preprint, v1.0.0 (2026), Theorems 4.1 and 4.2.
+\bibitem{ReedSimon}
+M. Reed and B. Simon, \emph{Methods of Modern Mathematical Physics, Vol.~I: Functional Analysis},
+revised and enlarged ed. (Academic Press, New York, 1980), Chaps.~VII and VIII.
+\bibitem{Mityagin}
+B. S. Mityagin, \refdoi{10.1134/S0001434620030189}{The zero set of a real analytic function},
+\emph{Math. Notes} \textbf{107}, 529--530 (2020).
+\bibitem{Watrous}
+J. Watrous, \refdoi{10.1017/9781316848142}{\emph{The Theory of Quantum Information}} (Cambridge University Press, Cambridge, 2018), Chaps.~1 and 3.
+\bibitem{Rana}
+S. Rana, P. Parashar, and M. Lewenstein, \refdoi{10.1103/PhysRevA.93.012110}{Trace-distance measure of coherence},
+\emph{Phys. Rev. A} \textbf{93}, 012110 (2016).
+\bibitem{Kato}
+T. Kato, \emph{Perturbation Theory for Linear Operators}, 2nd ed. (Springer, Berlin, 1976), Chaps.~V and VII.
+\bibitem{Derezinski}
+J. Derezi\'nski, \refdoi{10.1007/s00023-003-0145-5}{Van Hove Hamiltonians---exactly solvable models of the infrared and ultraviolet problem}, \emph{Ann. Henri Poincar\'e} \textbf{4}, 713--738 (2003).
+\bibitem{Lean}
+L. de Moura and S. Ullrich, \refdoi{10.1007/978-3-030-79876-5_37}{The Lean 4 theorem prover and programming language}, in \emph{Automated Deduction---CADE 28}, LNCS \textbf{12699} (Springer, 2021), pp.~625--635.
+\bibitem{Mathlib}
+The mathlib Community, \refdoi{10.1145/3372885.3373824}{The Lean mathematical library}, in \emph{Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs} (ACM, 2020), pp.~367--381.
+\end{thebibliography}
+\end{document}

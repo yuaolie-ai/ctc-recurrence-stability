@@ -1,0 +1,73 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+ReadingPaths.lean
+'Detector.Reading.ph_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.ph_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.ortho_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.half_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.dark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.relative_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.finite_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.rotating_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.three_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReadingDynamics.lean
+'Detector.Reading.slice_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.tonelli_display' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.interaction_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.cancel_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.first_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReadingModels.lean
+'Detector.Reading.proper_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.bell_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.square_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.hdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.bend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.returned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.first_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.two_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReadingTrace.lean
+'Detector.Reading.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.reverse_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.pure_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.no_increase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.invariant_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.input_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.bright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Smear.previous_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReadingSpectrum.lean
+'Detector.Reading.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.weight_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.wave_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.spectral_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.packet_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReadingBridge.lean
+'Detector.Reading.orbit_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.pair_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.two_knobs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.two_shell_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.occupation_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.spin_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ReadingConsequences.lean
+'Detector.Reading.graph_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.detour_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Reading.feasible_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Detector.Boson.Weyl.vacuum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
